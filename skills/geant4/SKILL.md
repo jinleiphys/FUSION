@@ -26,8 +26,9 @@ Flash, no documentation) did four Geant4 tasks three times each. It wrote workin
 applications on its own: geometry, physics lists, scoring and every compiler error were
 handled without help. What cost results were a few errors Geant4 does not report, and its
 own habits. Those are all this skill covers. For API details read the installed headers
-(`$(geant4-config --prefix)/include/Geant4`) and the shipped examples
-(`share/Geant4/examples`), not this file.
+(`$(geant4-config --prefix)/include/Geant4`) and the upstream examples for your version
+(`gitlab.cern.ch/geant4/geant4`, tag `v11.4.3`, directory `examples/`; the conda build does
+not install them), not this file.
 
 **Status (2026-12-08):** Geant4 11.4.3. `verify_geant4.sh` passes on macOS (Apple Silicon,
 conda-forge) and Linux x86-64. Evidence in `references/verification.md`.
@@ -51,19 +52,30 @@ Build an application the usual way: `cmake -S app -B app/build && cmake --build 
 
 ## The silent traps (each seen in the test; none prints a warning)
 
-1. **Long-lived radioactive sources do not decay.** Since Geant4 11.2 a nuclide whose
-   half-life exceeds the "threshold for very long decay times", 1 year by default, is
-   transported but never decayed. 60Co (5.27 y), 137Cs, 22Na, 133Ba, 152Eu, 241Am, 226Ra
-   all fall above it: the run finishes, exits 0 and scores nothing. The test hit this in 3 of 3
-   60Co runs. Raise it before the physics list is built:
+1. **Long-lived radioactive sources do not decay.** Since Geant4 11.2 radioactive decay has
+   a "threshold for very long decay times", 1 year by default, applied twice: a nuclide whose
+   **mean life** (not half-life) exceeds it is not decayed at all, and a decay whose sampled
+   time exceeds it is dropped. 60Co (mean life 7.6 y), 137Cs, 22Na, 133Ba, 152Eu, 241Am, 226Ra
+   all fall above the default: the run finishes, exits 0 and scores nothing. The test hit
+   this in 3 of 3 60Co runs. A value just above the mean life is not enough either (at 8 y,
+   about a third of 60Co decays are still dropped). Set a huge value, in C++ **before** the
+   physics list is built:
    ```cpp
    G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1.e+60*year);
    ```
-   or in a macro, before `/run/initialize`: `/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year`.
-   Then **count decays** (steps of the primary ion ending in a process whose name contains
-   `Radioactiv`; print the names once to see which)
-   and check that every primary decayed. Also: create the ion with `GetIon(Z,A,E)` inside
-   `GeneratePrimaries`, not in the generator's constructor, where GenericIon is not ready yet.
+   or in a macro **after** `/run/initialize` and before `/run/beamOn` (before initialization
+   the command does not exist yet, is rejected, and nothing changes):
+   ```
+   /run/initialize
+   /process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+   /run/beamOn 100000
+   ```
+   Then **count decays by their products** (the daughter nucleus among the secondaries of the
+   primary's last step), not by the process name: with the nuclide's decay file missing the
+   decay process still fires and produces nothing. Also: create the ion with `GetIon(Z,A,E)`
+   inside `GeneratePrimaries`, not in the generator's constructor, where GenericIon is not
+   ready yet. Reference lists ending in `_HP`, `_AllHP`, `_HPT`, and `Shielding`, `LBE`
+   include radioactive decay, so the threshold matters for them too.
 
 2. **Reactions are not where their name suggests.** With the HP neutron models, 3He(n,p)3H,
    10B(n,alpha)7Li and 6Li(n,t)4He are filed under the process `neutronInelastic`;
@@ -84,10 +96,11 @@ Build an application the usual way: `cmake -S app -B app/build && cmake --build 
 
 4. **A scorer that is not wired up reads zero, and a seed that is not set repeats.** A
    logical-volume pointer taken before `Construct()` ran, or a user action created but not
-   registered, gives an efficiency of exactly 0. A multithreaded run that is not seeded
-   reproduces the same events, so two "independent" runs agree perfectly. Set the seed
-   from the command line (`G4Random::setTheSeed(seed)`) and treat identical counts from two
-   runs as a bug.
+   registered, gives an efficiency of exactly 0. A run that is not seeded explicitly
+   reproduces the same events every time, so two "independent" runs are one run counted
+   twice. Set the seed from the command line (`G4Random::setTheSeed(seed)`) and print it;
+   equal totals alone prove nothing (two seeds can give the same count), the seed is the
+   evidence.
 
 ## How to work (the habits that cost most results)
 
@@ -100,7 +113,8 @@ Build an application the usual way: `cmake -S app -B app/build && cmake --build 
 - **A pipe hides the exit code.** `./app | tee log` returns tee's status: a crash reads as
   success. Use `set -o pipefail` or check the log.
 - **Statistical error first.** Decide the event count from the requested relative error
-  (binomial: `sqrt(p(1-p)/N)`), and quote the error with the number.
+  (binomial: absolute error `sqrt(p(1-p)/N)`, relative error that divided by `p`), and quote
+  the error with the number.
 
 ## Automatic check
 
@@ -108,24 +122,32 @@ Build an application the usual way: `cmake -S app -B app/build && cmake --build 
 python3 skills/geant4/scripts/g4check.py path/to/app      # G4CHECK OK 0, or one WARN line per finding
 ```
 
-Static scan for traps 1 and 2: a radioactive-ion source with radioactive decay and no raised
-threshold (`RDM_THRESHOLD`), and `"nCapture"` tested while 3He, 10B or 6Li is present
-(`PROCESS_NAME`). Run it before the first production run. A finding is a reason to read
-the named line, not a proof. Unit mixing (trap 3) is not scanned: literals scanned that way
-flagged correct code as often as wrong code, so check it at run time with the print above.
-On the twelve applications from the test it flagged exactly the two with these errors
-left in them, and none of the other ten.
+Static scan for traps 1 and 2. `RDM_THRESHOLD`: a radioactive-ion source (`GetIon` with
+Z >= 3, `/gun/ion`, `/gps/ion`) with radioactive decay in the physics (explicitly, or through
+an `_HP`/`Shielding`/`LBE` reference list) and no effective threshold: missing, below 1000 y,
+or the UI command placed before `/run/initialize`. `PROCESS_NAME`: `"nCapture"` tested while
+3He, boron or lithium is present. Run it before the first production run. A finding is a
+reason to read the named line, not a proof; a fix anywhere in the tree clears the finding
+even if that macro is never executed. Unit mixing (trap 3) is not scanned: literals scanned
+that way flagged correct code as often as wrong code, so check it at run time with the print
+above. On the final code of the twelve test runs it warns on two: the one 60Co run that
+never raised the threshold, and one 3He run that still counted `"nCapture"` as a diagnostic
+next to a correct product tally.
 
 ## Benchmark
 
-`verify_geant4.sh` builds `examples/bench/g4bench.cc` in a fresh directory and runs:
+`verify_geant4.sh` checks that the data files each case reads exist, builds
+`examples/bench/g4bench.cc` in a fresh directory against exactly the Geant4 the installer
+reported (the executable's compiled-in version must match), and runs:
 
 | Case | What | Reference | Pass |
 |---|---|---|---|
-| he3 | 0.0253 eV neutrons through 2 cm of 3He at 4 atm, 293.15 K; fraction undergoing 3He(n,p) | 1 − exp(−nσL) = 0.65633 with σ = 5333 ± 7 b (thermal value), n = P/kT | within 4 stat + 0.0005 |
-| co60 | 200 60Co ions at rest, default and raised decay threshold | 0/200 and 200/200 decays | exact |
+| he3 | 10^6 neutrons of 0.0253 eV through 2 cm of 3He at 4 atm, 293.15 K; fraction undergoing 3He(n,p) | 1 − exp(−nσL), n = P/kT: 0.65533 with Geant4's own σ = 5318.5 b (G4NDL 4.7.1, 293 K); 0.65633 with the published σ = 5333 ± 7 b | within 4 stat + 0.0002 of the first, 4 stat + 0.0015 of the second |
+| co60 | 200 60Co ions at rest, default and raised threshold; a decay is counted when 60Ni is produced | 0/200 and 200/200 | exact |
 
-The 3He anchor is a published number, not an earlier Geant4 run: the cross section is 1/v,
-so the thermal motion of the gas does not change the rate, and elastic scattering (a few b)
-is below the statistics. If a future Geant4 changes the 1-year default, the co60 line
-reports it instead of failing.
+The formula is exact for this case: the cross section is 1/v, so the thermal motion of the
+gas does not change the rate, and elastic scattering (about 100 in 2×10^5 histories) does not
+matter. The 0.15% between the two predictions is the evaluated data, not the transport. The
+verifier needs at least 2×10^5 events and accepts exactly one complete result record per run,
+recomputing the fraction from the integer counts. If a future Geant4 changes the 1-year
+default, the co60 line reports it instead of failing; a partial count fails.

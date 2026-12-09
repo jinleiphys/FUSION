@@ -15,7 +15,7 @@ Geant4 detector and transport simulation (C++ toolkit; Agostinelli et al., NIM A
 - `SKILL.md`, the full protocol. Read this first.
 - `examples/` (2 files)
 - `references/` (1 file)
-- `scripts/` (3 files)
+- `scripts/` (4 files)
 
 ## Scope
 

@@ -10,12 +10,15 @@
 //     HP models 3He(n,p) is filed as "neutronInelastic", not "nCapture".
 //
 //   g4bench co60 NEV SEED THRESHOLD_YEARS
-//     60Co at rest with G4RadioactiveDecayPhysics. Counts primaries that decay.
+//     60Co at rest with G4RadioactiveDecayPhysics. Counts primaries whose decay produced a
+//     60Ni daughter.
 //     THRESHOLD_YEARS <= 0 leaves Geant4's default threshold for very long
-//     decay times (1 year since 11.2): 60Co (5.27 y) then never decays and
-//     no warning is printed. A large value (1e60) restores the decay.
+//     decay times (1 year since 11.2): 60Co (mean life 7.6 y) then never decays and
+//     no warning is printed. A large value (1e60) restores the decay. The cut is applied
+//     to the mean life AND to the sampled decay time, so a value just above 7.6 y still
+//     loses part of the decays; use a huge value.
 //
-// Output: one line beginning "G4BENCH", key=value pairs. Units: internal
+// Output: one line beginning "G4BENCH", key=value pairs, integers only. Units: internal
 // Geant4 units are used throughout; nothing here mixes in SI constants.
 #include "G4RunManager.hh"
 #include "G4VUserDetectorConstruction.hh"
@@ -48,7 +51,7 @@
 #include "G4HadronPhysicsQGSP_BIC_HP.hh"
 #include "G4HadronicParameters.hh"
 #include "Randomize.hh"
-#include <cmath>
+#include "G4Version.hh"
 #include <cstdio>
 #include <cstdlib>
 #include <string>
@@ -109,12 +112,17 @@ struct Stepping : G4UserSteppingAction {
       if (trk->GetParentID() == 1 && trk->GetCurrentStepNumber() == 1 &&
           trk->GetDefinition()->GetParticleName() == "triton")
         gThisEvent = true;
-    } else {
-      auto proc = step->GetPostStepPoint()->GetProcessDefinedStep();
-      if (trk->GetTrackID() == 1 && proc &&
-          proc->GetProcessName().find("adioactiv") != std::string::npos)
-        gThisEvent = true;
-      if (trk->GetTrackID() != 1) trk->SetTrackStatus(fStopAndKill);  // only the decay matters
+      return;
+    }
+    if (trk->GetTrackID() != 1) { trk->SetTrackStatus(fStopAndKill); return; }  // only the decay matters
+    // A decay is a step of the primary that PRODUCES the daughter 60Ni. Counting the process
+    // invocation alone is not enough: with the 60Co decay file missing, the process still
+    // fires and produces nothing.
+    auto sec = step->GetSecondaryInCurrentStep();
+    if (!sec) return;
+    for (auto t : *sec) {
+      auto d = t->GetDefinition();
+      if (d->GetAtomicNumber() == 28 && d->GetAtomicMass() == 60) { gThisEvent = true; break; }
     }
   }
 };
@@ -169,9 +177,9 @@ int main(int argc, char** argv) {
   rm->SetUserInitialization(new Actions);
   rm->Initialize();
   rm->BeamOn(nev);
-  const double f = double(gReacted) / gEvents;
-  std::printf("G4BENCH mode=%s nev=%ld seed=%ld threshold_years=%g reacted=%ld fraction=%.6f err=%.6f\n",
-              gMode.c_str(), gEvents, seed, thr, gReacted, f, std::sqrt(f * (1 - f) / gEvents));
+  // integers only; the verifier recomputes the fraction and its error from them
+  std::printf("G4BENCH mode=%s g4version=%d nev=%ld seed=%ld threshold_years=%g reacted=%ld\n",
+              gMode.c_str(), G4VERSION_NUMBER, gEvents, seed, thr, gReacted);
   delete rm;
   return 0;
 }

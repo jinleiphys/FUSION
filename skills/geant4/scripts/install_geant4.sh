@@ -2,6 +2,7 @@
 # install_geant4.sh: find or provision Geant4, and print on the last lines
 #   GEANT4_ENV=<file to source before cmake/make/run; empty if PATH already has Geant4>
 #   GEANT4_VERSION=<geant4-config --version>
+#   GEANT4_PREFIX=<installation prefix; build against $GEANT4_PREFIX/lib*/cmake/Geant4>
 #
 # Order, first that works:
 #   1. geant4-config already on PATH, version 11.2 or newer: used as is, nothing installed.
@@ -43,7 +44,7 @@ if [ $FORCE -eq 0 ] && command -v geant4-config >/dev/null 2>&1; then
   v="$(geant4-config --version 2>/dev/null || true)"
   if new_enough "$v"; then
     log "using Geant4 $v from PATH ($(command -v geant4-config))"
-    echo "GEANT4_ENV="; echo "GEANT4_VERSION=$v"; exit 0
+    echo "GEANT4_ENV="; echo "GEANT4_VERSION=$v"; echo "GEANT4_PREFIX=$(geant4-config --prefix)"; exit 0
   fi
   log "geant4-config on PATH reports '$v' (< 11.2); provisioning $PIN in $ENV instead"
 fi
@@ -68,8 +69,16 @@ if [ ! -x "$ENV/bin/geant4-config" ]; then
   touch "$MARK"
 fi
 
-# activation: Geant4 data paths (G4NEUTRONHPDATA, G4LEDATA, ...) come from activate.d
-cat > "$ENVSH" <<EOF
+# activation: Geant4 data paths (G4NEUTRONHPDATA, G4LEDATA, ...) come from activate.d.
+# env.sh is ours only if it carries the header line; a file without it is never overwritten.
+HDR="# managed by FUSION install_geant4.sh"
+if [ -e "$ENVSH" ] && ! head -1 "$ENVSH" | grep -qxF "$HDR"; then
+  log "$ENVSH exists and was not written by this script; not overwriting it"; exit 1
+fi
+[ -x "$ENV/bin/geant4-config" ] || { log "no geant4-config in $ENV"; exit 1; }
+TMPENV="$(mktemp "$ROOT_DIR/.env.sh.XXXXXX")"
+cat > "$TMPENV" <<EOF
+$HDR
 export CONDA_PREFIX="$ENV"
 export PATH="$ENV/bin:\$PATH"
 # cmake must find THIS environment's HDF5 first: a Homebrew HDF5 (/opt/homebrew, reached via
@@ -78,11 +87,13 @@ export HDF5_ROOT="$ENV"
 export CMAKE_PREFIX_PATH="$ENV\${CMAKE_PREFIX_PATH:+:\$CMAKE_PREFIX_PATH}"
 for f in "$ENV"/etc/conda/activate.d/*.sh; do [ -f "\$f" ] && . "\$f"; done
 EOF
+# validate with the candidate file before it replaces anything
 # shellcheck disable=SC1090
-v="$(set +u; . "$ENVSH" >/dev/null 2>&1; geant4-config --version)"
-[ "$v" = "$PIN" ] || { log "cached environment reports Geant4 '$v', expected $PIN; run with --force"; exit 1; }
-missing="$(set +u; . "$ENVSH" >/dev/null 2>&1; for d in G4NEUTRONHPDATA G4LEDATA G4ENSDFSTATEDATA G4RADIOACTIVEDATA G4LEVELGAMMADATA; do
-  p="${!d:-}"; [ -n "$p" ] && [ -d "$p" ] || echo "$d"; done)"
-[ -z "$missing" ] || { log "data sets missing or unset: $missing; run with --force"; exit 1; }
+v="$(set +u; . "$TMPENV" >/dev/null 2>&1; geant4-config --version)"
+[ "$v" = "$PIN" ] || { rm -f "$TMPENV"; log "cached environment reports Geant4 '$v', expected $PIN; run with --force"; exit 1; }
+missing="$(set +u; . "$TMPENV" >/dev/null 2>&1; for d in G4NEUTRONHPDATA G4LEDATA G4ENSDFSTATEDATA G4RADIOACTIVEDATA G4LEVELGAMMADATA; do
+  p="${!d:-}"; [ -n "$p" ] && [ -d "$p" ] && [ -n "$(ls -A "$p" 2>/dev/null)" ] || echo "$d"; done)"
+[ -z "$missing" ] || { rm -f "$TMPENV"; log "data sets missing, unset or empty: $missing; run with --force"; exit 1; }
+mv -f "$TMPENV" "$ENVSH"
 log "Geant4 $v ready in $ENV"
-echo "GEANT4_ENV=$ENVSH"; echo "GEANT4_VERSION=$v"
+echo "GEANT4_ENV=$ENVSH"; echo "GEANT4_VERSION=$v"; echo "GEANT4_PREFIX=$ENV"
