@@ -149,7 +149,7 @@
     },
     {
       "name": "fusion-setup",
-      "version": "e82931c52370",
+      "version": "cd63ad87bbc3",
       "files": [
         "AGENTS.md",
         "SKILL.md"
@@ -157,7 +157,7 @@
     },
     {
       "name": "geant4",
-      "version": "93d419733543",
+      "version": "50ab6b20deac",
       "files": [
         "AGENTS.md",
         "SKILL.md",
@@ -330,6 +330,21 @@
         "templates/CLAUDE.md",
         "templates/pre-commit-hook.sh",
         "templates/profile.md"
+      ]
+    },
+    {
+      "name": "root",
+      "version": "8c24e52f8ea2",
+      "files": [
+        "AGENTS.md",
+        "SKILL.md",
+        "examples/bench/rootbench.cc",
+        "references/replay.sh",
+        "references/verification.md",
+        "scripts/check_bench.py",
+        "scripts/install_root.sh",
+        "scripts/rootcheck.py",
+        "scripts/verify_root.sh"
       ]
     },
     {

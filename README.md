@@ -13,7 +13,7 @@
   ·
   <a href="LICENSE">MIT</a>
   ·
-  30 skills
+  31 skills
   ·
   61,167 offline literature pages
   ·
@@ -190,7 +190,7 @@ skills pull their own extra dependencies and say so before they do.
 
 ## What is in it
 
-**30 skills.** Twenty-two drive a specific code, one drives the BAND Bayesian-UQ framework
+**31 skills.** Twenty-three drive a specific code, one drives the BAND Bayesian-UQ framework
 (rose, surmise, Taweret), one is a fitting companion, one
 retrieves experimental data, one searches the offline knowledge base, one
 (`literature-search`) finds and verifies citations live against INSPIRE, arXiv
@@ -204,7 +204,7 @@ persistent research wikis, and one sets FUSION up.
 | Fission, statistical | CGMF, TALYS, YAHFC |
 | Astrophysics, R-matrix | AZURE2, SkyNet |
 | Heavy-ion, equation of state | SMASH, GiBUU, Thermal-FIST, vHLLE |
-| Detector simulation | Geant4 (the silent traps and a static check for them, not an API manual) |
+| Detector simulation, data analysis | Geant4, ROOT (the silent traps and a static check for them, not API manuals) |
 | Bayesian UQ | BAND: rose (scattering emulator), surmise (calibration), Taweret (model mixing) |
 | Experimental data | EXFOR retrieval and parsing |
 
@@ -246,12 +246,13 @@ to reproduce something. The evidence is stated rather than implied:
 - **Tier 1** (14 skills, including FRESCO, TALYS, CGMF, SMASH, SkyNet,
   Thermal-FIST): the code's own distribution ships reference values and the
   skill reproduces them, several byte for byte.
-- **Tier 2** (8 skills, including AZURE2, KSHELL, GiBUU, vHLLE, YAHFC, Geant4): the code ships
+- **Tier 2** (9 skills, including AZURE2, KSHELL, GiBUU, vHLLE, YAHFC, Geant4, ROOT): the code ships
   no reference output, so the skill is pinned by cross-platform reproduction,
   physics invariants such as the optical theorem, or an independent analytic
   solution. vHLLE is checked against closed-form Gubser flow rather than against
-  its own output, YAHFC against measured 235U(n,f) cross sections, and Geant4
-  against the analytic thermal-neutron absorption in a 3He cell.
+  its own output, YAHFC against measured 235U(n,f) cross sections, Geant4
+  against the analytic thermal-neutron absorption in a 3He cell, and ROOT against the
+  analytic errors of a likelihood fit and of a weighted efficiency.
 
 Most skills are built and verified on **two platforms**, macOS/ARM and
 Linux/x86-64, and every one goes through an adversarial review pass by a second

@@ -9,6 +9,21 @@ that, move the oldest entries to `devlog-archive.md` in full, cutting at an
 entry boundary, and consolidate what stays. `scripts/hooks/pre-commit` enforces
 this; install it with `ln -sf ../../scripts/hooks/pre-commit .git/hooks/`.
 
+## 2026-12-09: ROOT skill shipped; two Codex passes on a harness that must prove its guards
+
+**`skills/root/`, tier 2, plugin 0.6.0.** Two traps only (NLL at Minuit's
+default level, weighted efficiency without the pass/fail correlation),
+`rootcheck.py`, installer. Anchors: lifetime fit vs mean/sqrt(N) (4.3e-5),
+efficiency vs the generator's analytic SD and 4000 toys. **Both Codex passes
+found blockers in the harness, not the physics:** pass 1, the efficiency gate
+compared two numbers from one program (unit weights passed); pass 2, the
+replay said "0 unexpected" with single gates disabled, because no case
+depended on one guard alone. **Rule now in both scripts: every gate gets a
+self-test case that trips it alone, every fix-based good fixture must flip
+when fix recognition is off, and the verifier needs each self-test's own
+"OK n/n" line** (an emptied checker exits 0 too). A default-seed record
+identical on both platforms serves as a 1e-9 regression pin.
+
 ## 2026-12-09: Geant4 skill shipped: traps, a static check, an analytic anchor
 
 **`skills/geant4/`, tier 2, plugin 0.5.0.** Built in the minimal form the
@@ -54,34 +69,3 @@ YAHFC session read the OLD CLAUDE.md unnoticed. Four files held real local
 work. Fix: `git hash-object` each modified file against `git rev-list --all
 --objects` (found = stale, restore from HEAD; not found = local, merge by hand).
 **After `reset origin/main`, check that the files moved too.**
-
-## 2026-10-28: YAHFC feasibility; why -Ofast and -O0 disagree; a patch tested and declined
-
-**Eligible, builds, no shipped reference output (tier 2 unless an anchor is found).**
-User ruling: technical report LLNL-TR-824700 (DOE CODE DOI 10.11578/dc.20211209.1)
-counts as the paper; MIT in README prose. YAHFC and Frescox (LLNL fork, GPL-2.0,
-run as bare `frescox` from PATH, no version or exit check) build unpatched on
-Apple Silicon. `ran_seed N` makes runs bit-reproducible (default: clock). Existing
-`.tcoef` in the run dir are silently reused. `Data/Trans-coeff/CC-DWBA/` ships 25
-FRESCO `.tcoef` usable to check Frescox.
-
-**-Ofast vs -O0 (45 of 87 files) has three causes, none physics.** (i)
-`Exit_Channel%num_particles` is never zeroed (`decay-chain.f90:503`, heap from
-`allocate` at :287); it toggles one header line in 6 (n,g) files at -O2, and
-`-finit-integer` cannot see an allocated component. (ii) Fast-math, up to 15
-printed units, enters via `KE_com = sqrt(M**2+2*mT*E) - M` (`YAHFC-Master.f90:5947`),
-which cancels catastrophically (M ~ 85 GeV; rel error 7e-7 on the grid, stable
-form 3e-16); forcing the O0 grid removes it. (iii) FMA: object-swap bisection
-puts all 21 numeric O2 files in `print_channels.o`, `print_elastic.o` (exact
-zeros become 2^-54 ~ 1e-17) and `eig_eis.o` (Gauss nodes one ulp, 6e-12 abs).
-An `fmadd` in KE_com moves the grid but does not reach the library.
-
-**Patch tested, then NOT adopted** (user: 1e-7 is invisible in nuclear physics;
-see Key decisions 2026-10-28). Zeroing `num_particles`, stable KE_com/KE_lab
-and `cc_file` 132 to 256 made -O2 = -Ofast byte for byte and lifted the path
-limit, moving 31 files by <= 2e-7 with events and sigma unchanged. The skill
-ships upstream source; an install guard handles the path limit instead.
-**Physics anchor found:** LLNL's tuned `YAHFC-Examples/U235` deck gives
-235U(n,f) within 4% of EXFOR 10950/14016 at 0.46, 0.97, 4.95, 14.0 MeV
-(numbers in `skills/yahfc/references/verification.md`). **Trap:** stdout
-carries NUL bytes, so a plain grep treats it as binary; always `grep -a`.

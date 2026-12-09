@@ -2,6 +2,37 @@
 
 Older entries moved out of devlog.md to keep the auto-loaded portion under ~5 KB. NOT auto-imported.
 
+## 2026-10-28: YAHFC feasibility; why -Ofast and -O0 disagree; a patch tested and declined
+
+**Eligible, builds, no shipped reference output (tier 2 unless an anchor is found).**
+User ruling: technical report LLNL-TR-824700 (DOE CODE DOI 10.11578/dc.20211209.1)
+counts as the paper; MIT in README prose. YAHFC and Frescox (LLNL fork, GPL-2.0,
+run as bare `frescox` from PATH, no version or exit check) build unpatched on
+Apple Silicon. `ran_seed N` makes runs bit-reproducible (default: clock). Existing
+`.tcoef` in the run dir are silently reused. `Data/Trans-coeff/CC-DWBA/` ships 25
+FRESCO `.tcoef` usable to check Frescox.
+
+**-Ofast vs -O0 (45 of 87 files) has three causes, none physics.** (i)
+`Exit_Channel%num_particles` is never zeroed (`decay-chain.f90:503`, heap from
+`allocate` at :287); it toggles one header line in 6 (n,g) files at -O2, and
+`-finit-integer` cannot see an allocated component. (ii) Fast-math, up to 15
+printed units, enters via `KE_com = sqrt(M**2+2*mT*E) - M` (`YAHFC-Master.f90:5947`),
+which cancels catastrophically (M ~ 85 GeV; rel error 7e-7 on the grid, stable
+form 3e-16); forcing the O0 grid removes it. (iii) FMA: object-swap bisection
+puts all 21 numeric O2 files in `print_channels.o`, `print_elastic.o` (exact
+zeros become 2^-54 ~ 1e-17) and `eig_eis.o` (Gauss nodes one ulp, 6e-12 abs).
+An `fmadd` in KE_com moves the grid but does not reach the library.
+
+**Patch tested, then NOT adopted** (user: 1e-7 is invisible in nuclear physics;
+see Key decisions 2026-10-28). Zeroing `num_particles`, stable KE_com/KE_lab
+and `cc_file` 132 to 256 made -O2 = -Ofast byte for byte and lifted the path
+limit, moving 31 files by <= 2e-7 with events and sigma unchanged. The skill
+ships upstream source; an install guard handles the path limit instead.
+**Physics anchor found:** LLNL's tuned `YAHFC-Examples/U235` deck gives
+235U(n,f) within 4% of EXFOR 10950/14016 at 0.46, 0.97, 4.95, 14.0 MeV
+(numbers in `skills/yahfc/references/verification.md`). **Trap:** stdout
+carries NUL bytes, so a plain grep treats it as binary; always `grep -a`.
+
 ## 2026-10-24: Gemini CLI support dropped
 
 **User ruling: Gemini CLI is retired upstream (personal accounts cut off
