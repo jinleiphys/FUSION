@@ -9,6 +9,23 @@ that, move the oldest entries to `devlog-archive.md` in full, cutting at an
 entry boundary, and consolidate what stays. `scripts/hooks/pre-commit` enforces
 this; install it with `ln -sf ../../scripts/hooks/pre-commit .git/hooks/`.
 
+## 2026-12-09: Geant4 skill shipped: traps, a static check, an analytic anchor
+
+**`skills/geant4/`, tier 2, plugin 0.5.0.** Built in the minimal form the
+experimental test supported: no API text, the four silent traps it hit, working
+habits, `g4check.py` (static scan for the decay threshold and nCapture
+traps), an installer (PATH >= 11.2, else private conda-forge 11.4.3). Anchor:
+thermal 3He(n,p) fraction against 1 - exp(-n sigma L) with the published 5333 b
+(0.65531 macOS, 0.65533 Linux vs 0.65633); 60Co with the threshold read back
+from the process (1 y: 0/200; raised: 200/200 with the 1173+1332 cascade).
+**Two Codex passes, 11 + 10 defects.** The second found the first's fixes
+still false-green twice (a broken co60 control reported as "default changed";
+README-only level data passed). **Calibrate a checker on real code, not
+fixtures alone:** a 1e30 y bar passed every fixture and flagged two correct
+test runs (1e6 and 1e9 y for 60Co); the bar is now 1e6 y, 1e12 y for primordial
+sources. **A data-swap replay must survive activation:** conda hooks reset
+`G4*DATA`, so an override exported before `env.sh` silently tests nothing.
+
 ## 2026-12-08: experimental-side test read: the failures are process, the silent traps are few
 
 36 runs (DeepSeek V4.1-Flash, offline, no skill, tolerances frozen first):
@@ -68,24 +85,3 @@ ships upstream source; an install guard handles the path limit instead.
 235U(n,f) within 4% of EXFOR 10950/14016 at 0.46, 0.97, 4.95, 14.0 MeV
 (numbers in `skills/yahfc/references/verification.md`). **Trap:** stdout
 carries NUL bytes, so a plain grep treats it as binary; always `grep -a`.
-
-## 2026-10-24: Gemini CLI support dropped
-
-**User ruling: Gemini CLI is retired upstream (personal accounts cut off
-2026-06-18, replaced by Antigravity), so nobody installs FUSION through it.**
-`gemini-extension.json` is gone and the READMEs no longer mention it.
-`fusion_init.py --agent gemini` became `--agent antigravity`: a canary line in
-`~/.gemini/GEMINI.md` showed up in an `agy -p` session, so that file is still
-where the setup marker belongs; Antigravity had no `--agent` value before. Plugin 0.3.1.
-
-## 2026-10-24: BAND skill (rose, surmise, Taweret); the reviews earned their keep
-
-**`skills/band/`, one umbrella skill (user ruling), surmise admitted without a journal paper
-(user ruling).** rose's own solver reproduces the n+90Zr KD02 cross-code case (1299.19050 mb vs
-FRESCO 1299.19061), confirming its spin-orbit convention is FRESCO's. Its emulator reproduces
-the ROSE paper's typical Fig. 5 accuracy but not the worst-case "1%" on the paper's own metric
-(0.7-5%), and the skill says so: an earlier version gated a softer metric and Codex rejected it.
-The Codex pass found nine defects in all, including spin-orbit prose off by 2 (rose passes 2l.s)
-and a `$HOME/.` bypass of the deletion guard. heliumx found four more, all install-side:
-no python3-venv, uv off PATH, openbt needing MPI and Eigen (conda-forge fixes it, user's
-suggestion), and the conda-built binary missing an rpath to libmpi. Mac and Linux VERIFY OK.

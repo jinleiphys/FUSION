@@ -2,6 +2,27 @@
 
 Older entries moved out of devlog.md to keep the auto-loaded portion under ~5 KB. NOT auto-imported.
 
+## 2026-10-24: Gemini CLI support dropped
+
+**User ruling: Gemini CLI is retired upstream (personal accounts cut off
+2026-06-18, replaced by Antigravity), so nobody installs FUSION through it.**
+`gemini-extension.json` is gone and the READMEs no longer mention it.
+`fusion_init.py --agent gemini` became `--agent antigravity`: a canary line in
+`~/.gemini/GEMINI.md` showed up in an `agy -p` session, so that file is still
+where the setup marker belongs; Antigravity had no `--agent` value before. Plugin 0.3.1.
+
+## 2026-10-24: BAND skill (rose, surmise, Taweret); the reviews earned their keep
+
+**`skills/band/`, one umbrella skill (user ruling), surmise admitted without a journal paper
+(user ruling).** rose's own solver reproduces the n+90Zr KD02 cross-code case (1299.19050 mb vs
+FRESCO 1299.19061), confirming its spin-orbit convention is FRESCO's. Its emulator reproduces
+the ROSE paper's typical Fig. 5 accuracy but not the worst-case "1%" on the paper's own metric
+(0.7-5%), and the skill says so: an earlier version gated a softer metric and Codex rejected it.
+The Codex pass found nine defects in all, including spin-orbit prose off by 2 (rose passes 2l.s)
+and a `$HOME/.` bypass of the deletion guard. heliumx found four more, all install-side:
+no python3-venv, uv off PATH, openbt needing MPI and Eigen (conda-forge fixes it, user's
+suggestion), and the conda-built binary missing an rpath to libmpi. Mac and Linux VERIFY OK.
+
 ## 2026-10-23: FUSION is a plugin; the opencode fork is retired
 
 **User ruling: stop maintaining the rebrand.** The fork only ever added a name

@@ -156,6 +156,21 @@
       ]
     },
     {
+      "name": "geant4",
+      "version": "93d419733543",
+      "files": [
+        "AGENTS.md",
+        "SKILL.md",
+        "examples/bench/CMakeLists.txt",
+        "examples/bench/g4bench.cc",
+        "references/verification.md",
+        "scripts/g4check.py",
+        "scripts/install_geant4.sh",
+        "scripts/parse_bench.py",
+        "scripts/verify_geant4.sh"
+      ]
+    },
+    {
       "name": "gibuu",
       "version": "2aac202c665c",
       "files": [

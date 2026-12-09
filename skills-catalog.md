@@ -62,7 +62,7 @@ Status legend: [ ] not started, [S] skill exists, [V] open-source status needs v
 
 - [ ] **OpenMC** — Monte Carlo neutron/photon transport, fully open.
 - [ ] **NJOY21** (LANL) — nuclear data processing, open.
-- [V] **Geant4** — huge; a skill is feasible but scope must be narrowed (physics-list selection + common nuclear setups).
+- [x] **Geant4** (Agostinelli et al., NIM A 506, 250 (2003), doi 10.1016/S0168-9002(03)01368-8; Allison et al. 2006, 2016; Geant4 Software License, gitlab.cern.ch/geant4/geant4). **SHIPPED 2026-12-09**, `skills/geant4/`, **TIER 2 with an analytic anchor**, scope narrowed by a model test rather than by guesswork: a small offline model (DeepSeek V4.1 Flash, no skill, 4 tasks x 3 runs) wrote working applications alone, so the skill carries only the silent traps it hit (the 1-year long-decay threshold since 11.2, HP filing of 3He(n,p)/10B(n,a)/6Li(n,t) as neutronInelastic, internal units, unwired scorers and unseeded runs), working habits, `g4check.py` (a static scan for the first two; 35 fixtures; on the 12 test trees it flags exactly the two that kept the trap), and an installer (PATH >= 11.2, else a private conda-forge 11.4.3 env). Benchmark: 3He(n,p) fraction for thermal neutrons through 2 cm at 4 atm against 1 - exp(-n sigma L) with the published 5333 b (0.65531 macOS, 0.65533 Linux vs 0.65633, the 0.15% being G4NDL's own 5318.5 b), and 60Co with the threshold read back (default 1 y: 0/200; raised: 200/200 with the 1173+1332 keV cascade). Two Codex adversarial passes (11 + 10 defects, all fixed and replayed). Details in `skills/geant4/references/verification.md`.
 - [x] excluded: MCNP (export-controlled), FLUKA/PHITS (restrictive licenses).
 
 ## Heavy-ion collisions and the equation of state (opened 2026-07-23)
