@@ -9,48 +9,59 @@ and each error sorted into "ROOT or the compiler reported it" and "silent".
 
 | Task | Result | What cost it |
 |---|---|---|
-| R1 low-count Gaussian peak on flat background, peak counts and error | 3/3 | 2 of 3 fitted a hand-written Poisson NLL with Minuit at error level 1 and printed 6.59 instead of 4.66 (√2); both caught it by comparing with `TH1::Fit("L")` |
+| R1 low-count Gaussian peak on flat background, peak counts and error | 3/3 | 2 of 3 fitted a hand-written Poisson NLL with Minuit at error level 1 and printed 6.573 (R1_0, Minuit2) and 6.590 (R1_2, TMinuit) instead of 4.66 (√2); both caught it by comparing with `TH1::Fit("L")` |
 | R2 hit grouping in a TTree (veto, threshold, 50 ns time window per detector) | 3/3 | nothing silent |
-| R3 weighted selection efficiency and its error | 2/3 | all 3 wrote `sqrt(Σ_pass w²)/Σw` first; R3_1 submitted it (0.0118 vs 0.0068), the others replaced it after a `TEfficiency` cross-check |
+| R3 weighted selection efficiency and its error | 2/3 | all 3 computed `sqrt(Σ_pass w²)/Σw`; R3_1 submitted it (0.0118 vs 0.0068), through two routes (a TTree loop and RDataFrame). R3_0 and R3_2 evaluated both forms in their first macro and kept the right one; R3_2's `TEfficiency` run then confirmed it |
 | R4 matching two trees by (run, event) | 3/3 | nothing silent |
 
 Every error ROOT or the compiler reported was recovered from. All three R1 runs chose the
-Poisson likelihood for the low-count fit on their own. This record is a single-model read
-(Claude), not cross-checked.
+Poisson likelihood for the low-count fit on their own. The harness records the model alias
+`deepseek-flash` and a network-isolated shell; the run files do not pin the served model
+revision. This read is Claude's; Codex re-read the R1 and R3 logs and corrected the details
+above.
 
 ## Benchmark runs, 2026-12-09, ROOT 6.40.04
 
 | Machine | Build | nll (N = 1000, seed 12345) | eff (N = 2000, 4000 toys, seed 12345) | Result |
 |---|---|---|---|---|
-| Linux x86-64 (helium5), conda-forge, ROOT on PATH | conda-forge GCC | τ̂ = 1.967995 = mean; error 0.062231 vs mean/√N 0.062233 (−4.3e-5); default level 1, 1.4143× | spread 0.013403, formula 0.013513 (+0.8%), TEfficiency = formula exactly, trap 1.73× | VERIFY OK, 1.2 s |
+| Linux x86-64 (helium5), conda-forge, ROOT on PATH | conda-forge GCC | τ̂ = 1.967995 = mean; error 0.062231 vs mean/√N 0.062233 (−4.3e-5); default level 1, 1.4143× | analytic SD 0.013533; toy spread 0.013403 (−1.0%), toy-averaged formula 0.013513 (−0.15%); TEfficiency = formula exactly; trap 1.73× | VERIFY OK, 1.2 s |
 | macOS Apple Silicon, conda-forge (install_root.sh) | conda-forge clang 18.1.8 | τ̂ = 1.967995 = mean; error 0.062232 vs 0.062233 (−3.0e-5); default level 1, 1.4143× | identical to Linux in every printed digit | VERIFY OK, 2 s (24 s with the installer's first validation) |
 
 The efficiency records agree bit for bit across the two platforms (same TRandom3 stream, no
 minimiser). The NLL errors differ in the fifth significant figure (0.0622316 vs 0.0622308),
-the minimiser's path, both within 4e-5 of the analytic value.
+the minimiser's path, within 3.0e-5 (macOS) and 4.3e-5 (Linux) of the analytic value.
 
-The efficiency anchor is the spread of ε over toy experiments, so it does not depend on any
-error formula. Its own precision is 1/√(2·4000) = 1.1%. Seeds 12345, 1, 2, 3 (Linux) put the
-formula averaged over the toys at −0.8%, +1.7%, +0.5%, +0.4% from the spread. The formula on
-one sample scatters by about ±3.5% around that average (its Σw² fluctuates with log-normal
-weights), which is why the gate uses the average: on the first draft, which compared the
-single-sample formula with a 2000-toy spread, seed 12345 sat 5% off and the gate would have
-been set against a fluctuation.
+The efficiency anchor is analytic and fixed by the generator alone: with weights
+w = exp(G(0, σ)) independent of a pass probability p, Var(ε) = p(1−p) E[w²]/(N E[w]²) =
+p(1−p) e^{σ²}/N, so SD = 0.013533 for p = 0.66, σ = 0.7, N = 2000 (Codex's exact finite-N value
+0.0135283). The toy spread is a second, formula-free estimate; its precision at 4000 toys is
+1/√(2·4000) = 1.1% (Codex: 1.117% from the fourth moment of these weights). Seeds 12345, 1, 2,
+3 (Linux) put the toy-averaged formula at +0.82%, −1.70%, −0.53%, −0.43% from the toy spread
+(formula/spread − 1). The formula on one sample scatters with a standard deviation of 2.5%
+around that average (its Σw² fluctuates), which is why the gate uses the average: the first
+draft compared the single-sample formula with a 2000-toy spread, seed 12345 sat 5% off, and
+the gate would have been set against a fluctuation.
 
 ## Guards shown to fire
 
-Each broken on a scratch copy by `references/replay.sh`, which asserts that every edit applied
-(2026-12-09, Linux and macOS, identical outcomes):
+`references/replay.sh` breaks each guard on a scratch copy, states the verdict it expects,
+and exits 1 if any case surprises it or an edit did not apply (2026-12-09, macOS and Linux,
+"replay: 0 unexpected" on both):
 
-| Change | Seen |
-|---|---|
-| nll fitted at the default error level | `VERIFY FAIL: check_bench nll: error level set to 1.0, not 0.5; error 0.08801 vs analytic 0.06223 (+4.14e-01) ...` |
-| efficiency error replaced by the trap formula | `VERIFY FAIL: check_bench eff: formula 0.0231865 vs toy spread 0.0134031 (+0.730, allowed 0.045); TEfficiency ... != formula` |
-| `TEfficiency` statistic changed from normal to Bayesian | `VERIFY FAIL: check_bench eff: TEfficiency 0.01306782 != formula 0.012909606` |
-| a field repeated in the result record | `VERIFY FAIL: check_bench nll: field seed given twice` |
-| the static NLL check disabled | `VERIFY FAIL: rootcheck selftest` |
-| bare token, wrong compiled-in version, `nan` error (parser alone) | each rejected with its reason |
-| everything restored | `VERIFY OK root=6.40.04 nll=pass eff=pass` |
+| Change | Expected | Seen |
+|---|---|---|
+| nll fitted at the default error level | FAIL | `error level set to 1.0, not 0.5; error 0.0880 vs analytic 0.0622 (+4.14e-01)` |
+| efficiency error replaced by the trap formula | FAIL | `formula 0.0231865 vs analytic 0.0135331 (+0.7133, allowed 0.01)` |
+| `TEfficiency` statistic changed from normal to Bayesian | FAIL | `TEfficiency 0.01306782 != formula 0.012909606` |
+| unit weights (the weighting removed) | FAIL | `toy spread 0.0105019 vs analytic 0.0135331 (-0.224, allowed 0.045)` |
+| pass probability 0.80 instead of 0.66 | FAIL | `toy mean 0.79974 is not the generator's 0.66` |
+| a field repeated in the record | FAIL | `field seed given twice` |
+| lifetime and errors negated | FAIL | `a lifetime or an error is not positive` |
+| default-level estimate replaced by 500 | FAIL | `default-level fit estimate 500.0 is not the sample mean` |
+| `check_bench.py` emptied | FAIL | `gate exit 0, verdict ''` (the verifier wants the token `GATE PASS <mode>`) |
+| the static NLL check disabled | FAIL | `rootcheck selftest` |
+| nothing changed | OK | `VERIFY OK root=6.40.04 nll=pass eff=pass` |
+| parser alone: bare token, header and library versions disagreeing, `nan` | FAIL | each with its reason |
 
 ## The static check on the test's own code
 
@@ -60,14 +71,59 @@ Each broken on a scratch copy by `references/replay.sh`, which asserts that ever
 |---|---|
 | R1_0 | `NLL_ERRORDEF` in `cross.C`, `scan.C`: both print `m->Errors()` of a Minuit2 NLL fit at level 1 |
 | R1_2 | `NLL_ERRORDEF` in `poisson_fit.C`, `tminuit_fit.C`: the same, through Minuit2 and TMinuit |
-| R3_1 | `WEIGHTED_EFF` in `ana.C:18`, `TMath::Sqrt(sw2p)/sw`, the submitted wrong error |
+| R3_1 | `WEIGHTED_EFF` in `ana.C:18`, `TMath::Sqrt(sw2p)/sw`, and `ana2.C:9`, the same through RDataFrame (`TMath::Sqrt(*numw2)/(*denw)`), both routes to the submitted wrong error |
 | R3_2 | `WEIGHTED_EFF` in `analyze.C:19`, `sqrt(W2pass)/W`, printed as a comparison beside the right formula; the submitted value came from `compute_result.C` (a diagnostic match, not a surviving error) |
 | the other eight | nothing |
 
 The first draft flagged four more files in R1_0 and R1_2: profile scans that minimise the NLL
 but use only its minimum value, where the error level does not matter. The check now also
-requires that errors be read back from the minimiser. Self-test: 18 fixtures, each bad case
-raising only its own check.
+requires that errors be read back from the minimiser. After the Codex pass the check briefly
+flagged R1_1's `ll.cpp` and `variants.cpp`, whose functions return `2*s` (twice the NLL, right
+at level 1); a `return 2*...` inside a function that takes the log now counts as a fix, and
+both are clear again. Self-test: 28 fixtures, each bad case raising only its own check.
+
+## Codex adversarial pass, 2026-12-09
+
+Three blockers and eleven further defects; all fixed and replayed (table above).
+
+1. Blocker: the efficiency gate compared numbers from the same program only, so unit weights,
+   a pass probability of 0.80, or the spread replaced by the formula all passed. Now an
+   analytic SD fixed by the generator, a toy-mean check, and the formula tested against it.
+2. Blocker: `VERIFY OK root=` named the header version; a prefix with 6.40.05 headers and
+   6.40.04 libraries passed. The bench now prints the loaded library's version too, both must
+   match; the include directory must lie inside the prefix and `CPATH` and its relatives are
+   cleared for the build.
+3. Blocker: an emptied checker passed and the replay did not notice. The verifier now needs
+   the token `GATE PASS <mode>`, and the replay asserts every expected verdict.
+4. The sqrt(2) holds for parabolic errors, not MINOS (factors 1.19 and 2.29 seen); native
+   `FCNBase` has no default level (`Up()` is the user's). Wording narrowed.
+5. Which interfaces set 0.5: `TH1::Fit "L"/"WL"`, RooFit `fitTo`; not `FitFCN`, not a
+   `RooMinimizer` on a custom function; a global `SetDefaultErrorDef` overrides `"L"`. Added.
+6. The `TEfficiency` low/up average fails at the edges (one side clipped) and with signed
+   weights. The skill now gives the formula as primary and `TEfficiency` as an interior check.
+7. The trap's size depends on the weights, not on ε alone (a 0.36× case exists). Reworded.
+8. Impossible records passed (negative lifetime and errors; trap errors ungated; the second
+   fit's estimate unchecked). Now gated.
+9. rootcheck missed R3_1's RDataFrame route. Fixed.
+10. rootcheck read fixes from strings, from unrelated `return 2*s`, and from settings made after
+    the errors were read; it flagged correct `Up()`, a level held in a variable,
+    `ExecuteCommand("SET ERR")`, and a yield over luminosity. Fixed with fixtures; the cases
+    it still cannot see are listed in SKILL.md.
+11. The installer accepted a failed activation and an interpreter exiting non-zero. Both must
+    now exit 0 in `env -i` (the interpreter call ends with `gSystem->Exit(0)`).
+12. The installer created the cache before trying PATH, deleted under `--force` before finding
+    conda, and reused an unmarked or symlinked `env`. Reordered and refused.
+13. Reversed signs of the four seed deviations, the scatter figure, and "within 4e-5". Fixed
+    above.
+14. History: R3_0 and R3_2 evaluated both forms in their first macro; R1 printed 6.573 and
+    6.590. Fixed above.
+15. Version strings like `6.40.bad` and seeds 0 or above 2^32−1 were accepted. Now refused.
+
+Confirmed by Codex: the analytic NLL error (exact inverse Hessian at UP 0.5), the toy spread
+as an anchor and its 1.1% precision, `FillWeighted` and the interior `TEfficiency` equality,
+the empty-bin advice (default chi-square drops empty bins, `"L"` gives the Poisson MLE), the
+fresh-build guard, the parser, the replayed mutations, and all three citations. Not done: a
+second Codex pass on these fixes.
 
 ## Install notes
 

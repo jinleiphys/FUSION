@@ -17,6 +17,9 @@
 //     and, independent of any formula, the standard deviation of eps over NTOY experiments
 //     (toys), each with fresh weights and outcomes. The formula is also averaged over the toys
 //     (err_formula_mean): a single sample's sum of w^2 fluctuates, the average does not.
+//     Absolute anchor, independent of this program: for weights independent of passing,
+//     Var(eps) = p(1-p) E[w^2] / (N E[w]^2) = p(1-p) exp(sigma^2) / N = 0.013533^2 for
+//     p = 0.66, sigma = 0.7, N = 2000 (exact finite-N value 0.0135283).
 //
 // Output: one line beginning "ROOTBENCH", key=value pairs.
 #include "Math/Factory.h"
@@ -26,6 +29,7 @@
 #include "TH1D.h"
 #include "TRandom3.h"
 #include "RVersion.h"
+#include "TROOT.h"
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -56,13 +60,13 @@ static int nll(long seed, long n) {
     if (k == 0) m->SetErrorDef(0.5);          // k == 1 keeps the default
     up[k] = m->ErrorDef();
     if (!m->Minimize()) { std::fprintf(stderr, "rootbench: minimisation failed (k=%d)\n", k); return 4; }
-    m->Hesse();
+    if (!m->Hesse()) { std::fprintf(stderr, "rootbench: Hesse failed (k=%d)\n", k); return 5; }
     est[k] = m->X()[0];
     err[k] = m->Errors()[0];
   }
-  std::printf("ROOTBENCH mode=nll root=%d seed=%ld n=%ld mean=%.10g tau_hat=%.10g err_half=%.10g "
-              "err_default=%.10g errordef_default=%g errordef_set=%g\n",
-              ROOT_VERSION_CODE, seed, n, mean, est[0], err[0], err[1], up[1], up[0]);
+  std::printf("ROOTBENCH mode=nll root=%d runtime=%d seed=%ld n=%ld mean=%.10g tau_hat=%.10g "
+              "tau_hat_default=%.10g err_half=%.10g err_default=%.10g errordef_default=%g errordef_set=%g\n",
+              ROOT_VERSION_CODE, gROOT->GetVersionCode(), seed, n, mean, est[0], est[1], err[0], err[1], up[1], up[0]);
   return 0;
 }
 
@@ -102,14 +106,22 @@ static int eff(long seed, long n, long ntoy) {
   }
   m1 /= ntoy; fm /= ntoy; tm /= ntoy;
   const double spread = std::sqrt((m2 / ntoy - m1 * m1) * ntoy / (ntoy - 1.));
-  std::printf("ROOTBENCH mode=eff root=%d seed=%ld n=%ld ntoy=%ld eps=%.10g err_formula=%.10g "
-              "err_trap=%.10g err_teff=%.10g err_formula_mean=%.10g err_trap_mean=%.10g toy_spread=%.10g\n",
-              ROOT_VERSION_CODE, seed, n, ntoy, s0.eps, s0.formula, s0.trap, s0.teff, fm, tm, spread);
+  std::printf("ROOTBENCH mode=eff root=%d runtime=%d seed=%ld n=%ld ntoy=%ld eps=%.10g err_formula=%.10g "
+              "err_trap=%.10g err_teff=%.10g err_formula_mean=%.10g err_trap_mean=%.10g toy_mean=%.10g "
+              "toy_spread=%.10g\n",
+              ROOT_VERSION_CODE, gROOT->GetVersionCode(), seed, n, ntoy, s0.eps, s0.formula, s0.trap, s0.teff,
+              fm, tm, m1, spread);
   return 0;
 }
 
 int main(int argc, char** argv) {
   const std::string mode = argc > 1 ? argv[1] : "";
+  // TRandom3: seed 0 means "random", and values above 2^32-1 wrap; both would make a run
+  // irreproducible under a seed it reports
+  if (argc > 2) {
+    const long sd = std::atol(argv[2]);
+    if (sd < 1 || sd > 4294967295L) { std::fprintf(stderr, "rootbench: SEED must be in [1, 2^32-1]\n"); return 2; }
+  }
   if (mode == "nll" && argc == 4) return nll(std::atol(argv[2]), std::atol(argv[3]));
   if (mode == "eff" && argc == 5) return eff(std::atol(argv[2]), std::atol(argv[3]), std::atol(argv[4]));
   std::fprintf(stderr, "usage: rootbench nll SEED N | rootbench eff SEED N NTOY\n");

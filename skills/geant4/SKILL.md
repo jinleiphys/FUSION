@@ -38,7 +38,7 @@ conda-forge) and Linux x86-64. Evidence in `references/verification.md`.
 ```bash
 out="$(skills/geant4/scripts/install_geant4.sh)"     # finds Geant4 >= 11.2 on PATH, or installs 11.4.3
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^GEANT4_ENV=//p')"
-[ -n "$ENVSH" ] && . "$ENVSH"                        # data-set variables, HDF5_ROOT, PATH
+[ -n "$ENVSH" ] && { set +u; . "$ENVSH"; }                     # data-set variables, HDF5_ROOT, PATH
 skills/geant4/scripts/verify_geant4.sh               # VERIFY OK ... (about 30 s)
 ```
 

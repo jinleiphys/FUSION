@@ -14,8 +14,11 @@ Checks (per file)
                  TMinuit, TFitter, ROOT::Fit::Fitter with FitFCN/SetFCN, iminuit), builds a
                  log-likelihood (a log call next to a likelihood name, or a negative log), and
                  reads parameter errors back from the minimizer, but never sets the error
-                 level to 0.5 (SetErrorDef(0.5), SetUp(0.5), "SET ERR 0.5", errordef = 0.5 or
-                 Minuit.LIKELIHOOD) nor returns twice the NLL. Minuit's default level is 1, the
+                 level to 0.5 in code before the first error is read (SetErrorDef(0.5) or a
+                 variable set to 0.5, SetUp(0.5), "SET ERR 0.5" also through ExecuteCommand,
+                 errordef = 0.5 or Minuit.LIKELIHOOD, FCNBase::Up() returning 0.5,
+                 RooMinimizer::setErrorLevel(0.5)), nor minimises twice the NLL (a function
+                 whose own body takes the log and returns 2*..., or 2*nll). Minuit's default level is 1, the
                  chi-square value, so every error of an NLL fit comes out sqrt(2) too large.
                  TH1::Fit with "L"/"WL" and RooFit set the level themselves and are not flagged.
   WEIGHTED_EFF   an efficiency error written as sqrt(<sum of w^2 over passing events>) divided by
@@ -34,20 +37,29 @@ import sys
 import tempfile
 
 EXT = (".C", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".py")
-MINIMIZER = re.compile(r"CreateMinimizer|Minuit2Minimizer|\bTMinuit\b|\bTFitter\b|"
-                       r"\bFitFCN\s*\(|\bSetFCN\s*\(|\bMinuit\s*\(|\bMinuit2\b|import\s+iminuit|from\s+iminuit")
+MINIMIZER = re.compile(r"CreateMinimizer|Minuit2Minimizer|\bTMinuit\b|\bTFitter\b|TVirtualFitter|"
+                       r"\bFitFCN\s*\(|\bSetFCN\s*\(|\bMinuit\s*\(|\bMinuit2\b|import\s+iminuit|from\s+iminuit|"
+                       r"\bRooMinimizer\b")
 LOGCALL = re.compile(r"(?:\blog|\bLog|::log|math\.log|np\.log|TMath::Log)\s*\(")
 LIKE = re.compile(r"nll|NLL|[Ll]ikelihood|\blnL\b|\blogL\b|\bLogL\b|\bloglik|\bLL\b|-\s*2\s*\*?\s*ln|"
                   r"-\s*(?:std::|TMath::|np\.|math\.)?[Ll]og\s*\(")
 # errors read back from the minimizer; a profile scan that only uses the minimum is not affected
 READS_ERR = re.compile(r"Errors\s*\(|GetParError|mnerrs|GetMinosError|CovMatrix|GetCovarianceMatrix|"
                        r"GetErrors|GetParameter\s*\(\s*\w+\s*,\s*\w+\s*,\s*\w+|\.errors\b|"
-                       r"\.covariance\b|\.minos\s*\(|ParError\s*\(|Error\s*\(\s*\d+\s*\)")
-FIX = re.compile(r"SetErrorDef\s*\(\s*0?\.50*\s*\)|SetUp\s*\(\s*0?\.50*\s*\)|SET\s+ERR\w*\s+0?\.5|"
-                 r"errordef\s*=\s*(?:0?\.5|Minuit\.LIKELIHOOD)|ErrorDef\s*\(\s*\)\s*=\s*0?\.5|"
-                 r"return\s+2(?:\.0*)?\s*\*|\b2(?:\.0*)?\s*\*\s*\(?\s*\w*(?:nll|NLL)\b")
-SQRT_OVER = re.compile(r"[Ss]qrt\s*\(\s*([A-Za-z_]\w*)\s*(?:\*\s*1(?:\.0*)?\s*)?\)\s*/\s*\(?\s*([A-Za-z_]\w*)")
+                       r"\.covariance\b|\.minos\s*\(|ParError\s*\(|Error\s*\(\s*\w+\s*\)|getError\s*\(")
+HALF = r"0?\.50*\b"
+FIX = re.compile(r"(?:SetErrorDef|SetUp|setErrorLevel|SetDefaultErrorDef)\s*\(\s*" + HALF + r"\s*\)|"
+                 r"SET\s+ERR\w*\s+" + HALF + r"|errordef\s*=\s*(?:" + HALF + r"|Minuit\.LIKELIHOOD)|"
+                 r"\bUp\s*\(\s*\)\s*(?:const)?\s*(?:override)?\s*\{\s*return\s+" + HALF + r"|"
+                 r"\b2(?:\.0*)?\s*\*\s*\(?\s*\w*(?:nll|NLL)\b")
+# the level passed as a variable that is set to 0.5 in the same file
+FIX_VAR = re.compile(r"(?:SetErrorDef|SetUp|setErrorLevel)\s*\(\s*([A-Za-z_]\w*)\s*\)|"
+                     r"ExecuteCommand\s*\(\s*\"SET ERR\w*\"\s*,\s*&?\s*([A-Za-z_]\w*)")
+NO_NLL_OBJ = re.compile(r"createNLL|fitTo\s*\(")    # RooFit's own NLL carries level 0.5
+SQRT_OVER = re.compile(r"[Ss]qrt\s*\(\s*\*?\s*([A-Za-z_]\w*)(?:\s*(?:->|\.)\s*GetValue\s*\(\s*\))?"
+                       r"\s*(?:\*\s*1(?:\.0*)?\s*)?\)\s*/\s*\(?\s*\*?\s*([A-Za-z_]\w*)")
 W2 = re.compile(r"(?i)w2|ww|wsq|w_sq|sumw2|sw2")
+WSUM = re.compile(r"(?i)^(?:sum_?w\w*|s_?w\w*|w|w_?(?:sum|tot|all)\w*|den\w*|tot\w*|all\w*|norm\w*)$")
 PASSN = re.compile(r"(?i)pass|num|sel|acc|(?:^|_)p(?:$|_)|w2p$|wwp$|sw2p")
 
 
@@ -97,16 +109,72 @@ def strip_comments(text, path):
     return "".join(out).splitlines()
 
 
+def code_only(lines, path):
+    """The same lines with string-literal contents blanked: a reminder printed in a string is
+    not a setting."""
+    q = "\"'" if path.endswith(".py") else "\""
+    return [re.sub(r'"(?:\\.|[^"\\])*"', '""', re.sub(r"'(?:\\.|[^'\\])*'", "''", l)) if "'" in q
+            else re.sub(r'"(?:\\.|[^"\\])*"', '""', l) for l in lines]
+
+
+def first(rx, lines):
+    return next((k for k, l in enumerate(lines, 1) if rx.search(l)), None)
+
+
+RET2 = re.compile(r"return\s+2(?:\.0*)?\s*\*")
+FHEAD = re.compile(r"\)\s*(?:const\s*)?(?:override\s*)?\{")
+
+
+def returns_twice_nll(code):
+    """Line of a 'return 2*...' whose own function body (from its header brace) has a log call."""
+    for i, l in enumerate(code, 1):
+        m = RET2.search(l)
+        if not m:
+            continue
+        j = i
+        while j >= 1 and not FHEAD.search(code[j - 1][: m.start()] if j == i else code[j - 1]):
+            j -= 1
+        if j < 1:
+            continue
+        head = code[j - 1]
+        start = list(FHEAD.finditer(head[: m.start()] if j == i else head))[-1].end()
+        span = "\n".join([head[start:]] + code[j:i - 1] + ([l[: m.start()]] if j != i else []))
+        if j == i:
+            span = l[start: m.start()]
+        if LOGCALL.search(span):
+            return i
+    return None
+
+
+def has_fix(code, lines):
+    """Line of the first effective error-level setting, or None."""
+    k = first(FIX, code)
+    r = returns_twice_nll(code)
+    if r is not None:
+        k = r if k is None else min(k, r)
+    body = "\n".join(lines)
+    for i, l in enumerate(lines, 1):
+        for m in FIX_VAR.finditer(l):
+            v = m.group(1) or m.group(2)
+            if re.search(r"\b" + re.escape(v) + r"\s*(?:=|\{)\s*" + HALF, body):
+                k = i if k is None else min(k, i)
+    return k
+
+
 def scan(paths):
     findings = []
     for f in files_of(paths):
         with open(f, errors="replace") as fh:
             lines = strip_comments(fh.read(), f)
-        body = "\n".join(lines)
-        # ---- NLL_ERRORDEF
-        if (MINIMIZER.search(body) and LIKE.search(body) and LOGCALL.search(body)
-                and READS_ERR.search(body) and not FIX.search(body)):
-            i = next(k for k, l in enumerate(lines, 1) if MINIMIZER.search(l))
+        code = code_only(lines, f)
+        body = "\n".join(code)
+        # ---- NLL_ERRORDEF: the level must be set (in code, not in a string) before errors are read
+        read = first(READS_ERR, code)
+        fix = has_fix(code, lines)
+        roofit_own = re.search(r"\bRooMinimizer\b", body) and NO_NLL_OBJ.search(body)
+        if (MINIMIZER.search(body) and LIKE.search(body) and LOGCALL.search(body) and read
+                and not roofit_own and (fix is None or fix > read)):
+            i = first(MINIMIZER, code)
             findings.append(("NLL_ERRORDEF", f, i,
                 "a log-likelihood is minimised here but the error level is never set to 0.5: Minuit's "
                 "default (1, for chi-square) makes every error sqrt(2) too large. Call "
@@ -115,7 +183,7 @@ def scan(paths):
         # ---- WEIGHTED_EFF
         for i, l in enumerate(lines, 1):
             for m in SQRT_OVER.finditer(l):
-                if W2.search(m.group(1)) and PASSN.search(m.group(1)):
+                if W2.search(m.group(1)) and PASSN.search(m.group(1)) and WSUM.search(m.group(2)):
                     findings.append(("WEIGHTED_EFF", f, i,
                         f"efficiency error as sqrt({m.group(1)})/{m.group(2)}: numerator only, the "
                         "pass/total correlation is dropped (about 1.7x too large at eps=0.66). Use "
@@ -141,9 +209,18 @@ CASES = {
                                   'TMinuit *gm = new TMinuit(1); gm->SetFCN(fcn); gm->Migrad(); gm->GetParameter(0, v, e);\n'}, {"NLL_ERRORDEF"}),
     "nll_bad_iminuit": ({"fit.py": 'from iminuit import Minuit\nimport numpy as np\ndef nll(tau): return np.sum(np.log(tau) + t/tau)\nm = Minuit(nll, tau=1.0)\nm.migrad()\nprint(m.errors["tau"])\n'}, {"NLL_ERRORDEF"}),
     "nll_bad_fix_in_comment": ({"fit.C": NLL_FCN + MIN + '// m->SetErrorDef(0.5);\n'}, {"NLL_ERRORDEF"}),
-    "nll_bad_fix_in_string": ({"fit.C": NLL_FCN + MIN + 'printf("remember SetErrorDef(0.5)\\n");\n'.replace('SetErrorDef(0.5)', 'SetErrorDef 0.5')}, {"NLL_ERRORDEF"}),
+    "nll_bad_fix_in_string": ({"fit.C": NLL_FCN + MIN + 'printf("remember m->SetErrorDef(0.5);\\n");\n'}, {"NLL_ERRORDEF"}),
+    "nll_bad_unrelated_twice": ({"fit.C": NLL_FCN + MIN + 'double other(double s){ return 2*s; }\n'}, {"NLL_ERRORDEF"}),
+    "nll_bad_iminuit_late": ({"fit.py": 'from iminuit import Minuit\nimport numpy as np\ndef nll(tau): return np.sum(np.log(tau) + t/tau)\nm = Minuit(nll, tau=1.0)\nm.migrad()\nprint(m.errors["tau"])\nm.errordef = Minuit.LIKELIHOOD\n'}, {"NLL_ERRORDEF"}),
+    "nll_bad_fitfcn": ({"fit.C": NLL_FCN + 'ROOT::Fit::Fitter fitter; fitter.FitFCN(f, p0);\nauto e = fitter.Result().Error(0);\n'}, {"NLL_ERRORDEF"}),
+    "nll_good_fcnbase_up": ({"fit.C": 'struct F : ROOT::Minuit2::FCNBase { double operator()(const std::vector<double>& p) const { double s=0; for(auto t:v) s+=std::log(p[0])+t/p[0]; return s; } // nll\n double Up() const override { return .5; } };\nROOT::Minuit2::MnMigrad mig(F(), p0); auto mn = mig(); auto e = mn.UserState().Error(0);\n'}, set()),
+    "nll_good_return_twice": ({"fit.C": NLL_FCN.replace('return s;', 'return 2*s;') + MIN}, set()),
+    "nll_good_return_twice_multiline": ({"fit.C": 'double nllM(const double* p){\n  double s = 0;\n  for (int i = 0; i < n; ++i) { double m = p[0]; s += m - y[i]*log(m); }\n  return 2*s;\n}\n' + MIN.replace('SetFunction(f)', 'SetFunction(fn)')}, set()),
+    "nll_good_errordef_var": ({"fit.C": NLL_FCN + 'constexpr double level = .5;\n' + MIN.replace('m->Minimize', 'm->SetErrorDef(level);\nm->Minimize')}, set()),
+    "nll_good_execute_set_err": ({"fit.C": 'void fcn(int&,double*,double&f,double*p,int){ f=0; for(auto t:v) f += -TMath::Log(pdf(t,p)); }\n'
+                                          'TVirtualFitter* vf = TVirtualFitter::Fitter(0,1); vf->SetFCN(fcn); double level=0.5; vf->ExecuteCommand("SET ERR",&level,1); vf->ExecuteCommand("MIGRAD",0,0); double e = vf->GetParError(0);\n'}, set()),
     "nll_good_errordef": ({"fit.C": NLL_FCN + MIN.replace('m->Minimize', 'm->SetErrorDef(0.5);\nm->Minimize')}, set()),
-    "nll_good_twice": ({"fit.C": NLL_FCN.replace('return s;', 'return 2.0*s;') + MIN}, set()),
+    "nll_good_twice": ({"fit.C": NLL_FCN.replace('double s=0;', 'double nll=0;').replace('s+=', 'nll+=').replace('return s;', 'return 2.0*nll;') + MIN}, set()),
     "nll_good_tminuit_up": ({"fit.C": 'void fcn(int&,double*,double&f,double*p,int){ f=0; for(auto t:v) f += -TMath::Log(pdf(t,p)); } // nll\n'
                                      'TMinuit *gm = new TMinuit(1); gm->SetFCN(fcn); gm->SetErrorDef(0.5); gm->Migrad();\n'}, set()),
     "nll_good_iminuit": ({"fit.py": 'from iminuit import Minuit\nimport numpy as np\ndef nll(tau): return np.sum(np.log(tau) + t/tau)\nm = Minuit(nll, tau=1.0)\nm.errordef = Minuit.LIKELIHOOD\nm.migrad()\n'}, set()),
@@ -155,6 +232,8 @@ CASES = {
     "eff_bad_W2pass": ({"ana.C": 'double err_p = sqrt(W2pass)/W;\n'}, {"WEIGHTED_EFF"}),
     "eff_good_formula": ({"ana.C": 'double err = std::sqrt(sw2p*(1-eff)*(1-eff) + sw2f*eff*eff)/sw;\n'}, set()),
     "eff_good_unweighted": ({"ana.C": 'double err = sqrt(eff*(1-eff)/n);\n'}, set()),
+    "eff_bad_rdf": ({"ana2.C": 'auto numw2 = df.Filter("pass").Sum("w2");\nauto denw = df.Sum("w");\ndouble err = TMath::Sqrt(*numw2)/(*denw);\n'}, {"WEIGHTED_EFF"}),
+    "eff_good_yield_over_lumi": ({"ana.C": 'double xs_err = sqrt(sumw2_sel)/lumi;\n'}, set()),
     "eff_good_in_comment": ({"ana.C": '// wrong: sqrt(sw2p)/sw\ndouble err = std::sqrt(sw2p*(1-eff)*(1-eff) + sw2f*eff*eff)/sw;\n'}, set()),
 }
 

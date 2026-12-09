@@ -19,6 +19,29 @@ PIN="6.40.04"
 
 ROOT_IN="${FUSION_ROOT_DIR:-$HOME/.cache/fusion/root}"
 case "$ROOT_IN" in /*) : ;; *) log "FUSION_ROOT_DIR must be an absolute path"; exit 1 ;; esac
+
+new_enough () {  # $1 = version string, strictly MAJOR.MINOR.PATCH or MAJOR.MINOR/PATCH; >= 6.30
+  [[ "$1" =~ ^([0-9]+)\.([0-9]+)[./]([0-9]+)$ ]] || return 1
+  local maj=$((10#${BASH_REMATCH[1]})) min=$((10#${BASH_REMATCH[2]}))
+  [ "$maj" -gt 6 ] || { [ "$maj" -eq 6 ] && [ "$min" -ge 30 ]; }
+}
+FORCE=0; [ "${1:-}" = "--force" ] && FORCE=1
+
+# 1. already on PATH, checked before anything is created. A root-config from the cached
+# environment (its bin on PATH without env.sh sourced) is not taken as is: route 2 activates it.
+if [ $FORCE -eq 0 ] && command -v root-config >/dev/null 2>&1; then
+  onpath="$(cd "$(root-config --prefix 2>/dev/null || echo /nonexistent)" 2>/dev/null && pwd -P || true)"
+  cached="$(cd "$ROOT_IN/env" 2>/dev/null && pwd -P || echo "$ROOT_IN/env")"
+  if [ -n "$onpath" ] && [ "$onpath" != "$cached" ]; then
+    v="$(root-config --version 2>/dev/null || true)"
+    if new_enough "$v"; then
+      log "using ROOT $v from PATH ($(command -v root-config))"
+      echo "ROOT_ENV="; echo "ROOT_VERSION=$v"; echo "ROOT_PREFIX=$(root-config --prefix)"; exit 0
+    fi
+    log "root-config on PATH reports '$v' (not a version >= 6.30); using the cached environment instead"
+  fi
+fi
+
 mkdir -p "$ROOT_IN"
 CACHE="$(cd "$ROOT_IN" && pwd -P)"
 HOME_C="$(cd "$HOME" && pwd -P)"
@@ -30,41 +53,18 @@ ENV="$CACHE/env"
 MARK="$ENV/.fusion-root-owned"
 ENVSH="$CACHE/env.sh"
 
-new_enough () {  # $1 = version string; true if >= 6.30
-  local maj min
-  maj="${1%%.*}"; min="${1#*.}"; min="${min%%[./]*}"
-  [[ "$maj" =~ ^[0-9]+$ && "$min" =~ ^[0-9]+$ ]] || return 1
-  [ "$maj" -gt 6 ] || { [ "$maj" -eq 6 ] && [ "$min" -ge 30 ]; }
-}
-
-FORCE=0; [ "${1:-}" = "--force" ] && FORCE=1
-
-# 1. already on PATH. A root-config from the cached environment (its bin on PATH without
-# env.sh sourced) is not taken as is: route 2 activates it properly.
-onpath=""
-if command -v root-config >/dev/null 2>&1; then
-  onpath="$(cd "$(root-config --prefix 2>/dev/null || echo /nonexistent)" 2>/dev/null && pwd -P || true)"
+# 2./3. the cached conda environment: ours only if it is a real directory with the marker
+if [ -L "$ENV" ]; then log "$ENV is a symbolic link; not using or deleting it"; exit 1; fi
+if [ -e "$ENV" ] && [ ! -f "$MARK" ]; then
+  log "$ENV exists but was not made by this script; remove it or set FUSION_ROOT_DIR"; exit 1
 fi
-if [ $FORCE -eq 0 ] && [ -n "$onpath" ] && [ "$onpath" != "$(cd "$ENV" 2>/dev/null && pwd -P || echo "$ENV")" ]; then
-  v="$(root-config --version 2>/dev/null || true)"
-  if new_enough "$v"; then
-    log "using ROOT $v from PATH ($(command -v root-config))"
-    echo "ROOT_ENV="; echo "ROOT_VERSION=$v"; echo "ROOT_PREFIX=$(root-config --prefix)"; exit 0
-  fi
-  log "root-config on PATH reports '$v' (< 6.30); provisioning $PIN in $ENV instead"
-fi
-
-# 2./3. the cached conda environment
+CONDA=""
+for c in micromamba mamba conda; do command -v "$c" >/dev/null 2>&1 && { CONDA="$c"; break; }; done
 if [ $FORCE -eq 1 ] && [ -d "$ENV" ]; then
-  [ -f "$MARK" ] || { log "$ENV has no ownership marker; not deleting it"; exit 1; }
+  [ -n "$CONDA" ] || { log "--force needs conda, mamba or micromamba to rebuild; nothing deleted"; exit 1; }
   rm -rf "${ENV:?}"
 fi
 if [ ! -x "$ENV/bin/root-config" ]; then
-  if [ -d "$ENV" ] && [ ! -f "$MARK" ]; then
-    log "$ENV exists but was not made by this script; remove it or set FUSION_ROOT_DIR"; exit 1
-  fi
-  CONDA=""
-  for c in micromamba mamba conda; do command -v "$c" >/dev/null 2>&1 && { CONDA="$c"; break; }; done
   [ -n "$CONDA" ] || { log "no conda, mamba or micromamba found: install Miniforge, or put ROOT >= 6.30 on PATH"; exit 1; }
   SUB=""
   [ "$(uname -s)-$(uname -m)" = "Darwin-arm64" ] && SUB="CONDA_SUBDIR=osx-arm64"   # an x86 conda on Apple Silicon
@@ -90,11 +90,12 @@ for f in "$ENV"/etc/conda/activate.d/*.sh; do [ -f "\$f" ] && . "\$f"; done
 EOF
 # Validate in a CLEAN environment, so nothing inherited (a PATH ROOT, an earlier activation)
 # can satisfy the check: the version, and that ROOT's interpreter actually starts.
+# Activation and the interpreter must both succeed (exit 0), not merely print the right text.
 clean () { env -i HOME="$HOME" PATH=/usr/bin:/bin TMPDIR="${TMPDIR:-/tmp}" bash -c "$1" _ "$TMPENV"; }
-v="$(clean 'set +u; . "$1" >/dev/null 2>&1; root-config --version' || true)"
+v="$(clean 'set +u; . "$1" >/dev/null 2>&1 || exit 9; root-config --version' || echo "(activation failed)")"
 [ "$v" = "$PIN" ] || { rm -f "$TMPENV"; log "cached environment reports ROOT '$v', expected $PIN; run with --force"; exit 1; }
-ok="$(clean 'set +u; . "$1" >/dev/null 2>&1; root -l -b -q -e "printf(\"%d\\n\", 6*7);" 2>/dev/null | tail -1' || true)"
-[ "$ok" = 42 ] || { rm -f "$TMPENV"; log "ROOT's interpreter does not start in $ENV (got '$ok'); run with --force"; exit 1; }
+ok="$(clean 'set +u; . "$1" >/dev/null 2>&1 || exit 9; o="$(root -l -b -q -e "printf(\"%d\\n\", 6*7); gSystem->Exit(0);" 2>/dev/null)" || exit 8; printf "%s" "$o" | tail -1' || echo "(failed)")"
+[ "$ok" = 42 ] || { rm -f "$TMPENV"; log "ROOT's interpreter does not start cleanly in $ENV (got '$ok'); run with --force"; exit 1; }
 mv -f "$TMPENV" "$ENVSH"
 log "ROOT $v ready in $ENV"
 echo "ROOT_ENV=$ENVSH"; echo "ROOT_VERSION=$v"; echo "ROOT_PREFIX=$ENV"

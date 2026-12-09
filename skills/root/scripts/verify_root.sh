@@ -34,11 +34,18 @@ VER="$(printf '%s\n' "$out" | sed -n 's/^ROOT_VERSION=//p' | tail -1)"
 PREFIX="$(printf '%s\n' "$out" | sed -n 's/^ROOT_PREFIX=//p' | tail -1)"
 # shellcheck disable=SC1090
 if [ -n "$ENVSH" ]; then set +u; . "$ENVSH" >/dev/null 2>&1; set -u; fi
+[[ "$VER" =~ ^[0-9]+\.[0-9]+[./][0-9]+$ ]] || fail "installer reported a malformed ROOT version '$VER'"
 RC="$PREFIX/bin/root-config"
 [ -n "$PREFIX" ] && [ -x "$RC" ] || fail "installer reported no usable prefix ('$PREFIX')"
 [ "$("$RC" --version)" = "$VER" ] || fail "root-config in $PREFIX does not report $VER"
 log "ROOT $VER at $PREFIX"
 
+INC="$("$RC" --incdir)"
+case "$(cd "$INC" 2>/dev/null && pwd -P)/" in "$(cd "$PREFIX" && pwd -P)/"*) : ;;
+  *) fail "root-config --incdir ($INC) is not inside $PREFIX" ;; esac
+[ -f "$INC/RVersion.h" ] || fail "no RVersion.h in $INC"
+# headers and libraries must come from this prefix only, not from the caller's search paths
+unset CPATH CPLUS_INCLUDE_PATH C_INCLUDE_PATH LIBRARY_PATH
 B="$(mktemp -d "${TMPDIR:-/tmp}/rootbench.XXXXXX")"
 if [ "${R_V_KEEP:-0}" = 1 ]; then log "keeping $B"; else trap 'rm -rf "$B"' EXIT; fi
 # shellcheck disable=SC2046
@@ -49,7 +56,8 @@ WANT="$(printf '%s' "$VER" | awk -F'[./]' '{printf "%d", $1*65536 + $2*256 + $3}
 log "built $B/rootbench"
 
 SEED="${R_V_SEED:-12345}"
-[[ "$SEED" =~ ^[0-9]+$ ]] || fail "R_V_SEED must be a non-negative integer"
+[[ "$SEED" =~ ^[1-9][0-9]{0,9}$ ]] && [ "$SEED" -le 4294967295 ] \
+  || fail "R_V_SEED must be an integer in [1, 2^32-1] (TRandom3: 0 means random, larger values wrap)"
 NRUN=0
 REC=""
 run () {  # args... -> sets REC to the one ROOTBENCH record; call directly, never inside $(...)
@@ -62,10 +70,11 @@ run () {  # args... -> sets REC to the one ROOTBENCH record; call directly, neve
   REC="$(grep '^ROOTBENCH ' "$L")"
 }
 
-gate () {  # mode seed n ntoy: the verdict of check_bench.py on REC, its reason in the FAIL line
-  local msg
-  if msg="$(python3 "$HERE/check_bench.py" "$@" "$WANT" <<<"$REC" 2>&1)"; then echo "$msg" >&2
-  else echo "record: $REC" >&2; fail "$msg"; fi
+gate () {  # mode seed n ntoy: check_bench.py must exit 0 AND print exactly "GATE PASS <mode>"
+  local verdict rc
+  set +e; verdict="$(python3 "$HERE/check_bench.py" "$@" "$WANT" <<<"$REC" 2>"$B/gate.err")"; rc=$?; set -e
+  if [ $rc -eq 0 ] && [ "$verdict" = "GATE PASS $1" ]; then cat "$B/gate.err" >&2
+  else echo "record: $REC" >&2; fail "$(cat "$B/gate.err") (gate exit $rc, verdict '$verdict')"; fi
 }
 run nll "$SEED" 1000;      gate nll "$SEED" 1000 0
 run eff "$SEED" 2000 4000; gate eff "$SEED" 2000 4000
