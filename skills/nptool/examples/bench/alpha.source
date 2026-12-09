@@ -1,0 +1,11 @@
+% Point source at the origin, 5.486 MeV alphas, isotropic over the full sphere.
+Isotropic
+ EnergyLow= 5.486 MeV
+ EnergyHigh= 5.486 MeV
+ HalfOpenAngleMin= 0 deg
+ HalfOpenAngleMax= 180 deg
+ x0= 0 mm
+ y0= 0 mm
+ z0= 0 mm
+ Particle= alpha
+ ExcitationEnergy= 0 MeV

@@ -1,0 +1,25 @@
+% 132Sn(d,p)133Sn(g.s.) in inverse kinematics, 1320 MeV total beam energy, no emittance,
+% protons isotropic in the centre of mass (flat.txt is a flat cross section shipped in
+% $NPTOOL/Inputs/CrossSection), only the proton shot.
+Beam
+  Particle= 132Sn
+  Energy= 1320 MeV
+  SigmaEnergy= 0 MeV
+  SigmaThetaX= 0 deg
+  SigmaPhiY= 0 deg
+  SigmaX= 0 mm
+  SigmaY= 0 mm
+  MeanThetaX= 0 deg
+  MeanPhiY= 0 deg
+  MeanX= 0 mm
+  MeanY= 0 mm
+TwoBodyReaction
+  Beam= 132Sn
+  Target= 2H
+  Light= 1H
+  Heavy= 133Sn
+  ExcitationEnergyLight= 0.0 MeV
+  ExcitationEnergyHeavy= 0.0 MeV
+  CrossSectionPath= flat.txt CSR
+  ShootLight= 1
+  ShootHeavy= 0

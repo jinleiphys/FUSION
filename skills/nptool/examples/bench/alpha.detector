@@ -1,0 +1,15 @@
+% One SSSD on the beam axis facing a point source at the origin. The target block is kept
+% 500 mm upstream so it cannot shadow anything (npsimulation expects a target).
+Target
+ Thickness= 0.1 micrometer
+ Radius= 30 mm
+ Material= CD2
+ Angle= 0 deg
+ X= 0 mm
+ Y= 0 mm
+ Z= -500 mm
+SSSD
+ THETA= 0 deg
+ PHI= 0 deg
+ R= 100 mm
+ BETA= 0 0 0 deg

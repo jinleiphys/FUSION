@@ -1,0 +1,14 @@
+% 0.1 um CD2 target at the origin; one SSSD at 130 deg (backward), 60 mm.
+Target
+ Thickness= 0.1 micrometer
+ Radius= 30 mm
+ Material= CD2
+ Angle= 0 deg
+ X= 0 mm
+ Y= 0 mm
+ Z= 0 mm
+SSSD
+ THETA= 130 deg
+ PHI= 0 deg
+ R= 60 mm
+ BETA= 0 0 0 deg

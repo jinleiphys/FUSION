@@ -1,0 +1,19 @@
+% alpha.detector with a line "SSSDArray" directly above the SSSD block. NPTool's own example
+% Inputs/DetectorConfiguration/SSSD.detector has that line with a comment line under it; copied
+% without the comment (as one test run did), the parser adds "SSSD" to the "SSSDArray" block and
+% the detector disappears: no error, exit 0, no SSSD branch in the output tree.
+Target block instead, it removes the target.)
+Target
+ Thickness= 0.1 micrometer
+ Radius= 30 mm
+ Material= CD2
+ Angle= 0 deg
+ X= 0 mm
+ Y= 0 mm
+ Z= -500 mm
+SSSDArray
+SSSD
+ THETA= 0 deg
+ PHI= 0 deg
+ R= 100 mm
+ BETA= 0 0 0 deg
