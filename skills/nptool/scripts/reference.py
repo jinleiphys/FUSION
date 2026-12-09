@@ -6,6 +6,8 @@
                                             (He4_Al.SRIM, He4_Si.SRIM)
     reference.py dp [NPHI]                  hit fraction of the (d,p) case (kinematics, quadrature)
     reference.py eloss SRIM_TABLE           residual energies of the eloss case (table integration)
+    reference.py closure DUMP               missing-mass excitation energy of 133Sn, event by
+                                            event, from count.C's kinematics dump
 Each prints one line "REF mode=... key=value ...".
 
 Geometry, read from NPSimulation/Detectors/SSSD at the pinned commit: the silicon is a 50 x 50
@@ -123,6 +125,31 @@ def dp(nphi=720, ncos=4000):
     print(f"REF mode=dp d_mm={d:.3f} frac={hit / (ncos * nphi):.8f} ncos={ncos} nphi={nphi}")
 
 
+def closure(path):
+    """Ex = missing mass - m(133Sn) from the beam energy at the vertex and the proton's lab
+    energy and angle; a correct ground-state simulation gives 0 in every event, up to the
+    difference between NPTool's mass table and AME2020."""
+    mb = nuclear_mass(132, 50, -76546.6)
+    mt = nuclear_mass(2, 1, 13135.7)
+    mp = nuclear_mass(1, 1, 7288.97)
+    mr = nuclear_mass(133, 50, -70873.9)
+    ex = []
+    for line in open(path):
+        tb, tp, c = (float(v) for v in line.split())
+        Eb, Ep = tb + mb, tp + mp
+        pb, pp = math.sqrt(Eb * Eb - mb * mb), math.sqrt(Ep * Ep - mp * mp)
+        E4 = Eb + mt - Ep
+        p4sq = pb * pb + pp * pp - 2 * pb * pp * c
+        ex.append(math.sqrt(E4 * E4 - p4sq) - mr)
+    n = len(ex)
+    if n == 0:
+        sys.exit("closure: empty dump")
+    mean = sum(ex) / n
+    rms = math.sqrt(sum((e - mean) ** 2 for e in ex) / n)
+    print(f"REF mode=closure n={n} ex_mean_kev={1000 * mean:.4f} ex_rms_kev={1000 * rms:.4f} "
+          f"ex_maxabs_kev={1000 * max(abs(e) for e in ex):.4f}")
+
+
 def eloss(table):
     E, S = [], []
     for line in open(table):
@@ -158,5 +185,7 @@ if __name__ == "__main__":
         dp(int(sys.argv[2]) if len(sys.argv) > 2 else 720)
     elif mode == "eloss" and len(sys.argv) == 3:
         eloss(sys.argv[2])
+    elif mode == "closure" and len(sys.argv) == 3:
+        closure(sys.argv[2])
     else:
         sys.exit(__doc__)

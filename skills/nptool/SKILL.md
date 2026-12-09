@@ -42,7 +42,7 @@ in `references/verification.md`.
 out="$(skills/nptool/scripts/install_nptool.sh)"          # first run: download and build, 20 to 60 min
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^NPTOOL_ENV=//p')"
 set +u; . "$ENVSH"; set -u                                 # conda hooks read unset variables
-skills/nptool/scripts/verify_nptool.sh                     # VERIFY OK ... (about 6 min)
+skills/nptool/scripts/verify_nptool.sh                     # VERIFY OK ... (about 10 min)
 ```
 
 Everything goes under `~/.cache/fusion/nptool`: a conda-forge environment (ROOT 6.32,
@@ -53,20 +53,21 @@ environment without finishing, micromamba solved it in 48 seconds. Only the dete
 `NPTOOL_DETLIST` are built (default `SSSD`); for others, for example
 `NPTOOL_DETLIST="SSSD MUST2 AnnularS1" install_nptool.sh --rebuild`.
 
-The one source patch: at the pinned commit the alpha pile-up event generator does not
-compile. Its build entry names a file that does not exist (`...AlphaPileUp.cc`; the file is
-`...AlphaPileup.cc`), and the file itself has two compile errors (a `GetDouble` call without
-its unit argument, and `theta` defined twice, once in degrees and once in radians), so upstream
-has never compiled it. Fixing it would mean guessing its physics, so the installer leaves that
-one generator out of the build (its build entry, its `#include`, its block in
-`PrimaryGeneratorAction.cc`) and changes nothing else; an `AlphaPileUp` block in an event file
-is therefore ignored.
+No source is changed. One thing is repaired on macOS: the pinned commit holds two event
+generators whose file names differ only in case (`EventGeneratorAlphaPileUp`, built and
+working, and `EventGeneratorAlphaPileup`, an unbuilt draft that does not compile). A
+case-insensitive filesystem keeps one file per name, and the checkout can leave the draft
+where the build expects the working one; the installer writes the working files back from git
+and checks their hashes. On Linux the checkout is already right. If your network cannot reach
+`gitlab.in2p3.fr`, set `NPTOOL_REPO` to another copy holding the pinned commit.
 
 ## The recipe
 
 Work in a directory of your own, with these files (`examples/bench/` has complete ones):
 
-1. **`project.config`**, so the output lands here and not in the shared
+0. `mkdir -p out` first: if the output directory is missing, npsimulation runs every event,
+   prints a full summary, exits 0, and writes nothing (ROOT only logs "not writable").
+1. **`project.config`**, so the output lands in `./out` and not in the shared
    `$NPTOOL/Outputs/Simulation` (where every run of every user collides). Give **every** path:
    with this file present NPTool takes all paths from it and leaves the missing ones empty.
    ```
@@ -78,7 +79,9 @@ Work in a directory of your own, with these files (`examples/bench/` has complet
     EnergyLoss= /full/path/to/nptool/Inputs/EnergyLoss/
    ```
 2. **A detector file** (`-D`): a `Target` block, then one block per detector. Block names start
-   in column 0, every key line is indented, `%` starts a comment.
+   in column 0, every key line is indented with spaces (not a tab), angles carry `deg`
+   (`THETA= 2 rad` is silently read as another angle), and a line containing `%` anywhere is a
+   comment as a whole, so never put a comment after a key.
    ```
    Target
     Thickness= 0.1 micrometer
@@ -102,7 +105,7 @@ Work in a directory of your own, with these files (`examples/bench/` has complet
    ```bash
    npsimulation -D my.detector -E my.reaction -O run1 -B run.mac --random-seed 1 > run1.log 2>&1 \
      || { tail -30 run1.log; exit 1; }
-   grep "Adding Detector" run1.log          # every detector you defined must appear here
+   grep -E "Adding Detector|detectors found" run1.log   # every detector you defined, and the count
    ```
    `-O run1` writes `./out/run1.root`. An absolute path after `-O` does not work (the output
    path is always put in front).
@@ -125,38 +128,42 @@ Library use needs no simulation: `gSystem->Load("libNPPhysics")`, then for examp
    unindented line and adds the next line to it without checking it, so two block names on
    consecutive lines merge and the second detector (or the target) is never built. NPTool's
    example `SSSD.detector` has `SSSDArray` over `SSSD` with a comment line between them, which
-   is what saves it; one test run copied it without the comment and its SSSD vanished. An
-   unindented key line (`A= ...`) is read as a block start the same way (NPTool's own
-   `e611.detector` has four). Check that `Adding Detector <name>` appears in the log for each
-   detector, or run `npcheck.py`.
-2. **Every run is the same run unless seeded.** Without `--random-seed`, npsimulation uses the
-   same default seed: two runs of 200000 alphas gave 3658 hits each (seed 2 gave 3640).
-   Pooling unseeded runs counts one run several times. Give each run its own seed.
-3. **Outputs go to a shared directory, and a partial `project.config` loses paths.** See
-   recipe step 1. Without `project.config` every output goes to `$NPTOOL/Outputs/Simulation`,
-   overwriting runs of the same name; with one that lacks `EnergyLoss`, energy-loss tables are
-   not found.
+   is what saves it; one test run copied it without the comment and its SSSD vanished. A stray
+   line of text without `%` does the same to the block below it. Related: a key line at
+   column 0 (or indented with a tab) starts a block of its own and never reaches its block
+   (NPTool's own `e611.detector` loses two keys this way), and a key line with a `%` after it
+   is dropped whole. Check the log's `detectors found` count, or run `npcheck.py`.
+2. **Repeated runs are the same run unless seeded differently.** Without `--random-seed` every
+   run repeats the same events (two unseeded runs of 200000 alphas: 3658 hits each); give each
+   run its own seed. (The unseeded run equals seed 1 for the isotropic source but not for the
+   reaction generator, so do not rely on that either.)
+3. **Outputs go to a shared directory, or nowhere.** See recipe steps 0 and 1: without
+   `project.config` every output goes to `$NPTOOL/Outputs/Simulation`, overwriting runs of the
+   same name; with one, every path comes from it (a missing `EnergyLoss` leaves the energy-loss
+   tables unfound; `$NPTOOL` in it is not expanded); a missing output directory loses the run.
 4. **An SSSD sits 1 mm beyond R.** `SSSD.cc` places the detector at R plus the unit axis vector
    (1 mm in Geant4 units): the silicon's front face is at R + 0.99 mm. For a 50 mm square at
-   100 mm that changes the solid angle by 1.8%, 2.6 standard errors at the benchmark's 10^6
-   events (0.0183504 measured at 5×10^6, against 0.0183901 at 100.99 mm and 0.0187349 at 100).
-   Other detectors have their own conventions: read their `.cc` before computing an acceptance.
-5. **A detector signal is a digitised hit, not a crossing.** SSSD keeps a strip only above
-   100 keV deposited and smears it by 150 keV FWHM (`SSSD.hh`). A particle depositing less is
-   invisible; compare acceptances only where deposits are well above the threshold.
-6. **The program aborts without a display, and a pipe hides it.** npsimulation links Geant4's
-   Qt viewer; with no display it aborts unless `QT_QPA_PLATFORM=offscreen` (env.sh sets it).
-   `npsimulation ... | tee log` then returns tee's status, so the abort reads as success:
-   redirect to a file and check `$?`, or `set -o pipefail`.
-7. **An SSSD writes every hit twice.** Its strip scorer stores each deposit once per strip
+   100 mm that changes the solid angle by 1.8%; the benchmark resolves it (5×10^6 alphas,
+   about 6 standard errors). Other detectors have their own conventions: read their `.cc`
+   before computing an acceptance.
+5. **A detector signal is a digitised strip, not a crossing.** SSSD keeps a strip only if the
+   energy deposited in it exceeds 100 keV, then smears it with a Gaussian of 43 keV sigma (101
+   keV FWHM; the header comment's "150 keV" is wrong), so recorded energies can fall below
+   100 keV. A particle depositing less is invisible.
+6. **An SSSD writes every strip hit twice.** Its strip scorer stores each deposit once per strip
    side, including the "W side" of a detector that has none, and the readout writes both: a
-   single alpha gives two entries in the same strip, each with its own smearing. Count events
-   with `GetEnergyMult() > 0`, never entries, and never sum energies over the entries of an
-   event (that doubles them). Seen in every hit of the benchmark (entries per hit: 2.000).
-   Other detectors built on the same scorer may do the same: check the multiplicity first.
-8. **The beam is transported too.** In a reaction run the beam particle travels through the
-   world; a detector on the beam axis is hit every event.
-9. **An `AlphaPileUp` block does nothing** in this build (the generator is left out, see Setup).
+   single alpha gives two entries in the same strip, each with its own smearing, and a particle
+   crossing two strips gives four. Count events with `GetEnergyMult() > 0`, never entries, and
+   never sum energies over the entries of an event. Other detectors built on the same scorer may
+   do the same: check the multiplicity first.
+7. **The program aborts without a display, and a pipe hides it.** npsimulation links Geant4's
+   Qt viewer; on Linux without a display it aborts unless `QT_QPA_PLATFORM=offscreen` (env.sh
+   sets it). `npsimulation ... | tee log` then returns tee's status, so the abort reads as
+   success: redirect to a file and check `$?`, or `set -o pipefail`.
+
+Not traps, but worth knowing: the beam primary ends at the reaction vertex (a detector on the
+downstream axis sees the products, not the beam), and `flat.txt` is only nearly isotropic (its
+last bin reaches past 180 degrees).
 
 ## How to work
 
@@ -173,13 +180,16 @@ Library use needs no simulation: `gSystem->Load("libNPPhysics")`, then for examp
 python3 skills/nptool/scripts/npcheck.py path/to/work    # NPCHECK OK 0, or one WARN line per finding
 ```
 
-Scans NPTool input files, shell scripts and ROOT macros. `STACKED_HEADER`: two unindented
-lines in a row in an input file (trap 1). `NO_SEED`: `npsimulation` without `--random-seed`.
-`TEE_MASK`: `npsimulation` piped without `pipefail`. `PROJECT_PATHS`: a `project.config`
-missing one of the output and energy-loss paths. On the final files of the six test runs that
-used npsimulation it finds nothing (those runs typed their commands rather than scripting
-them, and the one stacked block had been rewritten by the end); on NPTool's own `Inputs/` it
-finds the four unindented key lines of `e611.detector`.
+Reads input files the way NPTool's parser does (a `%` anywhere makes the line a comment;
+indentation is leading spaces; the line after a block name is taken unchecked) and flags what
+that loses: `SWALLOWED_BLOCK` (a block name read as a line of the block above), `KEY_AS_BLOCK`
+(a key line that starts a block of its own), `INLINE_COMMENT` (a key line with `%` after it).
+In scripts: `NO_SEED` (no `--random-seed`, seed 0, or one literal seed reused), `TEE_MASK`
+(`npsimulation` piped while pipefail is off). `PROJECT_PATHS`: a `project.config` missing a
+path, or writing `$NPTOOL` in one. On the final files of the six test runs that used
+npsimulation it finds nothing (commands were typed, not scripted, and the one swallowed block
+had been rewritten by the end); on NPTool's own `Inputs/` it finds the two key lines of
+`e611.detector` that start blocks of their own.
 
 ## Benchmark
 
@@ -188,16 +198,18 @@ finds the four unindented key lines of `e611.detector`.
 
 | Case | What | Reference | Pass |
 |---|---|---|---|
-| alpha | 10^6 alphas of 5.486 MeV, isotropic, from the origin; SSSD at THETA 0, R 100 mm | solid angle of the 50×50 mm silicon with its front face at 100.99 mm: 0.0183901; mean deposit through 0.4 µm Al and 20 µm Si from NPTool's He4 SRIM tables: 3.4645 MeV | fraction within 4σ + 0.5%; deposit per entry within 5%; 2 entries per hit (trap 7) |
-| dp | 10^6 132Sn(d,p)133Sn(g.s.) at 1320 MeV on 0.1 µm CD2, protons isotropic in the CM; SSSD at 130°, R 60 mm | relativistic two-body kinematics integrated over the CM sphere (no NPTool): 0.0093896 | within 4σ + 0.5% |
+| alpha | 5×10^6 alphas of 5.486 MeV, isotropic, from the origin; SSSD at THETA 0, R 100 mm | solid angle of the 50×50 mm silicon with its front face at 100.99 mm: 0.0183901 (the nominal 100 mm fails); mean deposit through 0.4 µm Al and 20 µm Si from NPTool's He4 SRIM tables: 3.4645 MeV; the generated particles read back from the tree | fraction within 4σ + 0.1%; every generated particle an alpha of 5.486 MeV; deposit per entry within 5%; 2 entries per hit (trap 6) |
+| dp | 10^6 132Sn(d,p)133Sn(g.s.) at 1320 MeV on 0.1 µm CD2, protons isotropic in the CM; SSSD at 130°, R 60 mm | relativistic two-body kinematics integrated over the CM sphere (no NPTool): 0.0093896; and, for 50000 protons, the missing-mass excitation of 133Sn from the beam energy at the reaction and the proton's energy and angle | fraction within 4σ + 0.5%; beam at the reaction in [1310, 1320] MeV; missing-mass Ex within 5 keV of 0 on average, 20 keV at most |
 | eloss | `NPL::EnergyLoss`, 12 MeV proton, 300 µm Si at 45° and 0° | step integration of the same SRIM table: 8.6539, 9.7251 MeV | within 0.2% |
-| trap | the alpha case with `SSSDArray` directly above `SSSD` | the SSSD is not built | no SSSD branch, exit 0 |
+| trap | 200000 alphas with `SSSDArray` directly above `SSSD`, and a control with a comment line between | the SSSD is not built in the first and is in the control | no SSSD branch; the control has hits |
 
-The deposit comes out 2.7% above the SRIM value (Geant4's stopping powers are not SRIM's); it
-is what catches a wrong particle or energy, which the hit fraction alone cannot. The 0.5%
-allowance covers what the references leave out (particles scattering in or out at the
-silicon edges, the 0.4 µm aluminium layer). The references come from `scripts/reference.py`,
-which uses only the Python standard library; the kinematics quadrature agrees with an
-independent 8×10^6-event Monte Carlo within 0.7σ. These cases check the build, the geometry,
+The deposit comes out 2.8% above the SRIM value (Geant4's stopping powers are not SRIM's).
+The hit count is taken twice, by a loop and by a tree selection, and the output file must be
+newer than the run. The edge allowances come from matching generated rays to hits event by
+event: no alpha migrates across the silicon edge; for (d,p), 9 of about 9500 move out and 11 in.
+The references come from `scripts/reference.py`, standard library only; the kinematics
+quadrature agrees with an independent 8×10^6-event Monte Carlo within 0.7σ and with an
+independent face integral to 3e-5. The energy-loss case checks the calculation against the
+table NPTool reads, not the table itself. These cases check the build, the geometry,
 the event generators and the energy-loss tables; they say nothing about the physics of an
 experiment.

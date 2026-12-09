@@ -2,7 +2,6 @@
 % Inputs/DetectorConfiguration/SSSD.detector has that line with a comment line under it; copied
 % without the comment (as one test run did), the parser adds "SSSD" to the "SSSDArray" block and
 % the detector disappears: no error, exit 0, no SSSD branch in the output tree.
-Target block instead, it removes the target.)
 Target
  Thickness= 0.1 micrometer
  Radius= 30 mm
