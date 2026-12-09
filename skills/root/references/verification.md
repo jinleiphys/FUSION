@@ -23,7 +23,11 @@ Poisson likelihood for the low-count fit on their own. This record is a single-m
 | Machine | Build | nll (N = 1000, seed 12345) | eff (N = 2000, 4000 toys, seed 12345) | Result |
 |---|---|---|---|---|
 | Linux x86-64 (helium5), conda-forge, ROOT on PATH | conda-forge GCC | τ̂ = 1.967995 = mean; error 0.062231 vs mean/√N 0.062233 (−4.3e-5); default level 1, 1.4143× | spread 0.013403, formula 0.013513 (+0.8%), TEfficiency = formula exactly, trap 1.73× | VERIFY OK, 1.2 s |
-| macOS Apple Silicon, conda-forge (install_root.sh) | conda-forge clang | MAC_NLL | MAC_EFF | MAC_RESULT |
+| macOS Apple Silicon, conda-forge (install_root.sh) | conda-forge clang 18.1.8 | τ̂ = 1.967995 = mean; error 0.062232 vs 0.062233 (−3.0e-5); default level 1, 1.4143× | identical to Linux in every printed digit | VERIFY OK, 2 s (24 s with the installer's first validation) |
+
+The efficiency records agree bit for bit across the two platforms (same TRandom3 stream, no
+minimiser). The NLL errors differ in the fifth significant figure (0.0622316 vs 0.0622308),
+the minimiser's path, both within 4e-5 of the analytic value.
 
 The efficiency anchor is the spread of ε over toy experiments, so it does not depend on any
 error formula. Its own precision is 1/√(2·4000) = 1.1%. Seeds 12345, 1, 2, 3 (Linux) put the
@@ -36,7 +40,7 @@ been set against a fluctuation.
 ## Guards shown to fire
 
 Each broken on a scratch copy by `references/replay.sh`, which asserts that every edit applied
-(2026-12-09, Linux):
+(2026-12-09, Linux and macOS, identical outcomes):
 
 | Change | Seen |
 |---|---|
