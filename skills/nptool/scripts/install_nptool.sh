@@ -19,13 +19,19 @@
 #
 # Why these versions: NPTool's ROOT dictionaries do not build with ROOT 6.40 (checked
 # 2026-11-30); ROOT 6.32 with Geant4 11.2 builds. Why a patch: at the pinned commit the
-# alpha pile-up event generator is referred to as EventGeneratorAlphaPileUp in three places
-# while its files and class are EventGeneratorAlphaPileup, so NPSimulation does not compile;
-# the patch corrects the three references and changes nothing else.
+# alpha pile-up event generator does not compile. Its build entry names a file that does not
+# exist (EventGeneratorAlphaPileUp.cc; the file is ...AlphaPileup.cc), and the file itself has
+# two compile errors (a GetDouble call missing its unit argument; theta defined twice, once in
+# degrees and once in radians), so upstream has never compiled it. Fixing it would mean
+# guessing its physics; the patch leaves it out of the build instead (the build entry, its
+# #include and its block in PrimaryGeneratorAction.cc) and changes nothing else. Consequence:
+# an AlphaPileUp block in an event file is ignored.
 set -euo pipefail
 log () { echo "install_nptool: $*" >&2; }
 PIN="867807d72ec55805e99acd7a243e320906b90101"
-REPO="https://gitlab.in2p3.fr/np/nptool.git"
+# NPTOOL_REPO: another URL or a local path holding the pinned commit, for networks that
+# cannot reach gitlab.in2p3.fr (the commit is still checked by its hash)
+REPO="${NPTOOL_REPO:-https://gitlab.in2p3.fr/np/nptool.git}"
 DETLIST="${NPTOOL_DETLIST:-SSSD}"
 [[ "$DETLIST" =~ ^[A-Za-z0-9_\ ]+$ ]] || { log "NPTOOL_DETLIST may hold detector names separated by spaces only"; exit 1; }
 
@@ -67,7 +73,9 @@ if [ ! -x "$ENV/bin/root-config" ] || [ ! -x "$ENV/bin/geant4-config" ]; then
   esac
   # micromamba keeps its package cache under its root prefix: keep that inside our cache too
   [ "$CONDA" = micromamba ] && export MAMBA_ROOT_PREFIX="${MAMBA_ROOT_PREFIX:-$CACHE/mamba}"
-  [ "$CONDA" = conda ] && log "plain conda found: with its classic solver this environment can take over an hour to solve (micromamba: under a minute); Miniforge ships mamba"
+  if [ "$CONDA" = conda ] && [ "$(conda config --show solver 2>/dev/null | awk '{print $2}')" != libmamba ]; then
+    log "conda with the classic solver: this environment can take over an hour to solve (libmamba or micromamba: minutes); Miniforge ships mamba"
+  fi
   log "creating $ENV with $CONDA (ROOT 6.32.16, Geant4 11.2.2 and data: about 2 GB to download)"
   # shellcheck disable=SC2086
   env $SUB "$CONDA" create -y -p "$ENV" -c conda-forge --override-channels \
@@ -88,23 +96,31 @@ if [ ! -d "$SRC/.git" ] || [ "$(git -C "$SRC" rev-parse HEAD 2>/dev/null)" != "$
 fi
 [ -f "$SMARK" ] || touch "$SMARK"
 [ "$(git -C "$SRC" rev-parse HEAD)" = "$PIN" ] || { log "source is not at $PIN"; exit 1; }
+# the patch: start from the pinned files every time, so a re-run (or a changed patch) is exact
+git -C "$SRC" checkout -q -- NPSimulation/EventGenerator/CMakeLists.txt NPSimulation/Core/PrimaryGeneratorAction.cc
 python3 - "$SRC" <<'EOF'
 import sys, pathlib
 src = pathlib.Path(sys.argv[1])
+pga = (
+    '    blocks = parser.GetAllBlocksWithToken("AlphaPileUp");\n'
+    '    if (blocks.size()>0) {\n'
+    '        NPS::VEventGenerator* myEventGenerator = new EventGeneratorAlphaPileUp();\n'
+    '        myEventGenerator->ReadConfiguration(parser);\n'
+    '        myEventGenerator->InitializeRootOutput();\n'
+    '        m_EventGenerator.push_back(myEventGenerator);\n'
+    '    }\n'
+    '    blocks.clear();\n')
 edits = [
-    ("NPSimulation/EventGenerator/CMakeLists.txt", "EventGeneratorAlphaPileUp.cc", "EventGeneratorAlphaPileup.cc"),
-    ("NPSimulation/Core/PrimaryGeneratorAction.cc", '#include "EventGeneratorAlphaPileUp.hh"', '#include "EventGeneratorAlphaPileup.hh"'),
-    ("NPSimulation/Core/PrimaryGeneratorAction.cc", 'GetAllBlocksWithToken("AlphaPileUp")', 'GetAllBlocksWithToken("AlphaPileup")'),
-    ("NPSimulation/Core/PrimaryGeneratorAction.cc", "new EventGeneratorAlphaPileUp()", "new EventGeneratorAlphaPileup()"),
+    ("NPSimulation/EventGenerator/CMakeLists.txt", "EventGeneratorAlphaPileUp.cc ", ""),
+    ("NPSimulation/Core/PrimaryGeneratorAction.cc", '#include "EventGeneratorAlphaPileUp.hh"\n', ""),
+    ("NPSimulation/Core/PrimaryGeneratorAction.cc", pga, ""),
 ]
 for f, old, new in edits:
     p = src / f; s = p.read_text()
-    if s.count(new) >= 1 and s.count(old) == 0:
-        continue                      # already patched
     if s.count(old) != 1:
-        sys.exit(f"patch: '{old}' found {s.count(old)} times in {f}; the pinned source changed?")
+        sys.exit(f"patch: expected text found {s.count(old)} times in {f}; the pinned source changed?")
     p.write_text(s.replace(old, new))
-print("install_nptool: AlphaPileup references corrected (4 edits)", file=sys.stderr)
+print("install_nptool: alpha pile-up generator left out of the build (3 edits)", file=sys.stderr)
 EOF
 
 # --- 3. activation file (env.sh is ours only if it carries the header line)
@@ -131,7 +147,7 @@ clean () { env -i HOME="$HOME" PATH=/usr/bin:/bin TMPDIR="${TMPDIR:-/tmp}" bash 
 
 # --- 4. build NPLib then NPSimulation, in place (upstream's layout); skipped if already built
 #        for this commit and detector list
-STAMP="$PIN $DETLIST"
+STAMP="$PIN $DETLIST patch-2"
 if [ $REBUILD -eq 1 ] || [ ! -f "$BUILT" ] || [ "$(cat "$BUILT")" != "$STAMP" ]; then
   rm -f "$BUILT"
   NJ="$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)"

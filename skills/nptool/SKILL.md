@@ -42,7 +42,7 @@ in `references/verification.md`.
 out="$(skills/nptool/scripts/install_nptool.sh)"          # first run: download and build, 20 to 60 min
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^NPTOOL_ENV=//p')"
 set +u; . "$ENVSH"; set -u                                 # conda hooks read unset variables
-skills/nptool/scripts/verify_nptool.sh                     # VERIFY OK ... (about 5 min)
+skills/nptool/scripts/verify_nptool.sh                     # VERIFY OK ... (about 6 min)
 ```
 
 Everything goes under `~/.cache/fusion/nptool`: a conda-forge environment (ROOT 6.32,
@@ -53,10 +53,14 @@ environment without finishing, micromamba solved it in 48 seconds. Only the dete
 `NPTOOL_DETLIST` are built (default `SSSD`); for others, for example
 `NPTOOL_DETLIST="SSSD MUST2 AnnularS1" install_nptool.sh --rebuild`.
 
-The one source patch: at the pinned commit the alpha pile-up event generator is referred to
-as `EventGeneratorAlphaPileUp` in three places while its files and class are
-`EventGeneratorAlphaPileup`, so NPSimulation does not compile. The installer corrects those
-references (and the matching input token, `AlphaPileup`) and changes nothing else.
+The one source patch: at the pinned commit the alpha pile-up event generator does not
+compile. Its build entry names a file that does not exist (`...AlphaPileUp.cc`; the file is
+`...AlphaPileup.cc`), and the file itself has two compile errors (a `GetDouble` call without
+its unit argument, and `theta` defined twice, once in degrees and once in radians), so upstream
+has never compiled it. Fixing it would mean guessing its physics, so the installer leaves that
+one generator out of the build (its build entry, its `#include`, its block in
+`PrimaryGeneratorAction.cc`) and changes nothing else; an `AlphaPileUp` block in an event file
+is therefore ignored.
 
 ## The recipe
 
@@ -144,8 +148,15 @@ Library use needs no simulation: `gSystem->Load("libNPPhysics")`, then for examp
    Qt viewer; with no display it aborts unless `QT_QPA_PLATFORM=offscreen` (env.sh sets it).
    `npsimulation ... | tee log` then returns tee's status, so the abort reads as success:
    redirect to a file and check `$?`, or `set -o pipefail`.
-7. **The beam is transported too.** In a reaction run the beam particle travels through the
+7. **An SSSD writes every hit twice.** Its strip scorer stores each deposit once per strip
+   side, including the "W side" of a detector that has none, and the readout writes both: a
+   single alpha gives two entries in the same strip, each with its own smearing. Count events
+   with `GetEnergyMult() > 0`, never entries, and never sum energies over the entries of an
+   event (that doubles them). Seen in every hit of the benchmark (entries per hit: 2.000).
+   Other detectors built on the same scorer may do the same: check the multiplicity first.
+8. **The beam is transported too.** In a reaction run the beam particle travels through the
    world; a detector on the beam axis is hit every event.
+9. **An `AlphaPileUp` block does nothing** in this build (the generator is left out, see Setup).
 
 ## How to work
 
@@ -177,12 +188,14 @@ finds the four unindented key lines of `e611.detector`.
 
 | Case | What | Reference | Pass |
 |---|---|---|---|
-| alpha | 10^6 alphas of 5.486 MeV, isotropic, from the origin; SSSD at THETA 0, R 100 mm | solid angle of the 50×50 mm silicon with its front face at 100.99 mm: 0.0183901 | within 4σ + 0.5% |
+| alpha | 10^6 alphas of 5.486 MeV, isotropic, from the origin; SSSD at THETA 0, R 100 mm | solid angle of the 50×50 mm silicon with its front face at 100.99 mm: 0.0183901; mean deposit through 0.4 µm Al and 20 µm Si from NPTool's He4 SRIM tables: 3.4645 MeV | fraction within 4σ + 0.5%; deposit per entry within 5%; 2 entries per hit (trap 7) |
 | dp | 10^6 132Sn(d,p)133Sn(g.s.) at 1320 MeV on 0.1 µm CD2, protons isotropic in the CM; SSSD at 130°, R 60 mm | relativistic two-body kinematics integrated over the CM sphere (no NPTool): 0.0093896 | within 4σ + 0.5% |
 | eloss | `NPL::EnergyLoss`, 12 MeV proton, 300 µm Si at 45° and 0° | step integration of the same SRIM table: 8.6539, 9.7251 MeV | within 0.2% |
 | trap | the alpha case with `SSSDArray` directly above `SSSD` | the SSSD is not built | no SSSD branch, exit 0 |
 
-The 0.5% allowance covers what the references leave out (particles scattering in or out at the
+The deposit comes out 2.7% above the SRIM value (Geant4's stopping powers are not SRIM's); it
+is what catches a wrong particle or energy, which the hit fraction alone cannot. The 0.5%
+allowance covers what the references leave out (particles scattering in or out at the
 silicon edges, the 0.4 µm aluminium layer). The references come from `scripts/reference.py`,
 which uses only the Python standard library; the kinematics quadrature agrees with an
 independent 8×10^6-event Monte Carlo within 0.7σ. These cases check the build, the geometry,

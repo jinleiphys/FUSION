@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Reference values for verify_nptool.sh, computed without NPTool (standard library only).
 
-    reference.py alpha                      hit fraction of the alpha case (analytic)
+    reference.py alpha [ENERGYLOSS_DIR]     hit fraction of the alpha case (analytic) and, with
+                                            the directory, the mean energy an alpha deposits
+                                            (He4_Al.SRIM, He4_Si.SRIM)
     reference.py dp [NPHI]                  hit fraction of the (d,p) case (kinematics, quadrature)
     reference.py eloss SRIM_TABLE           residual energies of the eloss case (table integration)
 Each prints one line "REF mode=... key=value ...".
@@ -26,10 +28,56 @@ def square_fraction(d, a=HALF):
     return math.atan(a * a / (d * math.sqrt(d * d + 2 * a * a))) / math.pi
 
 
-def alpha():
+def srim(path):
+    E, S = [], []
+    for line in open(path):
+        m = re.match(r"\s*([\d.]+)\s+(eV|keV|MeV)\s+([\d.E+-]+)\s+([\d.E+-]+)\s", line)
+        if m:
+            E.append(float(m.group(1)) * {"eV": 1e-6, "keV": 1e-3, "MeV": 1.0}[m.group(2)])
+            S.append(float(m.group(3)) + float(m.group(4)))      # electronic + nuclear, keV/um
+    lE, lS = [math.log(e) for e in E], [math.log(s) for s in S]
+
+    def stop(e):                                                  # log-log interpolation
+        x = math.log(e)
+        k = max(1, min(len(lE) - 1, next((i for i, v in enumerate(lE) if v >= x), len(lE) - 1)))
+        f = (x - lE[k - 1]) / (lE[k] - lE[k - 1])
+        return math.exp(lS[k - 1] + f * (lS[k] - lS[k - 1]))
+    return stop, len(E)
+
+
+def through(e, stop, um, n=2000):
+    """Energy after um micrometres (RK2 in path length); 0 if the particle stops."""
+    h = um / n
+    for _ in range(n):
+        if e <= 0.01:
+            return 0.0
+        e1 = e - 0.5 * h * stop(e) / 1000
+        e -= h * stop(max(e1, 0.005)) / 1000
+    return max(e, 0.0)
+
+
+def alpha(eloss_dir=None):
     R = 100.0
     d = R + FRONT_OFFSET
-    print(f"REF mode=alpha d_mm={d:.3f} frac={square_fraction(d):.8f} frac_at_R={square_fraction(R):.8f}")
+    out = f"REF mode=alpha d_mm={d:.3f} frac={square_fraction(d):.8f} frac_at_R={square_fraction(R):.8f}"
+    if eloss_dir:
+        # mean deposit in the 20 um silicon behind 0.4 um of aluminium, averaged over the face
+        # with the solid-angle weight of each point (cos theta / r^2 = d / r^3)
+        sAl, _ = srim(eloss_dir.rstrip("/") + "/He4_Al.SRIM")
+        sSi, _ = srim(eloss_dir.rstrip("/") + "/He4_Si.SRIM")
+        num = den = 0.0
+        N = 40
+        for i in range(N):
+            for j in range(N):
+                x = -HALF + (i + 0.5) * 2 * HALF / N
+                y = -HALF + (j + 0.5) * 2 * HALF / N
+                r = math.sqrt(d * d + x * x + y * y)
+                c, w = d / r, d / r ** 3
+                e = through(5.486, sAl, 0.4 / c)
+                num += w * (e - through(e, sSi, 20.0 / c))
+                den += w
+        out += f" dep_mev={num / den:.5f}"
+    print(out)
 
 
 # ---- 132Sn(d,p)133Sn(g.s.), 1320 MeV total, protons isotropic in the CM
@@ -105,7 +153,7 @@ def eloss(table):
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "alpha":
-        alpha()
+        alpha(sys.argv[2] if len(sys.argv) > 2 else None)
     elif mode == "dp":
         dp(int(sys.argv[2]) if len(sys.argv) > 2 else 720)
     elif mode == "eloss" and len(sys.argv) == 3:

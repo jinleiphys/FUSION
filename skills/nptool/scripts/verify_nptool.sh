@@ -27,6 +27,18 @@ SKILL="$(cd "$HERE/.." && pwd)"
 log () { echo "verify_nptool: $*" >&2; }
 fail () { echo "VERIFY FAIL: $*" >&2; exit 1; }
 
+# self-tests: each must exit 0 AND end with its own all-passed line, so an emptied file fails
+selftest () {  # script expected-prefix minimum-cases
+  local out last
+  out="$(python3 "$HERE/$1" --selftest 2>&1)" || { printf '%s\n' "$out" | grep -v '^PASS' >&2; fail "$1 --selftest"; }
+  last="$(printf '%s\n' "$out" | tail -1)"
+  [[ "$last" =~ ^$2\ OK\ ([0-9]+)/([0-9]+)$ ]] && [ "${BASH_REMATCH[1]}" = "${BASH_REMATCH[2]}" ] \
+    && [ "${BASH_REMATCH[1]}" -ge "$3" ] || fail "$1 --selftest did not report '$2 OK n/n' with n >= $3 (got '$last')"
+  log "$last ($1)"
+}
+selftest npcheck.py SELFTEST 13
+selftest check_np.py "GATE SELFTEST" 13
+
 out="$("$HERE/install_nptool.sh")" || fail "install_nptool.sh"
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^NPTOOL_ENV=//p' | tail -1)"
 HOME_NP="$(printf '%s\n' "$out" | sed -n 's/^NPTOOL_HOME=//p' | tail -1)"
@@ -76,7 +88,7 @@ simulate () {  # name detector source/reaction [macro]: npsimulation into ./out/
 
 log "alpha: $NEV events"; t0=$SECONDS
 simulate alpha alpha.detector alpha.source
-gate alpha "$NEV" "$(python3 "$HERE/reference.py" alpha)" "$(one NPBENCH "$W/alpha.count")"
+gate alpha "$NEV" "$(python3 "$HERE/reference.py" alpha "$NPTOOL/Inputs/EnergyLoss")" "$(one NPBENCH "$W/alpha.count")"
 log "alpha took $((SECONDS - t0)) s"; t0=$SECONDS
 simulate dp dp.detector dp.reaction
 gate dp "$NEV" "$(python3 "$HERE/reference.py" dp)" "$(one NPBENCH "$W/dp.count")"
@@ -85,7 +97,7 @@ log "dp took $((SECONDS - t0)) s"
 gate eloss 0 "$(python3 "$HERE/reference.py" eloss "$NPTOOL/Inputs/EnergyLoss/proton_Si.SRIM")" "$(one NPBENCH "$W/eloss.out")"
 simulate trap sssdarray.detector alpha.source trap.mac
 rec="$(one NPBENCH "$W/trap.count")"
-[[ "$rec" =~ ^NPBENCH\ mode=trap\ events=200000\ hits=([0-9]+)\ branch=([01])$ ]] || fail "trap record malformed: $rec"
+[[ "$rec" =~ ^NPBENCH\ mode=trap\ events=200000\ hits=([0-9]+)\ branch=([01])\ entries=[0-9]+\ esum=[0-9.]+$ ]] || fail "trap record malformed: $rec"
 [ "${BASH_REMATCH[2]}" = 0 ] || fail "trap: with the SSSDArray line the SSSD was built (${BASH_REMATCH[1]} hits); this NPTool no longer drops the block, recheck the skill's trap list"
 grep -q "Adding Detector SSSD" "$W/trap.log" && fail "trap: the log says the SSSD was added, yet the tree has no SSSD branch"
 log "trap present: a block name directly above the SSSD block swallows it (exit 0, 200000 events, no SSSD branch)"
