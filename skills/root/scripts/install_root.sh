@@ -1,0 +1,100 @@
+#!/bin/bash
+# install_root.sh: find or provision ROOT, and print on the last lines
+#   ROOT_ENV=<file to source before building or running; empty if PATH already has ROOT>
+#   ROOT_VERSION=<root-config --version>
+#   ROOT_PREFIX=<installation prefix>
+#
+# Order, first that works:
+#   1. root-config already on PATH, version 6.30 or newer: used as is, nothing installed.
+#   2. ${FUSION_ROOT_DIR:-~/.cache/fusion/root}/env from an earlier run of this script.
+#   3. A new conda-forge environment there (ROOT 6.40.04 and a C++ compiler, about 2 GB).
+#      Needs conda, mamba or micromamba.
+# The user's own conda environments are never touched.
+#
+#   install_root.sh           find or install
+#   install_root.sh --force   rebuild the cached environment (never the user's own ROOT)
+set -euo pipefail
+log () { echo "install_root: $*" >&2; }
+PIN="6.40.04"
+
+ROOT_IN="${FUSION_ROOT_DIR:-$HOME/.cache/fusion/root}"
+case "$ROOT_IN" in /*) : ;; *) log "FUSION_ROOT_DIR must be an absolute path"; exit 1 ;; esac
+mkdir -p "$ROOT_IN"
+CACHE="$(cd "$ROOT_IN" && pwd -P)"
+HOME_C="$(cd "$HOME" && pwd -P)"
+case "$CACHE" in
+  "/"|"$HOME_C"|"/usr"|"/usr/"*|"/etc"|"/etc/"*|"/bin"|"/bin/"*|"/System"|"/System/"*|"/Users"|"/home"|"/opt"|"/tmp"|"/private"|"/var")
+    log "refusing unsafe FUSION_ROOT_DIR='$ROOT_IN' (resolves to $CACHE)"; exit 1 ;;
+esac
+ENV="$CACHE/env"
+MARK="$ENV/.fusion-root-owned"
+ENVSH="$CACHE/env.sh"
+
+new_enough () {  # $1 = version string; true if >= 6.30
+  local maj min
+  maj="${1%%.*}"; min="${1#*.}"; min="${min%%[./]*}"
+  [[ "$maj" =~ ^[0-9]+$ && "$min" =~ ^[0-9]+$ ]] || return 1
+  [ "$maj" -gt 6 ] || { [ "$maj" -eq 6 ] && [ "$min" -ge 30 ]; }
+}
+
+FORCE=0; [ "${1:-}" = "--force" ] && FORCE=1
+
+# 1. already on PATH. A root-config from the cached environment (its bin on PATH without
+# env.sh sourced) is not taken as is: route 2 activates it properly.
+onpath=""
+if command -v root-config >/dev/null 2>&1; then
+  onpath="$(cd "$(root-config --prefix 2>/dev/null || echo /nonexistent)" 2>/dev/null && pwd -P || true)"
+fi
+if [ $FORCE -eq 0 ] && [ -n "$onpath" ] && [ "$onpath" != "$(cd "$ENV" 2>/dev/null && pwd -P || echo "$ENV")" ]; then
+  v="$(root-config --version 2>/dev/null || true)"
+  if new_enough "$v"; then
+    log "using ROOT $v from PATH ($(command -v root-config))"
+    echo "ROOT_ENV="; echo "ROOT_VERSION=$v"; echo "ROOT_PREFIX=$(root-config --prefix)"; exit 0
+  fi
+  log "root-config on PATH reports '$v' (< 6.30); provisioning $PIN in $ENV instead"
+fi
+
+# 2./3. the cached conda environment
+if [ $FORCE -eq 1 ] && [ -d "$ENV" ]; then
+  [ -f "$MARK" ] || { log "$ENV has no ownership marker; not deleting it"; exit 1; }
+  rm -rf "${ENV:?}"
+fi
+if [ ! -x "$ENV/bin/root-config" ]; then
+  if [ -d "$ENV" ] && [ ! -f "$MARK" ]; then
+    log "$ENV exists but was not made by this script; remove it or set FUSION_ROOT_DIR"; exit 1
+  fi
+  CONDA=""
+  for c in micromamba mamba conda; do command -v "$c" >/dev/null 2>&1 && { CONDA="$c"; break; }; done
+  [ -n "$CONDA" ] || { log "no conda, mamba or micromamba found: install Miniforge, or put ROOT >= 6.30 on PATH"; exit 1; }
+  SUB=""
+  [ "$(uname -s)-$(uname -m)" = "Darwin-arm64" ] && SUB="CONDA_SUBDIR=osx-arm64"   # an x86 conda on Apple Silicon
+  log "creating $ENV with $CONDA (root $PIN and a C++ compiler: about 2 GB, several minutes)"
+  env $SUB "$CONDA" create -y -p "$ENV" -c conda-forge --override-channels "root=$PIN" cxx-compiler >&2
+  touch "$MARK"
+fi
+
+# activation. env.sh is ours only if it carries the header line; anything else, or a symbolic
+# link, is never replaced.
+HDR="# managed by FUSION install_root.sh"
+if [ -L "$ENVSH" ]; then log "$ENVSH is a symbolic link; not replacing it"; exit 1; fi
+if [ -e "$ENVSH" ] && ! head -1 "$ENVSH" | grep -qxF "$HDR"; then
+  log "$ENVSH exists and was not written by this script; not overwriting it"; exit 1
+fi
+[ -x "$ENV/bin/root-config" ] || { log "no root-config in $ENV"; exit 1; }
+TMPENV="$(mktemp "$CACHE/.env.sh.XXXXXX")"
+cat > "$TMPENV" <<EOF
+$HDR
+export CONDA_PREFIX="$ENV"
+export PATH="$ENV/bin:\$PATH"
+for f in "$ENV"/etc/conda/activate.d/*.sh; do [ -f "\$f" ] && . "\$f"; done
+EOF
+# Validate in a CLEAN environment, so nothing inherited (a PATH ROOT, an earlier activation)
+# can satisfy the check: the version, and that ROOT's interpreter actually starts.
+clean () { env -i HOME="$HOME" PATH=/usr/bin:/bin TMPDIR="${TMPDIR:-/tmp}" bash -c "$1" _ "$TMPENV"; }
+v="$(clean 'set +u; . "$1" >/dev/null 2>&1; root-config --version' || true)"
+[ "$v" = "$PIN" ] || { rm -f "$TMPENV"; log "cached environment reports ROOT '$v', expected $PIN; run with --force"; exit 1; }
+ok="$(clean 'set +u; . "$1" >/dev/null 2>&1; root -l -b -q -e "printf(\"%d\\n\", 6*7);" 2>/dev/null | tail -1' || true)"
+[ "$ok" = 42 ] || { rm -f "$TMPENV"; log "ROOT's interpreter does not start in $ENV (got '$ok'); run with --force"; exit 1; }
+mv -f "$TMPENV" "$ENVSH"
+log "ROOT $v ready in $ENV"
+echo "ROOT_ENV=$ENVSH"; echo "ROOT_VERSION=$v"; echo "ROOT_PREFIX=$ENV"
