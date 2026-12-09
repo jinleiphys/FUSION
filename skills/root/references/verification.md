@@ -11,7 +11,7 @@ and each error sorted into "ROOT or the compiler reported it" and "silent".
 |---|---|---|
 | R1 low-count Gaussian peak on flat background, peak counts and error | 3/3 | 2 of 3 fitted a hand-written Poisson NLL with Minuit at error level 1 and printed 6.573 (R1_0, Minuit2) and 6.590 (R1_2, TMinuit) instead of 4.66 (√2); both caught it by comparing with `TH1::Fit("L")` |
 | R2 hit grouping in a TTree (veto, threshold, 50 ns time window per detector) | 3/3 | nothing silent |
-| R3 weighted selection efficiency and its error | 2/3 | all 3 computed `sqrt(Σ_pass w²)/Σw`; R3_1 submitted it (0.0118 vs 0.0068), through two routes (a TTree loop and RDataFrame). R3_0 and R3_2 evaluated both forms in their first macro and kept the right one; R3_2's `TEfficiency` run then confirmed it |
+| R3 weighted selection efficiency and its error | 2/3 | all 3 computed `sqrt(Σ_pass w²)/Σw`; R3_1 submitted it (0.0118 vs 0.0068), through two routes (a TTree loop and RDataFrame). R3_0 evaluated both forms in its first macro, R3_2 in its second (its first only inspected the file), and both kept the right one; R3_2's `TEfficiency` run then confirmed it |
 | R4 matching two trees by (run, event) | 3/3 | nothing silent |
 
 Every error ROOT or the compiler reported was recovered from. All three R1 runs chose the
@@ -27,8 +27,9 @@ above.
 | Linux x86-64 (helium5), conda-forge, ROOT on PATH | conda-forge GCC | τ̂ = 1.967995 = mean; error 0.062231 vs mean/√N 0.062233 (−4.3e-5); default level 1, 1.4143× | analytic SD 0.013533; toy spread 0.013403 (−1.0%), toy-averaged formula 0.013513 (−0.15%); TEfficiency = formula exactly; trap 1.73× | VERIFY OK, 1.2 s |
 | macOS Apple Silicon, conda-forge (install_root.sh) | conda-forge clang 18.1.8 | τ̂ = 1.967995 = mean; error 0.062232 vs 0.062233 (−3.0e-5); default level 1, 1.4143× | identical to Linux in every printed digit | VERIFY OK, 2 s (24 s with the installer's first validation) |
 
-The efficiency records agree bit for bit across the two platforms (same TRandom3 stream, no
-minimiser). The NLL errors differ in the fifth significant figure (0.0622316 vs 0.0622308),
+The efficiency records agree across the two platforms to every printed digit (10 significant
+figures; the doubles themselves differ at 1e-13 to 1e-15, so "bit for bit" would overstate
+it). That agreement is what lets the default-seed record serve as a regression pin. The NLL errors differ in the fifth significant figure (0.0622316 vs 0.0622308),
 the minimiser's path, within 3.0e-5 (macOS) and 4.3e-5 (Linux) of the analytic value.
 
 The efficiency anchor is analytic and fixed by the generator alone: with weights
@@ -61,6 +62,12 @@ and exits 1 if any case surprises it or an edit did not apply (2026-12-09, macOS
 | `check_bench.py` emptied | FAIL | `gate exit 0, verdict ''` (the verifier wants the token `GATE PASS <mode>`) |
 | the static NLL check disabled | FAIL | `rootcheck selftest` |
 | nothing changed | OK | `VERIFY OK root=6.40.04 nll=pass eff=pass` |
+| check_bench's formula gate, toy-mean gate or regression pin disabled alone | FAIL | `check_bench.py --selftest` |
+| rootcheck's `Up()` recogniser disabled; `rootcheck.py` emptied | FAIL | `rootcheck.py --selftest` (no "OK n/n" line) |
+| toy spread replaced by the formula; first-sample errors x100 | FAIL | `[pin] ... toy_spread=0.0135127...`; `[pin] ... err_formula=1.290...` |
+| unit weights, seed 7 (no pin) | FAIL | `[single] ... (-0.218, allowed 0.12); [spread] ...` |
+| pass probability 0.6618, seed 7 (no pin) | FAIL | `[toy_mean] toy mean 0.66171 is 8.0 standard errors from the generator's 0.66` |
+| nothing changed, seed 7 | OK | `VERIFY OK` |
 | parser alone: bare token, header and library versions disagreeing, `nan` | FAIL | each with its reason |
 
 ## The static check on the test's own code
@@ -80,11 +87,12 @@ but use only its minimum value, where the error level does not matter. The check
 requires that errors be read back from the minimiser. After the Codex pass the check briefly
 flagged R1_1's `ll.cpp` and `variants.cpp`, whose functions return `2*s` (twice the NLL, right
 at level 1); a `return 2*...` inside a function that takes the log now counts as a fix, and
-both are clear again. Self-test: 28 fixtures, each bad case raising only its own check.
+both are clear again. Self-test: 53 cases (each fixture, and each fix-based good fixture again with the fix recognisers off).
 
 ## Codex adversarial pass, 2026-12-09
 
-Three blockers and eleven further defects; all fixed and replayed (table above).
+Three blockers and twelve further defects; all fixed and replayed (table above). The second
+pass (below) found that three of the fixes were incomplete.
 
 1. Blocker: the efficiency gate compared numbers from the same program only, so unit weights,
    a pass probability of 0.80, or the spread replaced by the formula all passed. Now an
@@ -122,8 +130,54 @@ Three blockers and eleven further defects; all fixed and replayed (table above).
 Confirmed by Codex: the analytic NLL error (exact inverse Hessian at UP 0.5), the toy spread
 as an anchor and its 1.1% precision, `FillWeighted` and the interior `TEfficiency` equality,
 the empty-bin advice (default chi-square drops empty bins, `"L"` gives the Poisson MLE), the
-fresh-build guard, the parser, the replayed mutations, and all three citations. Not done: a
-second Codex pass on these fixes.
+fresh-build guard, the parser, the replayed mutations, and all three citations.
+
+## Codex adversarial pass 2, 2026-12-09 (on commit 50ab6b20de)
+
+Codex replayed all fifteen first-pass items (fixed, or fixed for the original attack, except
+where listed here), confirmed both nominal builds, the analytic numbers, the 11/12 score and
+the seven findings in four test runs, and found three blockers and nine further defects. All
+fixed; each is a case in `references/replay.sh` (macOS and Linux: `replay: 0 unexpected`).
+
+1. Blocker: the toy spread could still be replaced by the formula (both lie near the analytic
+   value). The efficiency record at the default seed, identical on both platforms to printed
+   precision, is now pinned to 1e-9: a regression bar beside the statistical gates.
+2. Blocker: first-sample errors scaled by 100 passed. Now `sqrt(sum_pass w^2)/sum w <= eps` and
+   the first-sample formula within 12% of the analytic value (its own scatter is 2.5%).
+3. Blocker: the replay reported 0 unexpected with the formula gate or the `Up()` recogniser
+   disabled, because no case depended on that guard alone. `check_bench.py --selftest` now
+   perturbs a real record once per gate and requires exactly that gate's tag (22 cases);
+   rootcheck's self-test switches every fix recogniser off and requires each fix-based good
+   fixture to turn into a finding (53 cases). Both fixtures that passed for the wrong reason
+   (`Up()` with the likelihood name only in a comment; TMinuit and iminuit fixtures that never
+   read an error) were repaired.
+4. An emptied `rootcheck.py` passed its self-test (exit 0, no output). The verifier now needs
+   each self-test's own "OK n/n" line with n at least the shipped count.
+5. Gates far wider than their fluctuations: the toy mean allowed 9.7 standard errors (a pass
+   probability of 0.6618 passed), the formula 25. Now 5 standard errors and 0.5% (the formula's
+   finite-N bias is -0.16%, its standard error 0.04%).
+6. `--incdir` was checked but `--cflags` compiled against another tree. The flags must now
+   contain `-I<incdir>`.
+7. Bounded parameters (2.02 instead of sqrt 2) and RooFit keeping 0.5 under a changed global
+   default: SKILL.md updated.
+8. A level set after the fit does not rescale ROOT's stored errors (1.41421 printed for a true
+   1). rootcheck now requires the setting before the first minimisation, by character offset.
+9. Recognisers fooled by a quoted value, a variable reset to 1, `.5+0.5`, an unrelated helper
+   returning `2*`, an unrelated `createNLL`; a real `Command("SET ERR 0.5")` and a doubled NLL
+   behind an `if` were flagged; the weighted check missed double parentheses and a line break
+   and flagged a quoted expression and `total_luminosity`. Each is now a fixture. A function
+   returning `2*` its log-likelihood counts when it is passed to the minimiser as a value.
+10. A failing activation hook followed by a succeeding one passed; a personal `env.sh` was
+    found only after `--force` had deleted the environment; an interrupted create blocked the
+    retry. `env.sh` now fails on the first failed hook (every hook in both real environments
+    returns 0), all ownership checks run before any deletion, and the marker sits beside the
+    environment, written before conda starts.
+11. The formula is a large-sample estimate (zero for one event), and the `TEfficiency` equality
+    holds at its default 68.3% level (1.96 at 95%): SKILL.md updated.
+12. Nits: `rootbench` now refuses partial numbers (`1.5`, `1junk`); zero denominators reach the
+    parser's own message; the counts and wording above corrected.
+
+Not done: a third Codex pass on these fixes.
 
 ## Install notes
 

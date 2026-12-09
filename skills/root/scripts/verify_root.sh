@@ -25,8 +25,17 @@ SKILL="$(cd "$HERE/.." && pwd)"
 log () { echo "verify_root: $*" >&2; }
 fail () { echo "VERIFY FAIL: $*" >&2; exit 1; }
 
-python3 "$HERE/rootcheck.py" --selftest >/dev/null || fail "rootcheck selftest"
-log "rootcheck selftest OK"
+# self-tests: each must exit 0 AND end with its own all-passed line, so an emptied file fails
+selftest () {  # script expected-prefix
+  local out last
+  out="$(python3 "$HERE/$1" --selftest 2>&1)" || { printf '%s\n' "$out" | grep -v '^PASS' >&2; fail "$1 --selftest"; }
+  last="$(printf '%s\n' "$out" | tail -1)"
+  [[ "$last" =~ ^$2\ OK\ ([0-9]+)/([0-9]+)$ ]] && [ "${BASH_REMATCH[1]}" = "${BASH_REMATCH[2]}" ] \
+    && [ "${BASH_REMATCH[1]}" -ge "$3" ] || fail "$1 --selftest did not report '$2 OK n/n' with n >= $3 (got '$last')"
+  log "$last ($1)"
+}
+selftest rootcheck.py SELFTEST 53
+selftest check_bench.py "GATE SELFTEST" 22
 
 out="$("$HERE/install_root.sh")" || fail "install_root.sh"
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^ROOT_ENV=//p' | tail -1)"
@@ -44,6 +53,8 @@ INC="$("$RC" --incdir)"
 case "$(cd "$INC" 2>/dev/null && pwd -P)/" in "$(cd "$PREFIX" && pwd -P)/"*) : ;;
   *) fail "root-config --incdir ($INC) is not inside $PREFIX" ;; esac
 [ -f "$INC/RVersion.h" ] || fail "no RVersion.h in $INC"
+# the flags used to compile must name that same directory
+case " $("$RC" --cflags) " in *" -I$INC "*) : ;; *) fail "root-config --cflags does not use $INC" ;; esac
 # headers and libraries must come from this prefix only, not from the caller's search paths
 unset CPATH CPLUS_INCLUDE_PATH C_INCLUDE_PATH LIBRARY_PATH
 B="$(mktemp -d "${TMPDIR:-/tmp}/rootbench.XXXXXX")"

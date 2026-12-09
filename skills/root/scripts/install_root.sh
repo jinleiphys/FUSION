@@ -50,13 +50,24 @@ case "$CACHE" in
     log "refusing unsafe FUSION_ROOT_DIR='$ROOT_IN' (resolves to $CACHE)"; exit 1 ;;
 esac
 ENV="$CACHE/env"
-MARK="$ENV/.fusion-root-owned"
+# ownership marker beside the environment, written before conda starts, so an interrupted
+# create is still recognised as ours and can be removed and retried (older installs kept it
+# inside the environment; that is still accepted)
+MARK="$CACHE/.env-owned-by-fusion"
+OLDMARK="$ENV/.fusion-root-owned"
 ENVSH="$CACHE/env.sh"
+HDR="# managed by FUSION install_root.sh"
+owned () { [ -f "$MARK" ] || [ -f "$OLDMARK" ]; }
 
-# 2./3. the cached conda environment: ours only if it is a real directory with the marker
+# 2./3. the cached conda environment: ours only if it is a real directory with the marker.
+# Everything that could refuse is checked before anything is deleted.
 if [ -L "$ENV" ]; then log "$ENV is a symbolic link; not using or deleting it"; exit 1; fi
-if [ -e "$ENV" ] && [ ! -f "$MARK" ]; then
+if [ -e "$ENV" ] && ! owned; then
   log "$ENV exists but was not made by this script; remove it or set FUSION_ROOT_DIR"; exit 1
+fi
+if [ -L "$ENVSH" ]; then log "$ENVSH is a symbolic link; not replacing it"; exit 1; fi
+if [ -e "$ENVSH" ] && ! head -1 "$ENVSH" | grep -qxF "$HDR"; then
+  log "$ENVSH exists and was not written by this script; not overwriting it"; exit 1
 fi
 CONDA=""
 for c in micromamba mamba conda; do command -v "$c" >/dev/null 2>&1 && { CONDA="$c"; break; }; done
@@ -66,27 +77,26 @@ if [ $FORCE -eq 1 ] && [ -d "$ENV" ]; then
 fi
 if [ ! -x "$ENV/bin/root-config" ]; then
   [ -n "$CONDA" ] || { log "no conda, mamba or micromamba found: install Miniforge, or put ROOT >= 6.30 on PATH"; exit 1; }
+  [ ! -e "$ENV" ] || rm -rf "${ENV:?}"         # ours but incomplete (an interrupted create)
+  touch "$MARK"
   SUB=""
   [ "$(uname -s)-$(uname -m)" = "Darwin-arm64" ] && SUB="CONDA_SUBDIR=osx-arm64"   # an x86 conda on Apple Silicon
   log "creating $ENV with $CONDA (root $PIN and a C++ compiler: about 2 GB, several minutes)"
   env $SUB "$CONDA" create -y -p "$ENV" -c conda-forge --override-channels "root=$PIN" cxx-compiler >&2
-  touch "$MARK"
 fi
 
-# activation. env.sh is ours only if it carries the header line; anything else, or a symbolic
-# link, is never replaced.
-HDR="# managed by FUSION install_root.sh"
-if [ -L "$ENVSH" ]; then log "$ENVSH is a symbolic link; not replacing it"; exit 1; fi
-if [ -e "$ENVSH" ] && ! head -1 "$ENVSH" | grep -qxF "$HDR"; then
-  log "$ENVSH exists and was not written by this script; not overwriting it"; exit 1
-fi
+# activation file (ownership of an existing one was checked above)
 [ -x "$ENV/bin/root-config" ] || { log "no root-config in $ENV"; exit 1; }
 TMPENV="$(mktemp "$CACHE/.env.sh.XXXXXX")"
 cat > "$TMPENV" <<EOF
 $HDR
 export CONDA_PREFIX="$ENV"
 export PATH="$ENV/bin:\$PATH"
-for f in "$ENV"/etc/conda/activate.d/*.sh; do [ -f "\$f" ] && . "\$f"; done
+# every conda activation hook must succeed; the first failure fails the activation
+for f in "$ENV"/etc/conda/activate.d/*.sh; do
+  [ -f "\$f" ] || continue
+  . "\$f" || { echo "env.sh: activation hook \$f failed" >&2; return 1 2>/dev/null || exit 1; }
+done
 EOF
 # Validate in a CLEAN environment, so nothing inherited (a PATH ROOT, an earlier activation)
 # can satisfy the check: the version, and that ROOT's interpreter actually starts.

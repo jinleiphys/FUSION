@@ -32,6 +32,7 @@
 #include "TROOT.h"
 #include <cmath>
 #include <cstdio>
+#include <cerrno>
 #include <cstdlib>
 #include <memory>
 #include <string>
@@ -116,14 +117,20 @@ static int eff(long seed, long n, long ntoy) {
 
 int main(int argc, char** argv) {
   const std::string mode = argc > 1 ? argv[1] : "";
-  // TRandom3: seed 0 means "random", and values above 2^32-1 wrap; both would make a run
-  // irreproducible under a seed it reports
-  if (argc > 2) {
-    const long sd = std::atol(argv[2]);
-    if (sd < 1 || sd > 4294967295L) { std::fprintf(stderr, "rootbench: SEED must be in [1, 2^32-1]\n"); return 2; }
-  }
-  if (mode == "nll" && argc == 4) return nll(std::atol(argv[2]), std::atol(argv[3]));
-  if (mode == "eff" && argc == 5) return eff(std::atol(argv[2]), std::atol(argv[3]), std::atol(argv[4]));
+  // every number must parse completely ("1.5" or "1junk" is refused, not truncated); TRandom3
+  // takes seed 0 as "random" and wraps values above 2^32-1, so the seed must lie in between
+  auto whole = [](const char* s, long lo, long hi, long& v) {
+    char* end = nullptr; errno = 0;
+    const long long x = std::strtoll(s, &end, 10);
+    if (errno || end == s || *end || x < lo || x > hi) return false;
+    v = (long)x; return true;
+  };
+  long sd = 0, n = 0, nt = 0;
+  if (argc > 2 && !whole(argv[2], 1, 4294967295L, sd)) { std::fprintf(stderr, "rootbench: SEED must be an integer in [1, 2^32-1]\n"); return 2; }
+  if (argc > 3 && !whole(argv[3], 2, 100000000L, n)) { std::fprintf(stderr, "rootbench: N must be an integer >= 2\n"); return 2; }
+  if (argc > 4 && !whole(argv[4], 2, 1000000L, nt)) { std::fprintf(stderr, "rootbench: NTOY must be an integer >= 2\n"); return 2; }
+  if (mode == "nll" && argc == 4) return nll(sd, n);
+  if (mode == "eff" && argc == 5) return eff(sd, n, nt);
   std::fprintf(stderr, "usage: rootbench nll SEED N | rootbench eff SEED N NTOY\n");
   return 2;
 }
