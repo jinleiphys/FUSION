@@ -163,4 +163,7 @@ between the two cross sections. The verifier needs at least 2×10^5 events and a
 one complete result record per run, recomputing the fraction from the integer counts. The co60
 default arm reads back the threshold the decay process actually uses, so a control that got
 the wrong value fails, and a future Geant4 that changes the 1-year default fails loudly too
-(the trap then needs rechecking for that version).
+(the trap then needs rechecking for that version). Before the runs, two self-tests must each report all cases passed:
+the static check on its fixtures, and the gates on inputs built to trip each one alone; the
+gates must then print their own pass token. `references/replay.sh` breaks each guard on a copy
+and asserts that it fires.

@@ -29,8 +29,23 @@ SKILL="$(cd "$HERE/.." && pwd)"
 log () { echo "verify_geant4: $*" >&2; }
 fail () { echo "VERIFY FAIL: $*" >&2; exit 1; }
 
-python3 "$HERE/g4check.py" --selftest >/dev/null || fail "g4check selftest"
-log "g4check selftest OK"
+# self-tests: each must exit 0 AND end with its own all-passed line, so an emptied file fails
+selftest () {  # script expected-prefix minimum-cases
+  local out last
+  out="$(python3 "$HERE/$1" --selftest 2>&1)" || { printf '%s\n' "$out" | grep -v '^PASS' >&2; fail "$1 --selftest"; }
+  last="$(printf '%s\n' "$out" | tail -1)"
+  [[ "$last" =~ ^$2\ OK\ ([0-9]+)/([0-9]+)$ ]] && [ "${BASH_REMATCH[1]}" = "${BASH_REMATCH[2]}" ] \
+    && [ "${BASH_REMATCH[1]}" -ge "$3" ] || fail "$1 --selftest did not report '$2 OK n/n' with n >= $3 (got '$last')"
+  log "$last ($1)"
+}
+selftest g4check.py SELFTEST 35
+selftest check_g4.py "GATE SELFTEST" 11
+gate () {  # check_g4.py args...: must exit 0 AND print exactly "GATE PASS <mode>"
+  local verdict rc err
+  err="$(mktemp)"; set +e; verdict="$(python3 "$HERE/check_g4.py" "$@" 2>"$err")"; rc=$?; set -e
+  if [ $rc -eq 0 ] && [ "$verdict" = "GATE PASS $1" ]; then cat "$err" >&2; rm -f "$err"
+  else fail "$(cat "$err") (gate exit $rc, verdict '$verdict')"; fi
+}
 
 out="$("$HERE/install_geant4.sh")" || fail "install_geant4.sh"
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^GEANT4_ENV=//p' | tail -1)"
@@ -97,30 +112,10 @@ SEED="${G4V_SEED:-12345}"
 NEV="${G4V_NEV_HE3:-1000000}"
 [[ "$NEV" =~ ^[0-9]+$ ]] && [ "$NEV" -ge 200000 ] || fail "G4V_NEV_HE3=$NEV: at least 200000 events are needed"
 run he3 "$NEV" "$SEED"; n="$RES_N"; r="$RES_R"
-HE3="$(python3 - "$n" "$r" <<'EOF'
-import math, sys
-n, r = int(sys.argv[1]), int(sys.argv[2])
-f = r / n
-e = math.sqrt(f * (1 - f) / n)
-dens = 4 * 101325.0 / (1.380649e-23 * 293.15) * 1e-6           # atoms/cm3
-pred = lambda s: 1 - math.exp(-dens * s * 1e-24 * 2.0)
-pub, lib = pred(5333.0), pred(5318.5)
-ok = abs(f - pub) <= 4 * e + 0.0015
-print(f"verify_geant4: he3 {f:.5f} +- {e:.5f} ({r}/{n}); reference {pub:.5f} (published sigma), "
-      f"{lib:.5f} with G4NDL 4.7.1's sigma (information only)", file=sys.stderr)
-print(f"{f:.6f}" if ok else "FAIL")
-EOF
-)" || fail "he3 comparison"
-[ "$HE3" != FAIL ] || fail "he3: fraction outside the window (see the line above)"
+gate he3 "$n" "$r"
+HE3="$(python3 -c 'import sys; print(f"{int(sys.argv[2]) / int(sys.argv[1]):.6f}")' "$n" "$r")"
 
 run co60 200 "$SEED" 0;    r0="$RES_R"; c0="$RES_C"; t0="$RES_T"
 run co60 200 "$SEED" 1e60; r1="$RES_R"; c1="$RES_C"; t1="$RES_T"
-python3 -c 'import sys; sys.exit(0 if float(sys.argv[1]) == 1.0 else 1)' "$t0" \
-  || fail "co60 default arm: the decay process uses a threshold of $t0 y, not the documented 1 y default (a changed Geant4 default, or something set it); trap 1 of the skill needs checking for Geant4 $VER"
-[ "$r0" = 0 ] && [ "$c0" = 0 ] || fail "co60 default arm: $r0/200 decays and $c0 cascades at a 1 y threshold, expected 0 (the trap)"
-python3 -c 'import sys; sys.exit(0 if float(sys.argv[1]) >= 1e59 else 1)' "$t1" \
-  || fail "co60 raised arm: the decay process uses $t1 y, the setter did not take effect"
-[ "$r1" = 200 ] || fail "co60 raised arm: $r1 of 200 produced 60Ni (expected all; decay data broken?)"
-[ "$c1" -ge 194 ] || fail "co60 raised arm: only $c1 of 200 events had both 1173 and 1332 keV gammas (photon-evaporation data broken?)"
-log "co60 trap present: default threshold 1 y, 0/200 decays; raised, 200/200 decays, $c1/200 with both gammas"
+gate co60 "$r0" "$c0" "$t0" "$r1" "$c1" "$t1"
 echo "VERIFY OK geant4=$VER he3_fraction=$HE3 co60_trap=present co60_cascade=$c1/200"

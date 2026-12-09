@@ -168,6 +168,21 @@ fixed and replayed in the second table above:
 
 Not done: a third Codex pass on these fixes. The replays above are Claude's.
 
+## Harness back-port from the ROOT reviews, 2026-12-09
+
+The two Codex passes on the ROOT skill found that a harness can look tested while no case
+depends on a single guard. The same structure now holds here: the gates moved from inline
+shell into `check_g4.py`, each with a tag; `check_g4.py --selftest` (11 cases) trips each gate
+alone; the verifier requires `GATE PASS <mode>` from every gate call and an "OK n/n" line from
+both self-tests (an emptied script exits 0 too). The installer tries PATH before creating
+anything, checks every refusal before deleting anything, finds conda before `--force` deletes,
+keeps its ownership marker beside the environment (written before conda starts), and its
+`env.sh` fails on the first failed activation hook. `references/replay.sh` asserts each
+verdict: default arm raised, 3 atm cell, README-only level data, the fraction gate and the
+cascade gate each disabled alone, `check_g4.py` and `g4check.py` emptied, and the restored suite;
+"replay: 0 unexpected" on macOS and Linux, with the benchmark numbers unchanged (655308 and
+655326 of 10^6). Not reviewed by Codex; Claude's replays only.
+
 ## Install notes found on the way
 
 - conda-forge on Apple Silicon resolves `hdf5 1.14.6` for geant4 11.4.3; it is thread-safe,
