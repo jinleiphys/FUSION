@@ -9,6 +9,26 @@ that, move the oldest entries to `devlog-archive.md` in full, cutting at an
 entry boundary, and consolidate what stays. `scripts/hooks/pre-commit` enforces
 this; install it with `ln -sf ../../scripts/hooks/pre-commit .git/hooks/`.
 
+## 2026-12-08: experimental-side test read: the failures are process, the silent traps are few
+
+36 runs (DeepSeek V4.1-Flash, offline, no skill, tolerances frozen first):
+ROOT 11/12, Geant4 7/12, NPTool 7/12. **Only one wrong number was submitted**
+(R3_1: weighted-efficiency error as sqrt(sum_pass w^2)/sum w, 0.0118 vs
+0.0068, dropping the pass/total correlation). **Of the 10 runs that failed at
+the 40-call limit, 5 already held a passing number** (G3_1, G3_2, G4_1, G4_2,
+P3_2) and never wrote result.json: they kept cross-checking gaps inside
+tolerance. P4 0/3 is exploring, not traps (P4_1 read source for 40 calls).
+Compiler and runtime errors were always recovered. **Silent classes that
+cost or nearly cost results:** Geant4, Co60 sits undecayed below the default
+1 y long-decay threshold (3/3, no warning), 3He(n,p) is HP inelastic not
+nCapture (2/3), G4 internal units fed to SI formulas; ROOT, the weighted
+efficiency error (3/3 wrote it down), Minuit error level 1 for an NLL;
+NPTool, the SSSDArray drop (1/3, caught), and plumbing (Qt needs
+QT_QPA_PLATFORM=offscreen, `| tee` masks the abort, ROOT_INCLUDE_PATH for
+TSSSDData, outputs go to the shared $NPTOOL/Outputs). **Decision rule
+outcome: the middle branch for all three**, a short trap list plus automatic
+checks for those classes only, no full handbook. Single-model read (Claude).
+
 ## 2026-10-29: the Studio's working tree was two months stale under a current HEAD
 
 HEAD had been mixed-reset to origin/main, but Nextcloud never delivered the
@@ -69,30 +89,3 @@ The Codex pass found nine defects in all, including spin-orbit prose off by 2 (r
 and a `$HOME/.` bypass of the deletion guard. heliumx found four more, all install-side:
 no python3-venv, uv off PATH, openbt needing MPI and Eigen (conda-forge fixes it, user's
 suggestion), and the conda-built binary missing an rpath to libmpi. Mac and Linux VERIFY OK.
-
-## 2026-10-23: FUSION is a plugin; the opencode fork is retired
-
-**User ruling: stop maintaining the rebrand.** The fork only ever added a name
-and a logo: stock opencode already reads `skills/index.json`, Codex and Gemini
-read `.agents/skills` and `AGENTS.md`. Main now carries `.claude-plugin/`
-(plugin + self-hosted marketplace), `.codex-plugin/` +
-`.agents/plugins/marketplace.json`, `gemini-extension.json`, and a SessionStart
-hook that hands `AGENTS.md` to Claude Code minus the maintainer section, and
-minus the first-run offer once `~/.fusion/.initialized` exists.
-
-**The knowledge base had to leave `main`.** A local-path test install was 620
-MB because the plugin copy takes the whole tree; per install, per update, per
-agent. It now lives on the `kb` branch (made with `commit-tree` from the
-existing tree object, so the push sent no blobs), and `ensure_kb.sh` fetches it
-on first use: 54 s, 791 MB on disk, verified against a MANIFEST, a deleted page
-is refused. Install from a git-clean copy: 13 MB. Tested for real in all three
-CLIs present: Claude Code (hook context and a kb query in a `-p` session), Codex
-(skill used from an empty directory), Gemini (27 skills load). One near miss:
-Gemini also loads `hooks/hooks.json`, where `$CLAUDE_PLUGIN_ROOT` is unset, so
-the hook command is now a guarded no-op outside Claude Code.
-Antigravity (`agy plugin install <repo>`) wants a root `plugin.json` and
-`rules/*.md` with `trigger: always_on` frontmatter; a rule without it loads but
-is never injected (the model had to go read it). It also dropped two skills
-whose descriptions were invalid YAML that Claude Code had always tolerated.
-Codex clones a GitHub marketplace with full history (290 MB, twice), so its
-documented route is a shallow clone registered as a local marketplace (19 MB).
