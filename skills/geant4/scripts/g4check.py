@@ -11,24 +11,33 @@ deliberately not checked here. A finding is a prompt to look, not a proof: read 
 names and decide.
 
 Checks
-  RDM_THRESHOLD   a radioactive ion is the source (GetIon with Z >= 3 or unknown, /gun/ion,
-                  /gps/ion) and radioactive decay is in the physics (G4RadioactiveDecayPhysics,
-                  G4Radioactivation, or a reference list that registers it: *_HP, *_AllHP,
-                  *_HPT, Shielding*, LBE), but the threshold for very long decay times is not
-                  raised effectively. Since Geant4 11.2 a nuclide whose MEAN LIFE exceeds the
-                  threshold (1 year by default) is not decayed, and a decay whose sampled time
-                  exceeds it is dropped, without a warning (60Co, 137Cs, 22Na, 226Ra, ...).
-                  Also raised when the only fix is ineffective: the UI command placed before
-                  /run/initialize in the same macro (it does not exist yet and is rejected),
-                  or a value below 1000 years.
+  RDM_THRESHOLD   an ion that is not a known stable light nucleus is the source (GetIon,
+                  /gun/ion, /gps/ion; tritium counts) and radioactive decay is in the physics
+                  (G4RadioactiveDecayPhysics, G4Radioactivation, or a reference list that
+                  registers it: *_HP*, *_AllHP*, *_HPT*, Shielding*, LBE, *_RDM), but the
+                  threshold for very long decay times is not raised effectively. Since Geant4
+                  11.2 a nuclide whose MEAN LIFE exceeds the threshold (1 year by default) is not
+                  decayed, and a decay whose sampled global time exceeds it is dropped, without
+                  a warning (3H, 60Co, 137Cs, 22Na, 241Am, 226Ra, ...).
+                  A setting counts only if it is at least 1e6 years, or 1e12 years when a
+                  primordial nuclide (238U, 235U, 232Th, 40K, 87Rb) is a source. A nuclide with mean
+                  life tau loses exp(-T/tau) of its decays at threshold T, so T >= 20 tau loses
+                  nothing visible; 1e6 y covers every laboratory source (239Pu, tau = 3.5e4 y, is
+                  the longest), while 1000 y loses 226Ra completely and a quarter of 241Am. It
+                  must also carry a unit (a bare C++ number is in ns,
+                  Geant4's time unit; a UI command without a valid unit is rejected), and sits
+                  where it acts: C++ before the run manager is initialised, a macro command
+                  after /run/initialize and before a /run/beamOn. Any ineffective setting is
+                  reported even if another one looks right, since the last one executed wins.
   PROCESS_NAME    the code tests for the process name "nCapture" while the geometry holds
                   3He, boron or lithium (isotopes, NIST materials, elements). Under the HP
                   models 3He(n,p), 10B(n,alpha) and 6Li(n,t) are filed as "neutronInelastic";
                   "nCapture" is radiative capture only, so a counter keyed on it reads ~0.
                   Identify the reaction by its products.
 
-Limits: the scan cannot tell whether a macro is actually executed, nor whether a C++ setter
-runs before the physics list is built; a fix found anywhere in the tree clears the finding.
+Limits: the scan cannot tell whether a macro is actually executed, nor the run-time order of
+C++ calls spread over several files; an effective-looking fix anywhere in the tree clears
+the "never raised" finding.
 
 Not checked, on purpose: unit mixing (SI numbers next to Geant4 units). A literal scan flagged
 correct code (8.314*joule/(mole*kelvin) is fine) as often as wrong code, so the check is a
@@ -42,22 +51,30 @@ import tempfile
 EXT = (".cc", ".cpp", ".cxx", ".hh", ".h", ".hpp", ".mac", ".in")
 
 RDM_USE = re.compile(r"G4RadioactiveDecayPhysics|G4Radioactivation\b|G4RadioactiveDecay\b|"
-                     r"/process/had/rdm/|\bShielding\w*|\bLBE\b|\b[A-Z][A-Za-z_]*_(?:HP|AllHP|HPT)\b|"
-                     r"_RDM\b")
-ION_SOURCE = re.compile(r"GetIon\s*\(\s*(\d+)?|/gun/ion\s*(\d+)?|/gps/ion\s*(\d+)?")
-CPP_FIX = re.compile(r"SetTimeThresholdForRadioactiveDecay\s*\(\s*([0-9.eE+-]+)?\s*\*?\s*(\w+)?")
-UI_FIX = re.compile(r"thresholdForVeryLongDecayTime\s+([0-9.eE+-]+)\s*(\w+)?")
+                     r"/process/had/rdm/|\bShielding\w*|\bLBE\b|"
+                     r"\b[A-Z][A-Za-z0-9]*(?:_[A-Za-z0-9]+)*_(?:All)?HPT?(?:_\w+)?\b|_RDM\b")
+ION_SOURCE = re.compile(r"GetIon\s*\(\s*(\d+)?\s*,?\s*(\d+)?|/(?:gun|gps)/ion\s*(\d+)?\s*(\d+)?")
+STABLE_LIGHT = {(1, 1), (1, 2), (2, 3), (2, 4), (3, 6), (3, 7), (4, 9), (5, 10), (5, 11), (6, 12),
+                (6, 13), (7, 14), (7, 15), (8, 16), (8, 17), (8, 18)}
+NUM = r"((?:[0-9]+\.?[0-9]*|\.[0-9]+)(?:[eE][+-]?[0-9]+)?)"
+CPP_FIX = re.compile(r"SetTimeThresholdForRadioactiveDecay\s*\(\s*" + NUM + r"?\s*(?:\*\s*(?:CLHEP::)?(\w+))?")
+UI_FIX = re.compile(r"thresholdForVeryLongDecayTime\s+" + NUM + r"\s*(\w+)?")
 RUN_INIT = re.compile(r"^\s*/run/initialize\b")
-YEARS = {"year": 1.0, "y": 1.0, "s": 1 / 3.15576e7, "second": 1 / 3.15576e7, "ns": 1e-9 / 3.15576e7,
-         "ms": 1e-3 / 3.15576e7, "ps": 1e-12 / 3.15576e7, "us": 1e-6 / 3.15576e7, "min": 60 / 3.15576e7,
-         "minute": 60 / 3.15576e7, "h": 3600 / 3.15576e7, "hour": 3600 / 3.15576e7, "d": 1 / 365.25,
-         "day": 1 / 365.25}
-MIN_YEARS = 1000.0
+BEAMON = re.compile(r"^\s*/run/beamOn\b")
+CPP_BUILT = re.compile(r"(?:->|\.)\s*(?:Initialize|BeamOn)\s*\(")
+YR = 365.0 * 86400.0                                  # CLHEP: year = 365 days
+UNIT_S = {"year": YR, "years": YR, "y": YR, "d": 86400.0, "day": 86400.0, "h": 3600.0, "hour": 3600.0,
+          "min": 60.0, "minute": 60.0, "s": 1.0, "second": 1.0, "ms": 1e-3, "millisecond": 1e-3,
+          "us": 1e-6, "microsecond": 1e-6, "ns": 1e-9, "nanosecond": 1e-9, "ps": 1e-12,
+          "picosecond": 1e-12}
+MIN_YEARS = 1e6
+PRIMORDIAL = {(92, 238), (92, 235), (90, 232), (19, 40), (37, 87)}
+MIN_YEARS_PRIMORDIAL = 1e12
 NCAP = re.compile(r"\"nCapture\"")
 LIGHT_ABSORBER = re.compile(r"\bHe3\b|\b3He\b|\bhe3\b|\bB10\b|\b10B\b|\bLi6\b|\b6Li\b|"
                             r"G4Isotope\s*\(\s*\"[^\"]*\"\s*,\s*(2\s*,\s*3|5\s*,\s*10|3\s*,\s*6)\b|"
                             r"\"G4_(?:B|Li)\"|\"G4_(?:BORON|LITHIUM)_\w*\"|"
-                            r"FindOrBuildElement\s*\(\s*\"(?:B|Li|Boron|Lithium)\"|"
+                            r"FindOrBuildElement\s*\(\s*(?:\"(?:B|Li|Boron|Lithium)\"|[35]\s*[,)])|"
                             r"\b(?:[Bb]oron|[Ll]ithium)\b|G4Element\s*\([^)]*\"(?:B|Li)\"")
 
 
@@ -77,19 +94,37 @@ def files_of(paths):
 
 
 def strip_comments(text, path):
-    """Remove comments, keeping line numbers."""
+    """Remove comments, keeping line numbers and string literals ("/*" inside a string is text)."""
     if path.endswith(".mac") or path.endswith(".in"):
         return [l.split("#", 1)[0] for l in text.splitlines()]
-    text = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), text, flags=re.S)
-    return [l.split("//", 1)[0] for l in text.splitlines()]
+    out, i, n = [], 0, len(text)
+    while i < n:
+        c = text[i]
+        if c in "\"'":
+            j = i + 1
+            while j < n and text[j] != c and text[j] != "\n":
+                j += 2 if text[j] == "\\" else 1
+            out.append(text[i:j + 1]); i = j + 1
+        elif text.startswith("//", i):
+            j = text.find("\n", i); i = n if j < 0 else j
+        elif text.startswith("/*", i):
+            j = text.find("*/", i + 2); j = n if j < 0 else j + 2
+            out.append("\n" * text.count("\n", i, j)); i = j
+        else:
+            out.append(c); i += 1
+    return "".join(out).splitlines()
 
 
-def to_years(num, unit):
+def to_years(num, unit, cpp):
+    """Value in years, or None if the unit is missing or unknown (C++: bare number = ns)."""
     try:
         v = float(num)
     except (TypeError, ValueError):
         return None
-    return v * YEARS.get((unit or "year").lower(), 1.0) if (unit or "year").lower() in YEARS else None
+    if unit is None:
+        return v * 1e-9 / YR if cpp else None
+    u = UNIT_S.get(unit) or UNIT_S.get(unit.lower())
+    return None if u is None else v * u / YR
 
 
 def scan(paths):
@@ -102,10 +137,13 @@ def scan(paths):
 
     # ---- RDM_THRESHOLD
     radioactive_source = False
+    need = MIN_YEARS
     for m in ION_SOURCE.finditer(every):
-        z = next((g for g in m.groups() if g), None)
-        if z is None or int(z) >= 3:
+        z, a = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        if z is None or a is None or (int(z), int(a)) not in STABLE_LIGHT:
             radioactive_source = True
+        if z and a and (int(z), int(a)) in PRIMORDIAL:
+            need = MIN_YEARS_PRIMORDIAL
     rdm_line = None
     for f, lines in text.items():
         for i, l in enumerate(lines, 1):
@@ -120,22 +158,32 @@ def scan(paths):
                     m = rx.search(l)
                     if not m:
                         continue
-                    y = to_years(m.group(1), m.group(2))
-                    if y is not None and y < MIN_YEARS:
-                        bad.append((f, i, f"threshold set to {m.group(1)} {m.group(2) or ''} (< {MIN_YEARS:g} y): "
-                                          "decays with a sampled time beyond it are still dropped; use 1.e+60*year"))
-                    elif rx is UI_FIX and is_mac and any(RUN_INIT.search(x) for x in lines[i:]):
-                        bad.append((f, i, "UI threshold command placed BEFORE /run/initialize: the command does "
-                                          "not exist yet and is rejected; move it after /run/initialize"))
+                    cpp = rx is CPP_FIX
+                    y = to_years(m.group(1), m.group(2), cpp)
+                    shown = f"{m.group(1)} {m.group(2) or '(no unit)'}"
+                    if y is None:
+                        bad.append((f, i, f"threshold {shown}: missing or unknown unit, the setting is rejected "
+                                          "or not what it seems; write 1.0e+60 year"))
+                    elif y < need:
+                        bad.append((f, i, f"threshold {shown} = {y:.3g} y (< {need:g} y for these sources): "
+                                          "nuclides with a mean life above it, and decays sampled beyond it, "
+                                          "are still dropped; use 1.e+60*year"))
+                    elif is_mac and not any(RUN_INIT.search(x) for x in lines[:i - 1]):
+                        bad.append((f, i, "UI threshold command before /run/initialize in this macro: the "
+                                          "command does not exist yet and is rejected; move it after /run/initialize"))
+                    elif is_mac and not any(BEAMON.search(x) for x in lines[i:]):
+                        bad.append((f, i, "UI threshold command after the last /run/beamOn of this macro: it "
+                                          "acts on no run; move it before /run/beamOn"))
+                    elif cpp and any(CPP_BUILT.search(x) for x in lines[:i - 1]):
+                        bad.append((f, i, "C++ threshold set after Initialize()/BeamOn() in this file: the "
+                                          "physics is already built; set it before the run manager is initialised"))
                     else:
                         good.append((f, i))
-        if not good:
-            if bad:
-                for f, i, msg in bad:
-                    findings.append(("RDM_THRESHOLD", f, i, msg))
-            else:
-                f, i = rdm_line
-                findings.append(("RDM_THRESHOLD", f, i,
+        for f, i, msg in bad:
+            findings.append(("RDM_THRESHOLD", f, i, msg))
+        if not good and not bad:
+            f, i = rdm_line
+            findings.append(("RDM_THRESHOLD", f, i,
                     "radioactive source with radioactive decay, threshold for very long decay times never raised: "
                     "nuclides with mean life > 1 y are not decayed. Before the physics is built: "
                     "G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1.e+60*year); "
@@ -175,16 +223,31 @@ CASES = {
     "rdm_good": ({"Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "Phys.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1e60*year);\n'
                              'RegisterPhysics(new G4RadioactiveDecayPhysics);\n'}, set()),
     "rdm_good_macro": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "run.mac": '/run/initialize\n/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year\n/run/beamOn 10\n'}, set()),
-    "rdm_good_applycommand": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "main.cc": 'UI->ApplyCommand("/process/had/rdm/thresholdForVeryLongDecayTime 1e9 year");\n'}, set()),
+    "rdm_good_applycommand": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "main.cc": 'UI->ApplyCommand("/process/had/rdm/thresholdForVeryLongDecayTime 1e60 year");\n'}, set()),
     "rdm_include_only": ({"Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "Phys.cc": '#include "G4RadioactiveDecayPhysics.hh"\n'}, set()),
     "rdm_no_ion": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n'}, set()),
     "rdm_stable_ion": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "run.mac": '/gps/particle ion\n/gps/ion 2 4\n'}, set()),
+    "rdm_bad_tritium": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "run.mac": '/gun/particle ion\n/gun/ion 1 3\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_1000y": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "P2.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1000*year);\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_bare_number": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "P2.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1000);\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_overwritten": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "P2.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1.e+60*year);\n', "P3.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1*year);\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_after_beamon": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "main.cc": 'runManager->BeamOn(100);\nG4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1.e+60*year);\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_ui_unit": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "run.mac": '/run/initialize\n/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 eons\n/run/beamOn 10\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_ui_after_beamon": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "run.mac": '/run/initialize\n/run/beamOn 10\n/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_hp_emz": ({"main.cc": 'auto pl = factory.GetReferencePhysList("FTFP_BERT_HP_EMZ");\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_allhpt": ({"main.cc": 'auto pl = factory.GetReferencePhysList("QGSP_BIC_AllHPT");\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_string_comment": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "P2.cc": 'const char* a = "/*"; SetTimeThresholdForRadioactiveDecay(1*year); const char* b = "*/";\n'}, {"RDM_THRESHOLD"}),
+    "rdm_bad_u238_1e9": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "run.mac": '/gps/particle ion\n/gps/ion 92 238\n/run/initialize\n/process/had/rdm/thresholdForVeryLongDecayTime 1e9 year\n/run/beamOn 10\n'}, {"RDM_THRESHOLD"}),
+    "rdm_good_co60_1e9": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "run.mac": '/gps/particle ion\n/gps/ion 27 60\n/run/initialize\n/process/had/rdm/thresholdForVeryLongDecayTime 1e9 year\n/run/beamOn 10\n'}, set()),
+    "rdm_good_cpp_dot": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "Gen.cc": 'gun.SetParticleDefinition(G4IonTable::GetIonTable()->GetIon(27, 60, 0.));\n', "P2.cc": 'G4HadronicParameters::Instance()->SetTimeThresholdForRadioactiveDecay(1.e+60*CLHEP::year);\nrunManager->Initialize();\n'}, set()),
+    "rdm_stable_beam": ({"Phys.cc": 'RegisterPhysics(new G4RadioactiveDecayPhysics);\n', "run.mac": '/gun/particle ion\n/gun/ion 6 12\n'}, set()),
     # PROCESS_NAME
     "ncap_bad": ({"Det.cc": 'auto iso = new G4Isotope("He3", 2, 3, 3.016*g/mole);\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
     "ncap_bad_isotope_only": ({"Det.cc": 'auto iso = new G4Isotope("helium", 2, 3, 3.016*g/mole);\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
     "ncap_bad_nist_boron": ({"Det.cc": 'auto b = nist->FindOrBuildMaterial("G4_B");\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
     "ncap_bad_element_li": ({"Det.cc": 'auto li = nist->FindOrBuildElement("Li");\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
     "ncap_bad_element_boron": ({"Det.cc": 'auto b = new G4Element("Boron", "B", 5., 10.81*g/mole);\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
+    "ncap_bad_numeric_z": ({"Det.cc": 'auto b = nist->FindOrBuildElement(5);\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, {"PROCESS_NAME"}),
     "ncap_good": ({"Det.cc": 'auto ge = nist->FindOrBuildMaterial("G4_Ge");\n', "Step.cc": 'if (p->GetProcessName() == "nCapture") n++;\n'}, set()),
 }
 

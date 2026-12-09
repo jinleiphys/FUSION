@@ -7,15 +7,19 @@
 #   2. data and build            the data files each case needs exist; examples/bench is built in a
 #                                fresh directory against THE SAME Geant4 that install_geant4.sh
 #                                reported, and the executable's compiled-in version must match it
-#   3. he3   3He(n,p) at 0.0253 eV through a 2 cm, 4 atm, 293.15 K cell, f = 1 - exp(-n sigma L):
-#            library    sigma = 5318.5 b (G4NDL 4.7.1 at 293 K)  -> 0.65533, |f - ref| <= 4 stat + 0.0002
-#            published  sigma = 5333 +- 7 b (thermal value)       -> 0.65633, |f - ref| <= 4 stat + 0.0015
-#            The 0.15% between them is the evaluated data, not the transport. The library check is
-#            applied only with G4NDL 4.7.x; the published check always. At least 200000 events.
-#   4. co60  the trap itself, a decay counted only when the 60Ni daughter is produced.
-#            Threshold raised to 1e60 y: 200/200 must decay.
-#            Default threshold: 0/200 is the documented trap. 200/200 means this Geant4 changed
-#            the default (reported, not a failure). Anything in between is a broken install.
+#   3. he3   3He(n,p) at 0.0253 eV through a 2 cm, 4 atm, 293.15 K cell, against the straight-path,
+#            absorption-only reference f = 1 - exp(-n sigma L) with the published thermal
+#            sigma = 5333 +- 7 b -> 0.65633; pass if |f - ref| <= 4 stat + 0.0015. Geant4's own
+#            sigma (5318.5 b, G4NDL 4.7.1 at 293 K) gives 0.65533 and is printed for information:
+#            at 10^6 events the two are 2 standard errors apart, so this check does NOT tell the
+#            two cross sections apart. It catches geometry, density, scoring and missing-data
+#            errors at the 0.2% level. At least 200000 events.
+#   4. co60  the trap itself. The bench prints the threshold the decay process really uses.
+#            Default arm: effective threshold 1 y, 0/200 decays (the documented trap; anything
+#            else fails, including a future Geant4 that changed the default: update the skill).
+#            Raised arm: effective threshold >= 1e59 y, 200/200 decays producing 60Ni, and at
+#            least 194/200 events with both cascade gammas (1173 and 1332 keV; measured 1997 of
+#            2000), which exercises the photon-evaporation data.
 #
 # Env: G4V_NEV_HE3 (default 1000000, min 200000), G4V_SEED (default 12345), G4V_KEEP=1 keeps the
 # build directory and the per-run logs.
@@ -38,21 +42,26 @@ if [ -n "$ENVSH" ]; then set +u; . "$ENVSH" >/dev/null 2>&1; set -u; fi
 [ "$("$PREFIX/bin/geant4-config" --version)" = "$VER" ] || fail "geant4-config in $PREFIX does not report $VER"
 log "Geant4 $VER at $PREFIX"
 
-# --- data: the env var, else what geant4-config says; then the exact files the cases read
+# --- data, resolved as Geant4 does: the env var, else $GEANT4_DATA_DIR/<data set directory>,
+# else the path compiled into geant4-config; then the exact files the cases read
 dataset () {  # $1 = env var name -> path
-  local v="${!1:-}"
-  [ -n "$v" ] || v="$("$PREFIX/bin/geant4-config" --datasets 2>/dev/null | awk -v n="$1" '$2==n{print $3}')"
+  local v="${!1:-}" c
+  if [ -z "$v" ]; then
+    c="$("$PREFIX/bin/geant4-config" --datasets 2>/dev/null | awk -v n="$1" '$2==n{print $3}')"
+    if [ -n "${GEANT4_DATA_DIR:-}" ] && [ -n "$c" ]; then v="$GEANT4_DATA_DIR/$(basename "$c")"; else v="$c"; fi
+  fi
   printf '%s' "$v"
 }
+have () { [ -s "$1" ] || [ -s "$1.z" ]; }
 NDL="$(dataset G4NEUTRONHPDATA)"; RDM="$(dataset G4RADIOACTIVEDATA)"
 LEV="$(dataset G4LEVELGAMMADATA)"; ENS="$(dataset G4ENSDFSTATEDATA)"
-[ -s "$NDL/Inelastic/CrossSection/2_3_Helium.z" ] || [ -s "$NDL/Inelastic/CrossSection/2_3_Helium" ] \
-  || fail "3He neutron data missing under G4NEUTRONHPDATA='$NDL'"
+for k in Inelastic Elastic Capture; do
+  have "$NDL/$k/CrossSection/2_3_Helium" || fail "3He $k cross section missing under G4NEUTRONHPDATA='$NDL'"
+done
 [ -s "$RDM/z27.a60" ] || fail "60Co decay file missing: G4RADIOACTIVEDATA='$RDM'"
-[ -d "$LEV" ] && [ -n "$(ls -A "$LEV" 2>/dev/null)" ] || fail "G4LEVELGAMMADATA empty or missing ('$LEV')"
-[ -d "$ENS" ] && [ -n "$(ls -A "$ENS" 2>/dev/null)" ] || fail "G4ENSDFSTATEDATA empty or missing ('$ENS')"
+[ -s "$LEV/z28.a60" ] || fail "60Ni level file missing: G4LEVELGAMMADATA='$LEV'"
+[ -s "$ENS/ENSDFSTATE.dat" ] || fail "ENSDFSTATE.dat missing: G4ENSDFSTATEDATA='$ENS'"
 export G4NEUTRONHPDATA="$NDL" G4RADIOACTIVEDATA="$RDM" G4LEVELGAMMADATA="$LEV" G4ENSDFSTATEDATA="$ENS"
-NDLVER="$(basename "$NDL")"
 
 # --- build against exactly this prefix
 G4DIR=""
@@ -70,50 +79,48 @@ log "built $EXE"
 
 # --- one run: exactly one complete record matching the request, integers recomputed here
 NRUN=0
-RES_N=""; RES_R=""
-run () {  # mode nev seed [threshold] -> sets RES_N RES_R; call directly, never inside $(...)
+RES_N=""; RES_R=""; RES_C=""; RES_T=""
+run () {  # mode nev seed [threshold] -> sets RES_N RES_R RES_C RES_T; call directly, never inside $(...)
   local mode="$1" nev="$2" seed="$3" thr="${4:-0}" rc lines parsed
   NRUN=$((NRUN + 1))
   local L="$B/run$NRUN-$mode.log"
   set +e; (cd "$B" && "$EXE" "$mode" "$nev" "$seed" "$thr") >"$L" 2>"$L.err"; rc=$?; set -e
   [ $rc -eq 0 ] || { tail -20 "$L.err" >&2; fail "g4bench $mode exited $rc (log $L)"; }
   lines="$(grep -c '^G4BENCH ' "$L" || true)"
-  [ "$lines" = 1 ] || fail "g4bench $mode: $lines result records, expected 1 (log $L)"
+  [ "$lines" = 1 ] || { tail -5 "$L.err" >&2; fail "g4bench $mode: $lines result records, expected 1 (log $L)"; }
   parsed="$(grep '^G4BENCH ' "$L" | python3 "$HERE/parse_bench.py" "$mode" "$nev" "$seed" "$thr" "$WANT")" \
-    || fail "g4bench $mode: malformed result (log $L)"
-  read -r RES_N RES_R <<<"$parsed"
+    || { tail -5 "$L.err" >&2; fail "g4bench $mode: malformed result (log $L)"; }
+  read -r RES_N RES_R RES_C RES_T <<<"$parsed"
 }
 
 SEED="${G4V_SEED:-12345}"
 NEV="${G4V_NEV_HE3:-1000000}"
 [[ "$NEV" =~ ^[0-9]+$ ]] && [ "$NEV" -ge 200000 ] || fail "G4V_NEV_HE3=$NEV: at least 200000 events are needed"
 run he3 "$NEV" "$SEED"; n="$RES_N"; r="$RES_R"
-HE3="$(python3 - "$n" "$r" "$NDLVER" <<'EOF'
+HE3="$(python3 - "$n" "$r" <<'EOF'
 import math, sys
-n, r, ndl = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+n, r = int(sys.argv[1]), int(sys.argv[2])
 f = r / n
 e = math.sqrt(f * (1 - f) / n)
 dens = 4 * 101325.0 / (1.380649e-23 * 293.15) * 1e-6           # atoms/cm3
 pred = lambda s: 1 - math.exp(-dens * s * 1e-24 * 2.0)
 pub, lib = pred(5333.0), pred(5318.5)
-ok_pub = abs(f - pub) <= 4 * e + 0.0015
-lib_on = "4.7" in ndl
-ok_lib = (abs(f - lib) <= 4 * e + 0.0002) if lib_on else True
-print(f"verify_geant4: he3 {f:.5f} +- {e:.5f} ({r}/{n}); library {lib:.5f} "
-      f"({'checked' if lib_on else 'not checked, data ' + ndl}), published {pub:.5f}", file=sys.stderr)
-if not ok_pub: print("published", file=sys.stderr)
-if not ok_lib: print("library", file=sys.stderr)
-print(f"{f:.6f}" if ok_pub and ok_lib else "FAIL")
+ok = abs(f - pub) <= 4 * e + 0.0015
+print(f"verify_geant4: he3 {f:.5f} +- {e:.5f} ({r}/{n}); reference {pub:.5f} (published sigma), "
+      f"{lib:.5f} with G4NDL 4.7.1's sigma (information only)", file=sys.stderr)
+print(f"{f:.6f}" if ok else "FAIL")
 EOF
 )" || fail "he3 comparison"
 [ "$HE3" != FAIL ] || fail "he3: fraction outside the window (see the line above)"
 
-run co60 200 "$SEED" 0;    r0="$RES_R"
-run co60 200 "$SEED" 1e60; r1="$RES_R"
-[ "$r1" = 200 ] || fail "co60 with the threshold raised: $r1 of 200 produced 60Ni (expected all; decay data broken?)"
-case "$r0" in
-  0)   log "co60 trap present: default threshold 0/200 decays, raised threshold 200/200"; TRAP=present ;;
-  200) log "co60: the default threshold decays 200/200 in Geant4 $VER, so the default changed; the rule is now harmless"; TRAP="absent-in-$VER" ;;
-  *)   fail "co60 default threshold: $r0/200 decays, neither the documented 0 nor a changed default" ;;
-esac
-echo "VERIFY OK geant4=$VER he3_fraction=$HE3 co60_trap=$TRAP"
+run co60 200 "$SEED" 0;    r0="$RES_R"; c0="$RES_C"; t0="$RES_T"
+run co60 200 "$SEED" 1e60; r1="$RES_R"; c1="$RES_C"; t1="$RES_T"
+python3 -c 'import sys; sys.exit(0 if float(sys.argv[1]) == 1.0 else 1)' "$t0" \
+  || fail "co60 default arm: the decay process uses a threshold of $t0 y, not the documented 1 y default (a changed Geant4 default, or something set it); trap 1 of the skill needs checking for Geant4 $VER"
+[ "$r0" = 0 ] && [ "$c0" = 0 ] || fail "co60 default arm: $r0/200 decays and $c0 cascades at a 1 y threshold, expected 0 (the trap)"
+python3 -c 'import sys; sys.exit(0 if float(sys.argv[1]) >= 1e59 else 1)' "$t1" \
+  || fail "co60 raised arm: the decay process uses $t1 y, the setter did not take effect"
+[ "$r1" = 200 ] || fail "co60 raised arm: $r1 of 200 produced 60Ni (expected all; decay data broken?)"
+[ "$c1" -ge 194 ] || fail "co60 raised arm: only $c1 of 200 events had both 1173 and 1332 keV gammas (photon-evaporation data broken?)"
+log "co60 trap present: default threshold 1 y, 0/200 decays; raised, 200/200 decays, $c1/200 with both gammas"
+echo "VERIFY OK geant4=$VER he3_fraction=$HE3 co60_trap=present co60_cascade=$c1/200"

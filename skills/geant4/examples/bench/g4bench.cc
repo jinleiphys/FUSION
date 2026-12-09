@@ -11,7 +11,10 @@
 //
 //   g4bench co60 NEV SEED THRESHOLD_YEARS
 //     60Co at rest with G4RadioactiveDecayPhysics. Counts primaries whose decay produced a
-//     60Ni daughter.
+//     60Ni daughter (reacted), and events that contain both cascade gammas, 1173.2 and
+//     1332.5 keV within 1 keV (cascade): the second needs the photon-evaporation data.
+//     Also prints the threshold the decay process actually uses after initialisation
+//     (effective_threshold_years), so a control that silently got the wrong value is seen.
 //     THRESHOLD_YEARS <= 0 leaves Geant4's default threshold for very long
 //     decay times (1 year since 11.2): 60Co (mean life 7.6 y) then never decays and
 //     no warning is printed. A large value (1e60) restores the decay. The cut is applied
@@ -50,6 +53,10 @@
 #include "G4HadronElasticPhysicsHP.hh"
 #include "G4HadronPhysicsQGSP_BIC_HP.hh"
 #include "G4HadronicParameters.hh"
+#include "G4VRadioactiveDecay.hh"
+#include "G4ProcessManager.hh"
+#include "G4GenericIon.hh"
+#include <cmath>
 #include "Randomize.hh"
 #include "G4Version.hh"
 #include <cstdio>
@@ -59,6 +66,8 @@
 static std::string gMode;
 static long gReacted = 0, gEvents = 0;
 static bool gThisEvent = false;
+static long gCascade = 0;
+static bool g1173 = false, g1332 = false;
 
 struct Detector : G4VUserDetectorConstruction {
   G4VPhysicalVolume* Construct() override {
@@ -114,24 +123,33 @@ struct Stepping : G4UserSteppingAction {
         gThisEvent = true;
       return;
     }
-    if (trk->GetTrackID() != 1) { trk->SetTrackStatus(fStopAndKill); return; }  // only the decay matters
     // A decay is a step of the primary that PRODUCES the daughter 60Ni. Counting the process
     // invocation alone is not enough: with the 60Co decay file missing, the process still
-    // fires and produces nothing.
+    // fires and produces nothing. The excited 60Ni must live long enough to de-excite, so only
+    // light particles are killed; gammas are counted when they are created.
     auto sec = step->GetSecondaryInCurrentStep();
-    if (!sec) return;
-    for (auto t : *sec) {
-      auto d = t->GetDefinition();
-      if (d->GetAtomicNumber() == 28 && d->GetAtomicMass() == 60) { gThisEvent = true; break; }
+    if (sec) {
+      for (auto t : *sec) {
+        auto d = t->GetDefinition();
+        if (trk->GetTrackID() == 1 && d->GetAtomicNumber() == 28 && d->GetAtomicMass() == 60) gThisEvent = true;
+        if (d->GetParticleName() == "gamma") {
+          const double e = t->GetKineticEnergy() / keV;
+          if (std::fabs(e - 1173.228) < 1.) g1173 = true;
+          if (std::fabs(e - 1332.492) < 1.) g1332 = true;
+        }
+      }
     }
+    if (trk->GetDefinition()->GetAtomicMass() == 0 || trk->GetDefinition()->GetParticleName() == "e-")
+      trk->SetTrackStatus(fStopAndKill);
   }
 };
 
 struct Events : G4UserEventAction {
-  void BeginOfEventAction(const G4Event*) override { gThisEvent = false; }
+  void BeginOfEventAction(const G4Event*) override { gThisEvent = g1173 = g1332 = false; }
   void EndOfEventAction(const G4Event*) override {
     ++gEvents;
     if (gThisEvent) ++gReacted;
+    if (g1173 && g1332) ++gCascade;
   }
 };
 
@@ -176,10 +194,19 @@ int main(int argc, char** argv) {
   rm->SetUserInitialization(new Physics(thr));
   rm->SetUserInitialization(new Actions);
   rm->Initialize();
+  // the threshold the decay process really uses (-1: no radioactive decay in this mode)
+  double eff = -1.;
+  if (gMode == "co60") {
+    auto pv = G4GenericIon::GenericIon()->GetProcessManager()->GetProcessList();
+    for (size_t i = 0; i < pv->size(); ++i)
+      if (auto rd = dynamic_cast<G4VRadioactiveDecay*>((*pv)[i])) eff = rd->GetThresholdForVeryLongDecayTime() / year;
+    if (eff < 0) { std::fprintf(stderr, "g4bench: no radioactive-decay process on GenericIon\n"); return 3; }
+  }
   rm->BeamOn(nev);
   // integers only; the verifier recomputes the fraction and its error from them
-  std::printf("G4BENCH mode=%s g4version=%d nev=%ld seed=%ld threshold_years=%g reacted=%ld\n",
-              gMode.c_str(), G4VERSION_NUMBER, gEvents, seed, thr, gReacted);
+  std::printf("G4BENCH mode=%s g4version=%d nev=%ld seed=%ld threshold_years=%g "
+              "effective_threshold_years=%g reacted=%ld cascade=%ld\n",
+              gMode.c_str(), G4VERSION_NUMBER, gEvents, seed, thr, eff, gReacted, gCascade);
   delete rm;
   return 0;
 }

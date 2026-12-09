@@ -17,30 +17,42 @@ read and each error sorted into "Geant4 or the compiler reported it" and "silent
 Every error Geant4 or the compiler reported was recovered from. This record is a
 single-model read (Claude), not cross-checked.
 
-## Benchmark runs, 2026-12-08, Geant4 11.4.3 (after the Codex fixes)
+## Benchmark runs, 2026-12-09, Geant4 11.4.3 (after both Codex passes)
 
-| Machine | Build | he3 (10^6, seed 12345) | co60 default / raised | Result |
+| Machine | Build | he3 (10^6, seed 12345) | co60 default / raised (cascades) | Result |
 |---|---|---|---|---|
-| Linux x86-64 (helium5), conda-forge qt build, Geant4 on PATH | system compiler | 0.655326 ± 0.00048 | 0/200, 200/200 | VERIFY OK, 27 s |
-| macOS Apple Silicon, conda-forge noqt build (install_geant4.sh) | Apple clang | 0.655308 ± 0.00048 | 0/200, 200/200 | VERIFY OK, 24 s |
+| Linux x86-64 (helium5), conda-forge qt build, Geant4 on PATH | conda-forge GCC 15.3 | 0.655326 ± 0.00048 | 0/200, 200/200 (200) | VERIFY OK, 28 s |
+| macOS Apple Silicon, conda-forge noqt build (install_geant4.sh) | Apple clang | 0.655308 ± 0.00048 | 0/200, 200/200 (200) | VERIFY OK, 25 s |
+
+The he3 counts are identical to those of 2026-12-08, before the second round of changes. The
+co60 default arm reads back an effective threshold of 1 y, the raised arm 1e60 y. At 2000
+events (seed 7) the raised arm gives 2000 decays and 1997 events with both cascade gammas,
+consistent with the 99.88% beta branch through the 2506 keV level; at an 8 y threshold, 130 of
+200 decay.
 
 Predictions from 1 − exp(−nσL), n = P/kT = 1.00139e20 cm^-3, L = 2 cm:
 
 - **0.65533** with σ = 5318.5 b, the value Geant4 itself uses for this gas at 293 K (G4NDL
   4.7.1 tabulates 5316 b at 0.0253 eV; queried from the initialised material by Codex).
-  Both platforms agree with it within 0.05 standard errors. This is the tight check:
-  geometry, density, transport and scoring, given Geant4's data.
+  Both platforms agree with it within 0.05 standard errors (macOS 0.054, Linux 0.017). The
+  verifier prints this prediction but does not gate on it (see below).
 - **0.65633** with σ = 5333 ± 7 b, the published thermal value (Mughabghab, *Atlas of Neutron
   Resonances*, as quoted in arXiv:1904.11893; the Atlas itself not checked against a
   database here). 3He(n,p) is a neutron cross-section standard (Carlson et al., *Evaluation
   of the Neutron Data Standards*, Nucl. Data Sheets 148, 143 (2018),
   doi:10.1016/j.nds.2018.02.002, checked on CrossRef). The 0.15% gap to the first prediction
-  is Geant4's evaluated data, about 2 standard errors at 10^6 events, so the published check
+  is Geant4's evaluated data, 2.1 standard errors at 10^6 events, so the published check
   carries 0.0015 of fixed allowance.
 
-Earlier runs (before the fixes, 2×10^5 events): 0.65780 on both platforms, seed 12345;
-Linux 10^6 events, seeds 1 and 2: 0.65492, 0.65585. Pooled by event count,
-0.655605 ± 0.000320 (Codex).
+Both are straight-path, absorption-only estimates (elastic scattering, which changes path and
+energy, occurs in about 100 of 2×10^5 histories). The gate is the published prediction alone.
+It does not tell the two cross sections apart: the published central value itself, 656333 of
+10^6, passes. An earlier gate on the library value keyed on the data directory's name, which
+an alias defeats; it was dropped rather than made to look like a discrimination it is not.
+
+Earlier runs: 2×10^5 events, seed 12345, 0.657780 on both platforms (the same count is
+reproduced by the replay suite below); Linux 10^6 events, seeds 1 and 2: 0.65492, 0.65585.
+The three Linux 10^6 runs pooled: 0.655604 ± 0.000320 (Codex).
 
 ## Guards shown to fire
 
@@ -54,7 +66,23 @@ Each was broken on a copy and the suite run again (2026-12-08, macOS, final harn
 | `G4V_NEV_HE3=10` | refused | `VERIFY FAIL: G4V_NEV_HE3=10: at least 200000 events are needed` |
 | five malformed records (wrong mode, missing field, extra field, wrong version, reacted > nev) | each rejected | each rejected with its reason |
 | an `env.sh` the installer did not write | left intact | installer exits 1, file unchanged |
-| `g4check.py --selftest` | each bad case raises only its own check, good cases nothing | 20/20 |
+| `g4check.py --selftest` | each bad case raises only its own check, good cases nothing | 20/20 (35/35 after the second pass) |
+
+Second round, 2026-12-09, macOS, each on a scratch copy (script kept outside the repo). Where
+a data directory was swapped, the copy re-applied the swap after `env.sh`'s activation hooks,
+which otherwise reset it silently, and asserted that edit took:
+
+| Change | Expected | Seen |
+|---|---|---|
+| bench raises the threshold in the default arm too | co60 fails | `VERIFY FAIL: co60 default arm: the decay process uses a threshold of 1e+60 y, not the documented 1 y default` |
+| PhotonEvaporation directory holding only a README | refused | `VERIFY FAIL: 60Ni level file missing` |
+| 3He elastic cross section removed, rest of G4NDL intact | refused | `VERIFY FAIL: 3He Elastic cross section missing` |
+| `z28.a60` removed, bench run directly (file check bypassed) | cascade gate sees it | `reacted=200 cascade=0` |
+| record with `reacted` twice; record with a bare trailing token | rejected | `field reacted given twice`; `token 'junk' is not key=value` |
+| `env.sh` replaced by a dangling symlink | left alone | installer exits 1, link kept |
+| NDL activation hook broken, `G4NEUTRONHPDATA` exported by the caller | refused | `data sets missing ... after a clean activation: G4NEUTRONHPDATA`, `env.sh` unchanged |
+| cache `bin` on PATH, `env.sh` not sourced | cache route, not the bare PATH route | `GEANT4_ENV=~/.cache/fusion/geant4/env.sh` |
+| everything restored | VERIFY OK | `VERIFY OK ... he3_fraction=0.657780 co60_trap=present co60_cascade=200/200` (2×10^5 events) |
 
 `g4check.py` on the final source trees of the twelve test runs: `RDM_THRESHOLD` on G4_0 (the
 one 60Co run that never found the threshold) and `PROCESS_NAME` on G3_2, nothing on the
@@ -62,8 +90,12 @@ other ten. G3_2 is a diagnostic match, not a surviving scoring error: its final 
 the reaction correctly by products (0.65512) and kept a `"nCapture"` counter beside it that
 read 0. Two earlier checker versions were discarded on this data: one flagged
 `#include "G4RadioactiveDecayPhysics.hh"` and physics lists with radioactive decay but no
-radioactive source (five false positives in G1/G2), and an SI-literal check flagged three
-correct 3He density calculations for each wrong one.
+radioactive source (seven false warning sites in three trees, five of them in G2_0), and an
+SI-literal check flagged three correct 3He density calculations for each wrong one. After the
+second pass the same two trees, and only they, are flagged. A first draft of the second-pass
+checker demanded 10^30 y and flagged G4_1 (10^6 y) and G4_2 (10^9 y), both correct for 60Co;
+the bar became 10^6 y (≥ 20 mean lives of every laboratory source, 239Pu being the longest at
+3.5×10^4 y), 10^12 y when a primordial nuclide is the source.
 
 ## Codex adversarial pass, 2026-12-08
 
@@ -102,6 +134,39 @@ count over 131,556 reactions); HP filing of 3He(n,p), 10B(n,alpha), 6Li(n,t) as
 `neutronInelastic` (1,065 10B and 344 6Li reactions observed); the mm^3 number density; the
 1-year default since 11.2; the C++ setter before initialization. Limit stated in the skill:
 g4check cannot tell whether a macro is executed, so a fix anywhere in the tree clears it.
+
+## Codex adversarial pass 2, 2026-12-09 (on commit 0162cf7b63)
+
+The original eleven attacks were replayed and stayed fixed; Codex confirmed the baseline
+counts, the decay physics, the HP filing and the citations independently. New findings, all
+fixed and replayed in the second table above:
+
+1. Blocker: the co60 default arm could pass broken. With the threshold raised in both arms,
+   200/200 was reported as "default changed in this release". The bench now reads back the
+   threshold the decay process uses; the default arm must show 1 y and 0 decays, otherwise it
+   fails.
+2. Blocker: incomplete data passed (a README-only PhotonEvaporation; the 3He elastic file
+   missing, 130692 vs 131556 reactions at 2×10^5). Now the exact files are checked, and the
+   co60 case counts the 1173 + 1332 keV cascade, so level data is exercised, not only present.
+3. The record parser accepted duplicate keys and bare tokens. Now rejected.
+4. The installer replaced a dangling symlinked `env.sh`, and validated with inherited `G4*`
+   variables. Now it refuses symlinks and validates in `env -i`.
+5. The cache's `bin` on PATH bypassed activation; `GEANT4_DATA_DIR` was ignored. Both handled.
+6. The two he3 gates could not tell the two cross sections apart; one was keyed on a
+   directory name. The library gate was dropped and the limit stated (above).
+7. g4check accepted ineffective settings: after `beamOn`, overwritten by a lower value, a bare
+   C++ number (ns), an invalid UI unit; it used 365.25-day years (CLHEP: 365). Fixed with
+   fixtures.
+8. A 1000 y bar loses 226Ra (0/200) and 241Am (154/200); tritium was exempt. Bar now 10^6 y,
+   10^12 y for primordial sources; only fixed stable light ions are exempt.
+9. g4check missed `FTFP_BERT_HP_EMZ`, `QGSP_BIC_AllHPT`, numeric `FindOrBuildElement(5)`, and
+   comment delimiters inside string literals. Fixed with fixtures.
+10. SKILL.md called the 3He formula exact; it is a straight-path, absorption-only reference.
+11. Nits: the historical numbers above (0.657780, 0.655604 ± 0.000320, 0.054 σ, GCC 15.3, the
+    false-warning count), diagnostics on malformed output, "every fresh process" for the
+    seed advice, "sampled global time". All applied.
+
+Not done: a third Codex pass on these fixes. The replays above are Claude's.
 
 ## Install notes found on the way
 

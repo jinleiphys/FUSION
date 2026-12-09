@@ -40,7 +40,13 @@ new_enough () {  # $1 = version string; true if >= 11.2
 FORCE=0; [ "${1:-}" = "--force" ] && FORCE=1
 
 # 1. already on PATH (and not our own cached env, which route 2 handles)
-if [ $FORCE -eq 0 ] && command -v geant4-config >/dev/null 2>&1; then
+# A geant4-config that belongs to the cached environment (its bin on PATH without env.sh
+# sourced) is NOT taken as is: it needs the activation, so route 2 handles it.
+onpath=""
+if command -v geant4-config >/dev/null 2>&1; then
+  onpath="$(cd "$(geant4-config --prefix 2>/dev/null || echo /nonexistent)" 2>/dev/null && pwd -P || true)"
+fi
+if [ $FORCE -eq 0 ] && [ -n "$onpath" ] && [ "$onpath" != "$(cd "$ENV" 2>/dev/null && pwd -P || echo "$ENV")" ]; then
   v="$(geant4-config --version 2>/dev/null || true)"
   if new_enough "$v"; then
     log "using Geant4 $v from PATH ($(command -v geant4-config))"
@@ -72,6 +78,9 @@ fi
 # activation: Geant4 data paths (G4NEUTRONHPDATA, G4LEDATA, ...) come from activate.d.
 # env.sh is ours only if it carries the header line; a file without it is never overwritten.
 HDR="# managed by FUSION install_geant4.sh"
+if [ -L "$ENVSH" ]; then
+  log "$ENVSH is a symbolic link; not replacing it"; exit 1
+fi
 if [ -e "$ENVSH" ] && ! head -1 "$ENVSH" | grep -qxF "$HDR"; then
   log "$ENVSH exists and was not written by this script; not overwriting it"; exit 1
 fi
@@ -87,13 +96,14 @@ export HDF5_ROOT="$ENV"
 export CMAKE_PREFIX_PATH="$ENV\${CMAKE_PREFIX_PATH:+:\$CMAKE_PREFIX_PATH}"
 for f in "$ENV"/etc/conda/activate.d/*.sh; do [ -f "\$f" ] && . "\$f"; done
 EOF
-# validate with the candidate file before it replaces anything
-# shellcheck disable=SC1090
-v="$(set +u; . "$TMPENV" >/dev/null 2>&1; geant4-config --version)"
+# Validate the candidate file before it replaces anything, in a CLEAN environment: nothing
+# inherited (an earlier activation's G4* variables, a PATH Geant4) may satisfy the checks.
+clean () { env -i HOME="$HOME" PATH=/usr/bin:/bin TMPDIR="${TMPDIR:-/tmp}" bash -c "$1" _ "$TMPENV"; }
+v="$(clean 'set +u; . "$1" >/dev/null 2>&1; geant4-config --version' || true)"
 [ "$v" = "$PIN" ] || { rm -f "$TMPENV"; log "cached environment reports Geant4 '$v', expected $PIN; run with --force"; exit 1; }
-missing="$(set +u; . "$TMPENV" >/dev/null 2>&1; for d in G4NEUTRONHPDATA G4LEDATA G4ENSDFSTATEDATA G4RADIOACTIVEDATA G4LEVELGAMMADATA; do
-  p="${!d:-}"; [ -n "$p" ] && [ -d "$p" ] && [ -n "$(ls -A "$p" 2>/dev/null)" ] || echo "$d"; done)"
-[ -z "$missing" ] || { rm -f "$TMPENV"; log "data sets missing, unset or empty: $missing; run with --force"; exit 1; }
+missing="$(clean 'set +u; . "$1" >/dev/null 2>&1; for d in G4NEUTRONHPDATA G4LEDATA G4ENSDFSTATEDATA G4RADIOACTIVEDATA G4LEVELGAMMADATA; do
+  p="${!d:-}"; [ -n "$p" ] && [ -d "$p" ] && [ -n "$(ls -A "$p" 2>/dev/null)" ] || echo "$d"; done' || echo "(activation failed)")"
+[ -z "$missing" ] || { rm -f "$TMPENV"; log "data sets missing, unset or empty after a clean activation: $missing; run with --force"; exit 1; }
 mv -f "$TMPENV" "$ENVSH"
 log "Geant4 $v ready in $ENV"
 echo "GEANT4_ENV=$ENVSH"; echo "GEANT4_VERSION=$v"; echo "GEANT4_PREFIX=$ENV"

@@ -1,29 +1,43 @@
 #!/usr/bin/env python3
 """Parse one G4BENCH record from stdin and check it against the request.
 
-    parse_bench.py MODE NEV SEED THRESHOLD G4VERSION_NUMBER   -> prints "nev reacted", exit 0
-Any missing, extra or mismatched field exits non-zero with the reason on stderr.
+    parse_bench.py MODE NEV SEED THRESHOLD G4VERSION_NUMBER
+        -> prints "nev reacted cascade effective_threshold_years", exit 0
+Any missing, repeated, extra or mismatched field, or any token that is not key=value,
+exits non-zero with the reason on stderr.
 """
 import sys
 
 mode, nev, seed, thr, want = sys.argv[1:6]
-kv = dict(t.split("=", 1) for t in sys.stdin.read().split()[1:] if "=" in t)
-need = {"mode", "g4version", "nev", "seed", "threshold_years", "reacted"}
-if set(kv) != need:
+tok = sys.stdin.read().split()
+if not tok or tok[0] != "G4BENCH":
+    sys.exit("record does not start with G4BENCH")
+need = ["mode", "g4version", "nev", "seed", "threshold_years", "effective_threshold_years",
+        "reacted", "cascade"]
+kv = {}
+for t in tok[1:]:
+    k, eq, v = t.partition("=")
+    if not eq or not k or not v:
+        sys.exit(f"token '{t}' is not key=value")
+    if k in kv:
+        sys.exit(f"field {k} given twice")
+    kv[k] = v
+if sorted(kv) != sorted(need):
     sys.exit(f"fields {sorted(kv)} != {sorted(need)}")
-got_mode, got_ver, got_thr, r = kv["mode"], kv["g4version"], kv["threshold_years"], kv["reacted"]
-if got_mode != mode:
-    sys.exit(f"mode {got_mode} != {mode}")
-if got_ver != want:
-    sys.exit(f"executable built against Geant4 {got_ver}, expected {want}")
+if kv["mode"] != mode:
+    sys.exit(f"mode {kv['mode']} != {mode}")
+if kv["g4version"] != want:
+    sys.exit(f"executable built against Geant4 {kv['g4version']}, expected {want}")
 for k, v in (("nev", nev), ("seed", seed)):
     if not kv[k].isdigit() or int(kv[k]) != int(v):
         sys.exit(f"{k}={kv[k]}, asked {v}")
 try:
-    if float(got_thr) != float(thr):
-        sys.exit(f"threshold {got_thr} != {thr}")
+    if float(kv["threshold_years"]) != float(thr):
+        sys.exit(f"threshold {kv['threshold_years']} != {thr}")
+    eff = float(kv["effective_threshold_years"])
 except ValueError:
-    sys.exit(f"threshold {got_thr} is not a number")
-if not r.isdigit() or int(r) > int(nev):
-    sys.exit(f"reacted={r} is not an integer in [0, nev]")
-print(int(nev), int(r))
+    sys.exit("threshold fields are not numbers")
+for k in ("reacted", "cascade"):
+    if not kv[k].isdigit() or int(kv[k]) > int(nev):
+        sys.exit(f"{k}={kv[k]} is not an integer in [0, nev]")
+print(int(nev), int(kv["reacted"]), int(kv["cascade"]), repr(eff))
