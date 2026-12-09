@@ -107,12 +107,14 @@ if [ ! -d "$SRC/.git" ] || [ "$(git -C "$SRC" rev-parse HEAD 2>/dev/null)" != "$
   git -C "$SRC" checkout -q FETCH_HEAD
 fi
 [ "$(git -C "$SRC" rev-parse HEAD)" = "$PIN" ] || { log "source is not at $PIN"; exit 1; }
-# the files earlier versions of this script edited go back to the pinned commit, index included
-for f in NPSimulation/EventGenerator/CMakeLists.txt NPSimulation/Core/PrimaryGeneratorAction.cc; do
-  if [ "$(git -C "$SRC" hash-object "$f")" != "$(git -C "$SRC" rev-parse "HEAD:$f")" ]; then
-    git -C "$SRC" checkout -q HEAD -- "$f"; rm -f "$BUILT"; log "reset $f to the pinned commit"
-  fi
-done
+# every tracked file must be the pinned commit's (an edit anywhere would be compiled in); the
+# only paths allowed to differ are the draft's two on a case-insensitive filesystem, which share
+# their file with the working generator
+DRAFT=(":!NPSimulation/EventGenerator/EventGeneratorAlphaPileup.cc" ":!NPSimulation/EventGenerator/EventGeneratorAlphaPileup.hh")
+if ! git -C "$SRC" diff --quiet HEAD -- . "${DRAFT[@]}" || ! git -C "$SRC" diff --cached --quiet HEAD -- . "${DRAFT[@]}"; then
+  log "tracked files differ from the pinned commit; resetting them: $(git -C "$SRC" diff --name-only HEAD -- . "${DRAFT[@]}" | head -5 | tr '\n' ' ')"
+  git -C "$SRC" checkout -q HEAD -- . ; rm -f "$BUILT"
+fi
 # the case collision: the build needs the AlphaPileUp blobs under their own names
 for f in NPSimulation/EventGenerator/EventGeneratorAlphaPileUp.cc NPSimulation/EventGenerator/EventGeneratorAlphaPileUp.hh; do
   want="$(git -C "$SRC" rev-parse "HEAD:$f")"
@@ -174,11 +176,11 @@ fi
 ok="$(clean 'set +u; . "$1" >/dev/null 2>&1 || exit 9
   npsimulation -h >/dev/null 2>&1 || exit 8
   for d in '"$DETLIST"'; do
-    ls "$NPTOOL"/NPSimulation/lib/libNPS"$d".* >/dev/null 2>&1 || exit 7
+    p="$(ls "$NPTOOL"/NPSimulation/lib/libNPS"$d".* 2>/dev/null | head -1)"; [ -n "$p" ] && [ -s "$p" ] || exit 7
     root -l -b -q -e "int r = gSystem->Load(\"libNP$d\"); gSystem->Exit(r < 0 ? 1 : 0);" >/dev/null 2>&1 || exit 6
   done
   echo ready' || true)"
-[ "$ok" = ready ] || { rm -f "$TMPENV"; log "validation failed (activation, npsimulation, or a detector's libraries)"; exit 1; }
+[ "$ok" = ready ] || { rm -f "$TMPENV" "$BUILT"; log "validation failed (activation, npsimulation, or a detector's libraries); the next run rebuilds"; exit 1; }
 mv -f "$TMPENV" "$ENVSH"
 echo "$STAMP" > "$BUILT"       # only after everything above passed
 log "NPTool ($PIN, detectors '$DETLIST') ready in $SRC"

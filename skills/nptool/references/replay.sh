@@ -31,29 +31,41 @@ case_ () {  # expect(FAIL|OK) reason-fragment label
     BAD=$((BAD + 1))
   fi
 }
+# a deck changed on purpose is re-pinned in the copy, so that the physics gate, not the pin,
+# has to catch it (the pin itself has its own case below)
+repin () {  # deck-name
+  local h; h="$( { sha256sum "$E/$1" 2>/dev/null || shasum -a 256 "$E/$1"; } | cut -d' ' -f1)"
+  python3 - "$S/verify_nptool.sh" "$1" "$h" <<'EOF'
+import re, sys; p, f, h = sys.argv[1:4]; s = open(p).read()
+s2 = re.sub(r"^" + re.escape(f) + r" [0-9a-f]{64}$", f"{f} {h}", s, flags=re.M)
+if s2 == s: sys.exit(f"REPIN DID NOT APPLY: {f}")
+open(p, "w").write(s2)
+EOF
+}
 broken () { printf 'UNEXPECTED   %-44s %s\n' "$1" "the edit did not apply"; BAD=$((BAD + 1)); }
 E="$W/sk/examples/bench"; S="$W/sk/scripts"
 
-copy; edit "$S/reference.py" 'HALF = 25.0 ' 'HALF = 24.0 ' && case_ FAIL "[frac]" "alpha reference for a 48 mm square" || broken "half size"
+copy; edit "$S/reference.py" 'HALF = 25.0 ' 'HALF = 24.0 ' && case_ FAIL "check_np alpha: [frac]" "alpha reference for a 48 mm square" || broken "half size"
 copy; edit "$E/alpha.source" ' EnergyLow= 5.486 MeV' ' EnergyLow= 3.55 MeV' && edit "$E/alpha.source" ' EnergyHigh= 5.486 MeV' ' EnergyHigh= 3.55 MeV' \
-  && case_ FAIL "[source]" "alpha source at 3.55 MeV" || broken "source energy"
-copy; edit "$E/alpha.source" 'Particle= alpha' 'Particle= proton' && case_ FAIL "[source]" "alpha source emits protons" || broken "source particle"
-copy; edit "$E/dp.detector" ' THETA= 130 deg' ' THETA= 120 deg' && case_ FAIL "[frac]" "dp detector moved to 120 deg" || broken "dp angle"
-copy; edit "$E/dp.reaction" '  Energy= 1320 MeV' '  Energy= 1200 MeV' && case_ FAIL "[beam]" "dp beam at 1200 MeV" || broken "beam energy"
-copy; edit "$E/dp.reaction" '  ExcitationEnergyHeavy= 0.0 MeV' '  ExcitationEnergyHeavy= 0.2 MeV' && case_ FAIL "[closure]" "dp residual excited to 0.2 MeV" || broken "Ex"
-copy; edit "$E/count.C" '    t->GetEntry(i);' '    t->GetEntry(i - i % 2);' && case_ FAIL "[hits]" "count loop reads half the events twice" || broken "count loop"
-copy; edit "$E/sssdarray.detector" $'SSSDArray\nSSSD' $'SSSDArray\n% comment\nSSSD' && case_ FAIL "sssdarray.detector no longer has the stacked block names" "trap deck repaired (SSSD built)" || broken "trap comment"
-copy; edit "$E/sssdarray.detector" $'SSSDArray\nSSSD' 'SSSDx' && case_ FAIL "sssdarray.detector no longer has the stacked block names" "trap deck with a misspelled detector" || broken "misspelled"
-copy; edit "$E/project.config" ' EnergyLoss= NPTOOL_INPUTS_ENERGYLOSS' '' && case_ FAIL "eloss.C failed" "project.config without EnergyLoss" || broken "project.config"
+  && repin alpha.source && case_ FAIL "check_np alpha: [source]" "alpha source at 3.55 MeV" || broken "source energy"
+copy; edit "$E/alpha.source" 'Particle= alpha' 'Particle= proton' && repin alpha.source && case_ FAIL "check_np alpha: [source]" "alpha source emits protons" || broken "source particle"
+copy; edit "$E/dp.detector" ' THETA= 130 deg' ' THETA= 120 deg' && repin dp.detector && case_ FAIL "check_np dp: [frac]" "dp detector moved to 120 deg" || broken "dp angle"
+copy; edit "$E/dp.reaction" '  Energy= 1320 MeV' '  Energy= 1200 MeV' && repin dp.reaction && case_ FAIL "check_np dp: [beam]" "dp beam at 1200 MeV" || broken "beam energy"
+copy; edit "$E/dp.reaction" '  ExcitationEnergyHeavy= 0.0 MeV' '  ExcitationEnergyHeavy= 0.2 MeV' && repin dp.reaction && case_ FAIL "check_np dp: [closure]" "dp residual excited to 0.2 MeV" || broken "Ex"
+copy; edit "$E/count.C" '    t->GetEntry(i);' '    t->GetEntry(i - i % 2);' && repin count.C && case_ FAIL "check_np alpha: [hits]" "count loop reads half the events twice" || broken "count loop"
+copy; edit "$E/sssdarray.detector" $'SSSDArray\nSSSD' $'SSSDArray\n% comment\nSSSD' && repin sssdarray.detector && case_ FAIL "sssdarray.detector no longer has the stacked block names" "trap deck repaired (SSSD built)" || broken "trap comment"
+copy; edit "$E/sssdarray.detector" $'SSSDArray\nSSSD' 'SSSDx' && repin sssdarray.detector && case_ FAIL "sssdarray.detector no longer has the stacked block names" "trap deck with a misspelled detector" || broken "misspelled"
+copy; edit "$E/project.config" ' EnergyLoss= NPTOOL_INPUTS_ENERGYLOSS' '' && cp "$E/project.config" "$E/project.config.in" && repin project.config.in && rm "$E/project.config.in" && case_ FAIL "eloss.C failed" "project.config without EnergyLoss" || broken "project.config"
 copy; edit "$S/reference.py" '    print(out)' '    print(out); sys.exit(19)' && case_ FAIL "reference.py alpha" "reference prints, then exits 19" || broken "reference exit"
 copy; edit "$S/check_np.py" '    if not abs(f - r) <= 4 * sig + allow:' '    if False:' && case_ FAIL "check_np.py --selftest" "fraction gate disabled alone" || broken "frac gate"
 copy; edit "$S/check_np.py" '    if h and abs(rec["entries"] / h - 2) >= 0.01:' '    if False:' && case_ FAIL "check_np.py --selftest" "double-entry gate disabled alone" || broken "double gate"
 copy; edit "$S/check_np.py" '        if ctl["branch"] != 1 or ctl["hits"] == 0:' '        if False:' && case_ FAIL "check_np.py --selftest" "trap control gate disabled alone" || broken "control gate"
 copy; : > "$S/check_np.py"; [ ! -s "$S/check_np.py" ] && case_ FAIL "check_np.py --selftest did not report" "check_np.py emptied" || broken "check_np emptied"
 copy; : > "$S/npcheck.py"; [ ! -s "$S/npcheck.py" ] && case_ FAIL "npcheck.py --selftest did not report" "npcheck.py emptied" || broken "npcheck emptied"
+copy; edit "$E/dp.detector" ' R= 60 mm' ' R= 60.5 mm' && case_ FAIL "differs from the file the references were computed for" "dp detector moved 0.5 mm, not re-pinned" || broken "pin"
 copy; case_ OK "" "restored suite"
 # the 1 mm offset needs the alpha statistics: the face at the nominal 100 mm in the reference
 export NP_V_NEV_ALPHA=5000000
-copy; edit "$S/reference.py" 'FRONT_OFFSET = 1.0 - 0.010 ' 'FRONT_OFFSET = 0.0 ' && case_ FAIL "[frac]" "reference without the 1 mm offset (5e6 alphas)" || broken "offset"
+copy; edit "$S/reference.py" 'FRONT_OFFSET = 1.0 - 0.010 ' 'FRONT_OFFSET = 0.0 ' && case_ FAIL "check_np alpha: [frac]" "reference without the 1 mm offset (5e6 alphas)" || broken "offset"
 echo "replay: $BAD unexpected"
 [ $BAD -eq 0 ]

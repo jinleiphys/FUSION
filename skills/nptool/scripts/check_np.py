@@ -24,14 +24,15 @@ Gates (tag: condition)
               SRIM; +2.8% measured).
   dp          products: the reaction made protons;  beam: the beam energy at the reaction in
               [1310, 1320] MeV (1320 MeV less the loss before the vertex; 1317.6 to 1320
-              seen);  closure: missing-mass
-              Ex of 133Sn from each proton within 5 keV of 0 on average and 20 keV at most
-              (AME2020 against NPTool's mass table: -0.12 keV measured).
+              seen); the generated particles exactly 132Sn (beam), 133Sn and protons;  closure: missing-mass
+              Ex of 133Sn, from at least 10000 protons sampled evenly over the run, within 5 keV
+              of 0 on average and 20 keV at most (AME2020 against NPTool's mass table: -0.12 keV).
   eloss       e45, e0: within 0.2% of the table integration at 45 and 0 degrees (agreement with
               the table NPTool reads, not a test of the table).
-  trap        dropped: the trap deck has no SSSD branch;  control: the same deck with one comment
-              line between the two block names has the SSSD branch and hits, so the stacked
-              names, and nothing else, removed it.
+  trap        trap_events: 200000 events in each deck;  dropped: the trap deck has no SSSD
+              branch;  control: the same deck with one comment line between the two block names
+              has the SSSD branch and at least 1000 hits (3690 expected), so the stacked names,
+              and nothing else, removed it.
 """
 import math
 import sys
@@ -89,9 +90,11 @@ def gates(mode, nev, rec, refs):
     bad, extra = [], ""
     if mode == "trap":
         ctl = refs["control"]
+        if rec["events"] != 200000 or ctl["events"] != 200000:
+            bad.append(("trap_events", f"trap and control ran {rec['events']} and {ctl['events']} events, 200000 each expected"))
         if rec["branch"] != 0:
             bad.append(("dropped", f"the trap deck built the SSSD ({rec['hits']} hits): the parser no longer swallows a stacked block, recheck the trap list"))
-        if ctl["branch"] != 1 or ctl["hits"] == 0:
+        if ctl["branch"] != 1 or ctl["hits"] < 1000:
             bad.append(("control", "the control deck (a comment line between the block names) has no SSSD signal either: something else removed the detector"))
         return bad, f"trap present: stacked block names drop the SSSD (control with a comment line: {ctl['hits']} hits)"
     if mode == "eloss":
@@ -134,11 +137,11 @@ def gates(mode, nev, rec, refs):
         extra = f"; at the nominal R it would be {ref['frac_at_R']:.6f} ({(f - ref['frac_at_R']) / sig:+.1f} sigma away)" + extra
     else:
         c = refs["closure"]
-        if "proton" not in rec["gen_name"].split(","):
-            bad.append(("products", f"the reaction produced {rec['gen_name']}, no protons"))
+        if rec["gen_name"] != "Sn132,Sn133,proton":
+            bad.append(("products", f"the generators made {rec['gen_name']}, not exactly the 132Sn beam, 133Sn and protons"))
         if not (1310.0 <= rec["beam_min"] <= rec["beam_max"] <= 1320.0):
             bad.append(("beam", f"beam energy at the reaction {rec['beam_min']:g} to {rec['beam_max']:g} MeV, not within [1310, 1320]"))
-        if c["n"] < 1000 or abs(c["ex_mean_kev"]) > 5 or c["ex_maxabs_kev"] > 20:
+        if c["n"] < 10000 or abs(c["ex_mean_kev"]) > 5 or c["ex_maxabs_kev"] > 20:
             bad.append(("closure", f"missing-mass Ex over {c['n']} protons: mean {c['ex_mean_kev']:.2f} keV, max |Ex| {c['ex_maxabs_kev']:.2f} keV (allowed 5 and 20)"))
         extra = (f"; beam at the reaction {rec['beam_min']:.2f} to {rec['beam_max']:.2f} MeV; missing-mass Ex "
                  f"{c['ex_mean_kev']:+.3f} keV (max {c['ex_maxabs_kev']:.3f}) over {c['n']} protons")
@@ -157,7 +160,7 @@ def selftest():
         base = {"alpha": dict(events=5000000, hits=91950, hits_formula=91950, branch=1, entries=183900, esum=654978.0,
                               gen_name="alpha", gen_tmin=5.486, gen_tmax=5.486, beam_min=0, beam_max=0),
                 "dp": dict(events=1000000, hits=9390, hits_formula=9390, branch=1, entries=18780, esum=7000.0,
-                           gen_name="Sn133,proton", gen_tmin=1.7, gen_tmax=1318.4, beam_min=1319.8, beam_max=1319.9),
+                           gen_name="Sn132,Sn133,proton", gen_tmin=1.7, gen_tmax=1318.4, beam_min=1319.8, beam_max=1319.9),
                 "trap": dict(events=200000, hits=0, hits_formula=0, branch=0, entries=0, esum=0,
                              gen_name="alpha", gen_tmin=5.486, gen_tmax=5.486, beam_min=0, beam_max=0)}[mode]
         base.update(kw)
@@ -175,7 +178,14 @@ def selftest():
         ("dp clean", "dp", 1000000, sim("dp"), {"dp": rd, "closure": rc}, set()),
         ("dp single entries", "dp", 1000000, sim("dp", entries=9390), {"dp": rd, "closure": rc}, {"double"}),
         ("dp off", "dp", 1000000, sim("dp", hits=8900, hits_formula=8900, entries=17800), {"dp": rd, "closure": rc}, {"frac"}),
-        ("dp no protons", "dp", 1000000, sim("dp", gen_name="Sn133,deuteron"), {"dp": rd, "closure": rc}, {"products"}),
+        ("dp no protons", "dp", 1000000, sim("dp", gen_name="Sn132,Sn133,deuteron"), {"dp": rd, "closure": rc}, {"products"}),
+        ("dp extra source", "dp", 1000000, sim("dp", gen_name="Sn132,Sn133,alpha,proton"), {"dp": rd, "closure": rc}, {"products"}),
+        ("dp beam too low only", "dp", 1000000, sim("dp", beam_min=1305.0), {"dp": rd, "closure": rc}, {"beam"}),
+        ("dp beam too high only", "dp", 1000000, sim("dp", beam_max=1325.0), {"dp": rd, "closure": rc}, {"beam"}),
+        ("dp closure too few", "dp", 1000000, sim("dp"), {"dp": rd, "closure": parse("closure", "REF mode=closure n=1000 ex_mean_kev=-0.12 ex_rms_kev=0.0001 ex_maxabs_kev=0.12", "REF", REFWANT["closure"])}, {"closure"}),
+        ("dp closure tail only", "dp", 1000000, sim("dp"), {"dp": rd, "closure": parse("closure", "REF mode=closure n=50000 ex_mean_kev=1.0 ex_rms_kev=5 ex_maxabs_kev=200.0", "REF", REFWANT["closure"])}, {"closure"}),
+        ("alpha source max only", "alpha", 5000000, sim("alpha", gen_tmax=5.5), {"alpha": ra}, {"source"}),
+        ("alpha source name only", "alpha", 5000000, sim("alpha", gen_name="alpha,proton"), {"alpha": ra}, {"source"}),
         ("dp 1200 MeV beam", "dp", 1000000, sim("dp", beam_min=1199.8, beam_max=1199.9), {"dp": rd, "closure": rc}, {"beam"}),
         ("dp Ex 0.2 MeV", "dp", 1000000, sim("dp"), {"dp": rd, "closure": parse("closure", "REF mode=closure n=50000 ex_mean_kev=199.9 ex_rms_kev=0.01 ex_maxabs_kev=200.0", "REF", REFWANT["closure"])}, {"closure"}),
         ("eloss clean", "eloss", 0, parse("eloss", "NPBENCH mode=eloss e45=8.658614 e0=9.727071", "NPBENCH", WANT["eloss"]), {"eloss": re_}, set()),
@@ -184,6 +194,8 @@ def selftest():
         ("trap clean", "trap", 0, sim("trap"), {"control": ctl}, set()),
         ("trap gone", "trap", 0, sim("trap", hits=3690, hits_formula=3690, branch=1, entries=7380, esum=26000.0), {"control": ctl}, {"dropped"}),
         ("trap other cause", "trap", 0, sim("trap"), {"control": sim("trap")}, {"control"}),
+        ("trap short run", "trap", 0, sim("trap", events=100), {"control": ctl}, {"trap_events"}),
+        ("trap control with one hit", "trap", 0, sim("trap"), {"control": sim("trap", hits=1, hits_formula=1, branch=1, entries=2, esum=7.0)}, {"control"}),
     ]
     bad = 0
     for name, mode, nev, rec, refs, want in cases:

@@ -38,8 +38,8 @@ selftest () {  # script expected-prefix minimum-cases
     && [ "${BASH_REMATCH[1]}" -ge "$3" ] || fail "$1 --selftest did not report '$2 OK n/n' with n >= $3 (got '$last')"
   log "$last ($1)"
 }
-selftest npcheck.py SELFTEST 25
-selftest check_np.py "GATE SELFTEST" 20
+selftest npcheck.py SELFTEST 31
+selftest check_np.py "GATE SELFTEST" 29
 
 out="$("$HERE/install_nptool.sh")" || fail "install_nptool.sh"
 ENVSH="$(printf '%s\n' "$out" | sed -n 's/^NPTOOL_ENV=//p' | tail -1)"
@@ -69,6 +69,26 @@ esac
 W="$(mktemp -d "${TMPDIR:-/tmp}/npbench.XXXXXX")"
 if [ "${NP_V_KEEP:-0}" = 1 ]; then log "keeping $W"; else trap 'rm -rf "$W"' EXIT; fi
 cp "$SKILL"/examples/bench/{alpha.detector,alpha.source,dp.detector,dp.reaction,sssdarray.detector,count.C,eloss.C} "$W/"
+cp "$SKILL/examples/bench/project.config" "$W/project.config.in"
+sha () { if command -v sha256sum >/dev/null 2>&1; then sha256sum "$1"; else shasum -a 256 "$1"; fi | cut -d' ' -f1; }
+# the benchmark's inputs are fixed: a changed deck (a moved source, another beam energy, another
+# target material, a detector a degree off) can shift a result by less than the statistics
+# resolve, so each file must be byte for byte the one these references were computed for
+while read -r f h; do
+  [ "$(sha "$W/$f")" = "$h" ] \
+    || fail "examples/bench/$f differs from the file the references were computed for (update its hash here only together with the references)"
+done <<'PINS'
+alpha.detector 8f61d1db0f77f83988079e87ab8f418f558b4d434ae171e7c0eecb9d779a394f
+alpha.source 9dde46cd4abca4944e093542d4059df9c135e31d7fbb409bde17d103decd2523
+dp.detector e8cb238c94cac3d4007525e57dbcbbd6e6ecb6c58366aa70f3f97b58958460ab
+dp.reaction ff4d73ce4f287bb9da81646b71e8d9b0430432194394b3b3ff48e49771fcf3ed
+sssdarray.detector 5c45a25d8e3f4612c0d10e056a675e6fc576a3bb54199f9e85c73d8f6fbb1b83
+eloss.C 6a6793a9c8f4d065e6b6896edc03f3116059fc253f04257336e94b75e30a5c80
+count.C b20aeb22ab078545f530ba6c43716c775138e437763d1fed957ee1b6a8a70c31
+project.config.in 2a7784d8d8d6245152dd64f551df855d423590528ef68b0f5985633019fd1c05
+PINS
+# NPTool's own inputs (SRIM tables, cross sections) must be those of the pinned commit
+git -C "$NPTOOL" diff --quiet HEAD -- Inputs || fail "files under $NPTOOL/Inputs differ from the pinned commit (git -C \$NPTOOL status Inputs)"
 # the control for the trap: the same deck with a comment line between the two block names
 python3 - "$W/sssdarray.detector" "$W/control.detector" <<'EOF' || true
 import sys; s = open(sys.argv[1]).read(); a = "SSSDArray\nSSSD\n"
@@ -76,7 +96,7 @@ if s.count(a) != 1: sys.exit("sssdarray.detector no longer has the stacked block
 open(sys.argv[2], "w").write(s.replace(a, "SSSDArray\n% control: a comment line between the names\nSSSD\n"))
 EOF
 [ -s "$W/control.detector" ] || fail "sssdarray.detector no longer has the stacked block names (the trap case needs them)"
-sed "s|NPTOOL_INPUTS_ENERGYLOSS|$NPTOOL/Inputs/EnergyLoss/|" "$SKILL/examples/bench/project.config" > "$W/project.config"
+sed "s|NPTOOL_INPUTS_ENERGYLOSS|$NPTOOL/Inputs/EnergyLoss/|" "$W/project.config.in" > "$W/project.config"
 mkdir "$W/out"     # npsimulation exits 0 without writing anything if this directory is missing
 SEED="${NP_V_SEED:-12345}"
 [[ "$SEED" =~ ^[1-9][0-9]{0,8}$ ]] || fail "NP_V_SEED must be an integer in [1, 999999999]"

@@ -153,7 +153,7 @@ Library use needs no simulation: `gSystem->Load("libNPPhysics")`, then for examp
 6. **An SSSD writes every strip hit twice.** Its strip scorer stores each deposit once per strip
    side, including the "W side" of a detector that has none, and the readout writes both: a
    single alpha gives two entries in the same strip, each with its own smearing, and a particle
-   crossing two strips gives four. Count events with `GetEnergyMult() > 0`, never entries, and
+   crossing two strips gives three (one per strip, plus the shared "W side" sum). Count events with `GetEnergyMult() > 0`, never entries, and
    never sum energies over the entries of an event. Other detectors built on the same scorer may
    do the same: check the multiplicity first.
 7. **The program aborts without a display, and a pipe hides it.** npsimulation links Geant4's
@@ -184,7 +184,9 @@ Reads input files the way NPTool's parser does (a `%` anywhere makes the line a 
 indentation is leading spaces; the line after a block name is taken unchecked) and flags what
 that loses: `SWALLOWED_BLOCK` (a block name read as a line of the block above), `KEY_AS_BLOCK`
 (a key line that starts a block of its own), `INLINE_COMMENT` (a key line with `%` after it).
-In scripts: `NO_SEED` (no `--random-seed`, seed 0, or one literal seed reused), `TEE_MASK`
+`CRLF`: Windows line endings, from which NPTool builds no block at all.
+In scripts: `NO_SEED` (no `--random-seed`, seed 0, one literal seed reused, or a literal seed
+inside a loop), `TEE_MASK`
 (`npsimulation` piped while pipefail is off). `PROJECT_PATHS`: a `project.config` missing a
 path, or writing `$NPTOOL` in one. On the final files of the six test runs that used
 npsimulation it finds nothing (commands were typed, not scripted, and the one swallowed block
@@ -205,8 +207,12 @@ had been rewritten by the end); on NPTool's own `Inputs/` it finds the two key l
 
 The deposit comes out 2.8% above the SRIM value (Geant4's stopping powers are not SRIM's).
 The hit count is taken twice, by a loop and by a tree selection, and the output file must be
-newer than the run. The edge allowances come from matching generated rays to hits event by
-event: no alpha migrates across the silicon edge; for (d,p), 9 of about 9500 move out and 11 in.
+newer than the run. The benchmark's own input files are pinned by their SHA-256 hashes and
+NPTool's `Inputs/` must match the pinned commit: a source moved 4 mm, a beam of 1315 MeV, a
+graphite foil or a detector one degree off each shift a result by less than the statistics
+resolve, so the inputs are checked directly rather than through the result. The edge allowances come from matching generated rays to hits event by
+event: one alpha ray of 92087 lands 0.04 µm inside the silicon edge without a hit; for (d,p),
+9 of about 9500 move out and 11 in.
 The references come from `scripts/reference.py`, standard library only; the kinematics
 quadrature agrees with an independent 8×10^6-event Monte Carlo within 0.7σ and with an
 independent face integral to 3e-5. The energy-loss case checks the calculation against the

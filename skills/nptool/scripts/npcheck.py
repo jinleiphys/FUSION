@@ -23,8 +23,10 @@ Checks
                    (unindented, or indented with a tab; NPTool's own e611.detector has two).
   INLINE_COMMENT   a key line with a '%' after its content: the whole line is a comment to NPTool,
                    so the key is silently missing.
-  NO_SEED          npsimulation run without --random-seed, with seed 0, or with the same literal
-                   seed in two calls of one script: those runs repeat the same events.
+  CRLF             Windows line endings: NPTool keeps the carriage return and builds no block.
+  NO_SEED          npsimulation run without --random-seed, with seed 0, with the same literal seed
+                   in two calls of one script, or with a literal seed inside a loop: those runs
+                   repeat the same events.
   TEE_MASK         npsimulation piped into another command in a shell script whose pipefail is
                    not on at that point: the pipeline returns the last command's status, so an
                    abort (for example Qt without a display) reads as success.
@@ -86,6 +88,9 @@ def nptool_blocks(text):
 
 def scan_input(f, text):
     out = []
+    if "\r" in text:
+        out.append(("CRLF", f, 1, "Windows line endings: NPTool keeps the carriage return in every token and "
+                    "builds no block from this file; convert it to Unix line endings"))
     for hl, head, body in nptool_blocks(text):
         word = head.strip().split()[0] if head.strip() else ""
         if "=" in head:
@@ -94,7 +99,7 @@ def scan_input(f, text):
                 "spaces, or a tab), so the key never reaches the block above; indent it with spaces"))
         for ln, line in body:
             s = line.strip()
-            if s and "=" not in s and ":" not in s and len(s.split()) == 1 and level(line) == 0:
+            if s and "=" not in s and ":" not in s and level(line) == 0:
                 out.append(("SWALLOWED_BLOCK", f, ln,
                     f"block '{s}' comes directly after the line '{head.strip()[:30]}' and is read as one of its "
                     "lines: it is never built, without an error. Delete the line above it, or put a comment "
@@ -106,11 +111,13 @@ def scan_input(f, text):
                 f"'{before.strip()[:40]}' is followed by a '%': NPTool drops the whole line, so this key "
                 "is missing; put the comment on a line of its own"))
     if os.path.basename(f) == "project.config":
-        keys = {b.split("=")[0].strip() for _, h, body in nptool_blocks(text) for _, b in body if "=" in b}
-        need = {"AnalysisOutput", "SimulationOutput", "EnergyLoss"}
-        if keys & need and not need <= keys:
+        vals = {b.split("=")[0].strip().lower(): b.split("=", 1)[1].strip()
+                for _, h, body in nptool_blocks(text) for _, b in body if "=" in b}
+        keys = {k for k, v in vals.items() if v}            # an empty value is as good as missing
+        need = {"analysisoutput", "simulationoutput", "energyloss"}
+        if set(vals) & need and not need <= keys:
             out.append(("PROJECT_PATHS", f, 1,
-                f"project.config lacks {', '.join(sorted(need - keys))}: with this file present NPTool leaves "
+                f"project.config lacks (or leaves empty) {', '.join(sorted(need - keys))}: with this file present NPTool leaves "
                 "those paths empty; set every one, as full paths"))
         if any("$NPTOOL" in l or "${NPTOOL}" in l for l in text.split("\n") if not is_comment(l)):
             out.append(("PROJECT_PATHS", f, 1, "project.config writes $NPTOOL in a path: NPTool does not "
@@ -130,21 +137,26 @@ def scan_code(f, text):
         lines = [l.split("#", 1)[0] if not l.startswith("#!") else "" for l in raw.split("\n")]
     else:
         lines = [l.split("//", 1)[0] for l in raw.split("\n")]
-    pipefail, seeds = False, {}
+    pipefail, seeds, loop = False, {}, 0
     for i, l in enumerate(lines, 1):
+        loop += len(re.findall(r"\bdo\b", l)) - len(re.findall(r"\bdone\b", l)) if shell else 0
         if shell and re.search(r"\bset\s+(-\w*o\s+pipefail|-o\s+pipefail)", l):
             pipefail = True
         if shell and re.search(r"\bset\s+\+o\s+pipefail", l):
             pipefail = False
         if not re.search(r"\bnpsimulation\b", l) or re.search(r"(--help|\s-h)(\s|$)", l):
             continue
-        m = re.search(r"--random-seed\s+(\S+)", l)
+        m = re.search(r"--random-seed\s+['\"]?([^\s'\";|&]+)", l)
+        inloop = loop > 0 or (shell and re.search(r"\bdo\b", l))
         if not m:
             out.append(("NO_SEED", f, i, "npsimulation without --random-seed: every run repeats the same events"))
         elif m.group(1) == "0":
             out.append(("NO_SEED", f, i, "--random-seed 0 does not set a seed: the run repeats the default one"))
         elif m.group(1).isdigit():
-            if m.group(1) in seeds:
+            if inloop:
+                out.append(("NO_SEED", f, i, f"the literal seed {m.group(1)} is inside a loop: every pass repeats "
+                            "the same events; derive the seed from the loop variable"))
+            elif m.group(1) in seeds:
                 out.append(("NO_SEED", f, i, f"seed {m.group(1)} already used on line {seeds[m.group(1)]}: "
                             "the two runs are the same run"))
             seeds.setdefault(m.group(1), i)
@@ -159,7 +171,7 @@ def scan(paths):
     findings = []
     for f in files_of(paths):
         try:
-            text = open(f, errors="replace").read()
+            text = open(f, errors="replace", newline="").read()   # keep \r: NPTool sees it
         except OSError:
             continue
         if f.endswith(INPUT_EXT) or os.path.basename(f) == "project.config":
@@ -185,12 +197,16 @@ CASES = {
     "swallowed_good_blank": ({"a.reaction": "Beam\n Particle= 132Sn\n\nTwoBodyReaction\n Beam= 132Sn\n"}, set()),
     "good_normal": ({"a.detector": "Target\n Thickness= 0.1 micrometer\n Material= CD2\nSSSD\n THETA= 0 deg\n R= 100 mm\n"}, set()),
     "good_unindented_first_key": ({"a.detector": "SSSD\nR= 100 mm\n THETA= 0 deg\n"}, set()),
+    "swallowed_bad_two_words": ({"a.detector": "Sharc\nSharc QQQ\n R= 100 mm\n"}, {"SWALLOWED_BLOCK"}),
+    "crlf_bad": ({"a.detector": "Target\r\n Thickness= 1 um\r\nSSSD\r\n R= 100 mm\r\n"}, {"CRLF"}),
     "key_as_block_bad": ({"e611.detector": "Chio\nA= 1 2 3 mm\nB= 4 5 6 mm\nC= 7 8 9 mm\nD= 1 1 1 mm\n"}, {"KEY_AS_BLOCK"}),
     "key_as_block_tab": ({"a.detector": "SSSD\n THETA= 0 deg\n\tR= 100 mm\n"}, {"KEY_AS_BLOCK"}),
     "inline_comment_bad": ({"a.detector": "SSSD\n THETA= 0 deg\n R= 100 mm % distance\n"}, {"INLINE_COMMENT"}),
     "noseed_bad": ({"run.sh": f"#!/bin/bash\n{RUN} > x.log 2>&1\n"}, {"NO_SEED"}),
     "noseed_zero": ({"run.sh": f"#!/bin/bash\n{RUN} --random-seed 0 > x.log 2>&1\n"}, {"NO_SEED"}),
     "noseed_repeated": ({"run.sh": f"#!/bin/bash\n{RUN} --random-seed 7 > x.log 2>&1\n{RUN} --random-seed 7 > y.log 2>&1\n"}, {"NO_SEED"}),
+    "noseed_quoted_repeated": ({"run.sh": f"#!/bin/bash\n{RUN} --random-seed '7' > x.log 2>&1\n{RUN} --random-seed \"7\" > y.log 2>&1\n"}, {"NO_SEED"}),
+    "noseed_fixed_in_loop": ({"run.sh": f"#!/bin/bash\nfor i in 1 2 3; do\n  {RUN} --random-seed 5 > x$i.log 2>&1\ndone\n"}, {"NO_SEED"}),
     "noseed_good": ({"run.sh": f"#!/bin/bash\n{RUN} --random-seed 7 > x.log 2>&1\n{RUN} --random-seed 8 > y.log 2>&1\n"}, set()),
     "noseed_good_variable": ({"run.sh": f"#!/bin/bash\nfor s in 1 2; do {RUN} --random-seed $s > x$s.log 2>&1; done\n"}, set()),
     "tee_bad": ({"run.sh": f"#!/bin/bash\n{RUN} --random-seed 7 | tee x.log\n"}, {"TEE_MASK"}),
@@ -202,6 +218,8 @@ CASES = {
     "project_bad": ({"project.config": "Project\n SimulationOutput= ./out/\n"}, {"PROJECT_PATHS"}),
     "project_bad_variable": ({"project.config": "Project\n AnalysisOutput= ./out/\n SimulationOutput= ./out/\n EnergyLoss= $NPTOOL/Inputs/EnergyLoss/\n"}, {"PROJECT_PATHS"}),
     "project_good_comment_mentions": ({"project.config": "% outputs would go to $NPTOOL/Outputs\nProject\n AnalysisOutput= ./out/\n SimulationOutput= ./out/\n EnergyLoss= /np/Inputs/EnergyLoss/\n"}, set()),
+    "project_bad_empty": ({"project.config": "Project\n AnalysisOutput= ./out/\n SimulationOutput=\n EnergyLoss=\n"}, {"PROJECT_PATHS"}),
+    "project_good_lowercase": ({"project.config": "Project\n analysisoutput= ./out/\n simulationoutput= ./out/\n energyloss= /np/Inputs/EnergyLoss/\n"}, set()),
     "project_good": ({"project.config": "Project\n AnalysisOutput= ./out/\n SimulationOutput= ./out/\n EnergyLoss= /np/Inputs/EnergyLoss/\n"}, set()),
 }
 
@@ -211,7 +229,7 @@ def selftest():
     for name, (tree, want) in CASES.items():
         with tempfile.TemporaryDirectory() as d:
             for fn, body in tree.items():
-                with open(os.path.join(d, fn), "w") as fh:
+                with open(os.path.join(d, fn), "w", newline="") as fh:
                     fh.write(body)
             got = {c for c, *_ in scan([d])}
         ok = got == want
