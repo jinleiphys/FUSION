@@ -69,11 +69,22 @@ def strip_emdash(text: str) -> str:
 def digest(arxiv_id: str, outdir: Path) -> dict:
     key = json.load(open(AUTH))["deepseek"]["key"]
     con = sqlite3.connect(DB)
+    # papers_fts.arxiv_id is UNINDEXED, so joining on it scans the whole full-text
+    # table for every paper. The two tables share rowids when the index is built
+    # in one pass; use that, check the id it returns, and fall back to the scan.
     row = con.execute(
-        "SELECT p.title, p.authors, p.abstract, p.date, p.doi, p.categories, f.fulltext "
-        "FROM papers p JOIN papers_fts f ON p.arxiv_id = f.arxiv_id WHERE p.arxiv_id = ?",
+        "SELECT p.title, p.authors, p.abstract, p.date, p.doi, p.categories, f.fulltext, f.arxiv_id "
+        "FROM papers p JOIN papers_fts f ON f.rowid = p.rowid WHERE p.arxiv_id = ?",
         (arxiv_id,),
     ).fetchone()
+    if row and row[7] == arxiv_id:
+        row = row[:7]
+    else:
+        row = con.execute(
+            "SELECT p.title, p.authors, p.abstract, p.date, p.doi, p.categories, f.fulltext "
+            "FROM papers p JOIN papers_fts f ON p.arxiv_id = f.arxiv_id WHERE p.arxiv_id = ?",
+            (arxiv_id,),
+        ).fetchone()
     if not row:
         sys.exit(f"{arxiv_id} not in corpus")
     title, authors, abstract, date, doi, cats, fulltext = row

@@ -54,6 +54,9 @@ def inject_frontmatter():
     for md_path in existing_pages:
         arxiv_id = md_path.stem
         if arxiv_id not in paper_ids:
+            # old-style ids (nucl-th/0009055) live in nucl-th_0009055.md
+            arxiv_id = arxiv_id.replace('_', '/', 1)
+        if arxiv_id not in paper_ids:
             continue
 
         concepts = classification.get(arxiv_id, [])
@@ -190,6 +193,18 @@ def generate_topic_pages():
         if narrower_slugs:
             lines.append("**Narrower:** " + ", ".join(topic_link(s) for s in narrower_slugs))
             lines.append("")
+        # A regenerated page keeps the Landscape section kb_topic_synthesis.py
+        # wrote into the old one (it sits between the lineage block and the
+        # paper count); without this every rebuild would discard all of them.
+        old_page = TOPICS_DIR / f"{slug}.md"
+        if old_page.exists():
+            old = old_page.read_text().split('\n')
+            start = next((i for i, ln in enumerate(old) if ln.startswith("## Landscape")), None)
+            if start is not None:
+                end = next((i for i in range(start, len(old)) if old[i].startswith("**Papers:**")), len(old))
+                lines.extend(old[start:end])
+                if lines[-1] != "":
+                    lines.append("")
         lines.append(f"**Papers:** {count}" + (f" (showing first 100 of {len(papers)})" if capped else ""))
         lines.append("")
 

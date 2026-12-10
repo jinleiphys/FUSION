@@ -15,7 +15,7 @@
   ·
   32 个技能
   ·
-  61,167 页离线文献
+  63,165 页离线文献
   ·
   <a href="README.md">English</a>
 </p>
@@ -154,7 +154,7 @@ FUSION 会选择合适的 skill。如果机器上没有 FRESCO，它会从上游
 每个 skill 的 `SKILL.md` 都写明了覆盖范围和验证方法。已收录、已放弃和待处理的程序都记在
 [skills-catalog.md](skills-catalog.md)。
 
-离线文献库放在 [`kb` 分支](https://github.com/jinleiphys/FUSION/tree/kb)，第一次用时下载，共 61,167 页：61,059 篇 arXiv nucl-th 论文各有一页，另有 108 个主题页，
+离线文献库放在 [`kb` 分支](https://github.com/jinleiphys/FUSION/tree/kb)，第一次用时下载，共 63,165 页：63,057 篇 arXiv nucl-th 论文各有一页，另有 108 个主题页，
 以及引用和语义关系。agent 用 `grep` 就能检索，`kb-search` skill 是它的检索指南，不需要服务和 API key，只在第一次下载时联网。
 
 这些页面是机器生成的摘要，可能有错。使用前请读[它的 README](https://github.com/jinleiphys/FUSION/blob/kb/README.md)；写论文时引用原文，不要引用这些摘要页。

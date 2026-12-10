@@ -15,7 +15,7 @@
   ·
   32 skills
   ·
-  61,167 offline literature pages
+  63,165 offline literature pages
   ·
   <a href="README.zh-CN.md">中文</a>
 </p>
@@ -213,8 +213,8 @@ persistent research wikis, and one sets FUSION up.
 Each skill's `SKILL.md` states what it covers and how it was verified. What is
 in, what was dropped, and why: [skills-catalog.md](skills-catalog.md).
 
-**61,167 pages of literature**, offline, on the [`kb` branch](https://github.com/jinleiphys/FUSION/tree/kb), downloaded on first use: one page per
-paper for 61,059 arXiv nucl-th papers, 108 topic pages, and citation and
+**63,165 pages of literature**, offline, on the [`kb` branch](https://github.com/jinleiphys/FUSION/tree/kb), downloaded on first use: one page per
+paper for 63,057 arXiv nucl-th papers, 108 topic pages, and citation and
 semantic-relation layers connecting them. The agent reads it with plain grep,
 guided by the `kb-search` skill. No server and no API key; the network is used once, for the download.
 

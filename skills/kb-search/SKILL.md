@@ -1,7 +1,7 @@
 ---
 name: kb-search
 description: >-
-  Search FUSION's offline literature knowledge base (kb-wiki): 61,059 arXiv nucl-th paper pages with digests, 108 PhySH topic pages, an 810k-edge citation graph, and typed semantic relations. Use for 查文献, 搜文献, 知识库, 谁引用了这篇, find papers about X, who cites this, cited-by, related work, literature survey, has anyone done X, offline literature search. Works with plain grep and awk, no network, no API key. A miss here is not proof that no paper exists.
+  Search FUSION's offline literature knowledge base (kb-wiki): 63,057 arXiv nucl-th paper pages with digests, 108 PhySH topic pages, an 860k-edge citation graph, and typed semantic relations. Use for 查文献, 搜文献, 知识库, 谁引用了这篇, find papers about X, who cites this, cited-by, related work, literature survey, has anyone done X, offline literature search. Works with plain grep and awk, no network, no API key. A miss here is not proof that no paper exists.
 ---
 
 # kb-search: the offline literature knowledge base
@@ -13,7 +13,7 @@ query each layer, and where the trust boundaries sit.
 
 ## What is in kb-wiki/
 
-- `papers/<id>.md`: 61,059 pages, one per arXiv nucl-th paper (including
+- `papers/<id>.md`: 63,057 pages, one per arXiv nucl-th paper (including
   cross-lists), covering arXiv from 1992 to mid-June 2026 (newest page dated
   2026-06-16). Frontmatter keys: `arxiv`, `title`, `authors`, `date`, `doi`,
   `categories`, `digest_model`, `digest_date`, and on 43,489 of the pages
@@ -23,7 +23,7 @@ query each layer, and where the trust boundaries sit.
 - `topics/<slug>.md`: 108 PhySH concept pages: lineage, a newest-first paper
   list (capped at 100), and a landscape synthesis grounded in the topic's
   most-cited papers.
-- `citations.tsv`: 809,632 citation edges, `citing<TAB>cited`, both ends
+- `citations.tsv`: 862,968 citation edges, `citing<TAB>cited`, both ends
   arXiv ids with pages in `papers/`. Two sources only: arXiv ids and DOIs
   written in the citing paper's own .tex (bibitems and text), and the
   paper's INSPIRE reference list (arXiv eprint, DOI, or INSPIRE record
@@ -36,9 +36,9 @@ query each layer, and where the trust boundaries sit.
   is expected, a wrong one should now be rare. Still check an edge against
   the citing paper's bibliography before relying on it.
 - `relations.tsv`: citation edges with a MEANINGFUL model-assigned type,
-  237,009 rows of `citing  cited  type  confidence  evidence`: `uses`
-  191,789, `compares` 23,183, `extends` 12,366, `contrasts` 5,640,
-  `applies` 4,031. Plain reference-list citations are not stored, because
+  250,609 rows of `citing  cited  type  confidence  evidence`: `uses`
+  202,667, `compares` 24,664, `extends` 13,368, `contrasts` 5,819,
+  `applies` 4,091. Plain reference-list citations are not stored, because
   the type says nothing the edge itself does not: **an edge present in
   `citations.tsv` with no row here is a background citation.** Every
   `contrasts` label survived a focused second-pass check asking only whether
@@ -98,7 +98,7 @@ underscore form.
 
 ## Recipes
 
-All tested against the shipped base; a full `grep -r` over the 61k pages takes
+All tested against the shipped base; a full `grep -r` over the 63k pages takes
 a few seconds.
 
 **Look up one paper** (id in either form):

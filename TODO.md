@@ -41,7 +41,7 @@ Strategy (user 2026-07-20): community codes first, self-consistent benchmarks (r
 
 - [ ] Abstract-only pages for the ~1,655 corpus papers without fulltext (lighter template, separate small batch)
 - [ ] Widen neighbor whitelist to cut the 36.4% unclassified rate (hadron structure, heavy-ion subconcepts; sampled unclassified = mix of true out-of-scope and concept gaps)
-- [ ] Hook monthly re-run (digest new papers + kb_classify + build_wiki_layers + kb_citegraph + inject + kb_relations) into the corpus-update launchd job
+- [ ] (First manual increment run 2026-12-10: +1,998 papers, recipe in devlog; the hook itself is still open.) Hook monthly re-run (digest new papers + kb_classify + build_wiki_layers + kb_citegraph + inject + kb_relations) into the corpus-update launchd job
 - [ ] Optional later: MCP server exposing kb_search/kb_browse (demoted from load-bearing to sugar, per 2026-07-09 revision)
 
 ## Phase 4: onboarding + distribution (wizard design: [onboarding-design.md](onboarding-design.md))

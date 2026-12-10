@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "fusion",
-      "description": "Nuclear-physics research skills for coding agents: drive FRESCO, TALYS, KSHELL, SMASH and 20 more public codes from a verified input against a stated benchmark, pull EXFOR data, verify citations, and search a 61k-paper offline nucl-th knowledge base.",
+      "description": "Nuclear-physics research skills for coding agents: drive FRESCO, TALYS, KSHELL, SMASH and 20 more public codes from a verified input against a stated benchmark, pull EXFOR data, verify citations, and search a 63k-paper offline nucl-th knowledge base.",
       "version": "0.7.0",
       "author": { "name": "Jin Lei" },
       "source": "./",

@@ -381,7 +381,19 @@ def extract_contexts_for_citing(citing_aid, cited_aids, arxiv_meta, arxiv_id_set
                         + r'\b[^.]*?\\cite\{[^}]*\}[^.]*\.)',
                         re.IGNORECASE,
                     )
-                    m = pat.search(full_text)
+                    # Run the sentence pattern only in a window around each
+                    # occurrence of the surname. Searching the whole text is
+                    # quadratic where the source has long stretches without a
+                    # full stop (tables, data), and with a thread pool one such
+                    # paper holds the interpreter lock for everyone: on
+                    # 2026-12-10 a run of 1,950 papers finished none in 17 min.
+                    m = None
+                    for occ in re.finditer(r'\b' + re.escape(author_surname) + r'\b',
+                                           full_text, re.IGNORECASE):
+                        w0 = max(0, occ.start() - 1500)
+                        m = pat.search(full_text[w0:occ.end() + 1500])
+                        if m:
+                            break
                     if m:
                         raw = m.group(1)
                         raw = re.sub(r'\s+', ' ', raw)

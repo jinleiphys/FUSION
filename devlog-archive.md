@@ -2,6 +2,35 @@
 
 Older entries moved out of devlog.md to keep the auto-loaded portion under ~5 KB. NOT auto-imported.
 
+## 2026-12-08: experimental-side test read: the failures are process, the silent traps are few
+
+36 runs (DeepSeek V4.1-Flash, offline, no skill, tolerances frozen first):
+ROOT 11/12, Geant4 7/12, NPTool 7/12. **Only one wrong number was submitted**
+(R3_1: weighted-efficiency error as sqrt(sum_pass w^2)/sum w, 0.0118 vs
+0.0068, dropping the pass/total correlation). **Of the 10 runs that failed at
+the 40-call limit, 5 already held a passing number** (G3_1, G3_2, G4_1, G4_2,
+P3_2) and never wrote result.json: they kept cross-checking gaps inside
+tolerance. P4 0/3 is exploring, not traps (P4_1 read source for 40 calls).
+Compiler and runtime errors were always recovered. **Silent classes that
+cost or nearly cost results:** Geant4, Co60 sits undecayed below the default
+1 y long-decay threshold (3/3, no warning), 3He(n,p) is HP inelastic not
+nCapture (2/3), G4 internal units fed to SI formulas; ROOT, the weighted
+efficiency error (3/3 wrote it down), Minuit error level 1 for an NLL;
+NPTool, the SSSDArray drop (1/3, caught), and plumbing (Qt needs
+QT_QPA_PLATFORM=offscreen, `| tee` masks the abort, ROOT_INCLUDE_PATH for
+TSSSDData, outputs go to the shared $NPTOOL/Outputs). **Decision rule
+outcome: the middle branch for all three**, a short trap list plus automatic
+checks for those classes only, no full handbook. Single-model read (Claude).
+
+## 2026-10-29: the Studio's working tree was two months stale under a current HEAD
+
+HEAD had been mixed-reset to origin/main, but Nextcloud never delivered the
+files: 22 tracked files matched old committed blobs, 32 were missing, and the
+YAHFC session read the OLD CLAUDE.md unnoticed. Four files held real local
+work. Fix: `git hash-object` each modified file against `git rev-list --all
+--objects` (found = stale, restore from HEAD; not found = local, merge by hand).
+**After `reset origin/main`, check that the files moved too.**
+
 ## 2026-10-28: YAHFC feasibility; why -Ofast and -O0 disagree; a patch tested and declined
 
 **Eligible, builds, no shipped reference output (tier 2 unless an anchor is found).**

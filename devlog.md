@@ -9,6 +9,27 @@ that, move the oldest entries to `devlog-archive.md` in full, cutting at an
 entry boundary, and consolidate what stays. `scripts/hooks/pre-commit` enforces
 this; install it with `ln -sf ../../scripts/hooks/pre-commit .git/hooks/`.
 
+## 2026-12-10: first incremental knowledge-base update; two scripts could not survive one
+
+**63,057 paper pages (+1,998), 862,968 citation links, 250,609 typed
+relations**, published to `kb`. The increment had never been run (TODO since
+July), and it found what a from-scratch build hides. `digest_paper.py` joined
+on an UNINDEXED full-text column, a scan of 5.8 GB per paper (now a rowid
+lookup with the id checked). `kb_relations.py` searched the whole source with a
+lazy sentence pattern per cited author: quadratic on text without full stops,
+and under a thread pool one such paper holds the interpreter lock, so 1,950
+papers finished none in 17 min (now a window around each surname hit).
+`build_wiki_layers.py` discarded every Landscape section on regeneration, and
+had never tagged the 17,570 old-style-id pages (stem vs id). The local
+`kb-wiki/.gitignore` was missing, which would have published the INSPIRE table
+and the logs. **Recipe that keeps old edges untouched:** append ids to the
+paper list; classify; layers; `kb_citegraph --out tmp` and take only edges
+touching new papers; INSPIRE backfill on the new ids, resolve records,
+`--merge`; `inject_citations`; `kb_relations full`, then `--edges` (with a
+header line) for old-to-new edges; recheck-contrasts, `--apply`, drop
+`background` rows; inject; `publish_kb.sh`. Cost: 33M tokens in, 3.5M out.
+Single-model run, no Codex pass.
+
 ## 2026-12-09: NPTool skill shipped; a replay goes stale when the code it breaks is fixed
 
 **`skills/nptool/`, tier 2, plugin 0.7.0**, pinned at 867807d with ROOT 6.32.16
@@ -58,32 +79,3 @@ fixtures alone:** a 1e30 y bar passed every fixture and flagged two correct
 test runs (1e6 and 1e9 y for 60Co); the bar is now 1e6 y, 1e12 y for primordial
 sources. **A data-swap replay must survive activation:** conda hooks reset
 `G4*DATA`, so an override exported before `env.sh` silently tests nothing.
-
-## 2026-12-08: experimental-side test read: the failures are process, the silent traps are few
-
-36 runs (DeepSeek V4.1-Flash, offline, no skill, tolerances frozen first):
-ROOT 11/12, Geant4 7/12, NPTool 7/12. **Only one wrong number was submitted**
-(R3_1: weighted-efficiency error as sqrt(sum_pass w^2)/sum w, 0.0118 vs
-0.0068, dropping the pass/total correlation). **Of the 10 runs that failed at
-the 40-call limit, 5 already held a passing number** (G3_1, G3_2, G4_1, G4_2,
-P3_2) and never wrote result.json: they kept cross-checking gaps inside
-tolerance. P4 0/3 is exploring, not traps (P4_1 read source for 40 calls).
-Compiler and runtime errors were always recovered. **Silent classes that
-cost or nearly cost results:** Geant4, Co60 sits undecayed below the default
-1 y long-decay threshold (3/3, no warning), 3He(n,p) is HP inelastic not
-nCapture (2/3), G4 internal units fed to SI formulas; ROOT, the weighted
-efficiency error (3/3 wrote it down), Minuit error level 1 for an NLL;
-NPTool, the SSSDArray drop (1/3, caught), and plumbing (Qt needs
-QT_QPA_PLATFORM=offscreen, `| tee` masks the abort, ROOT_INCLUDE_PATH for
-TSSSDData, outputs go to the shared $NPTOOL/Outputs). **Decision rule
-outcome: the middle branch for all three**, a short trap list plus automatic
-checks for those classes only, no full handbook. Single-model read (Claude).
-
-## 2026-10-29: the Studio's working tree was two months stale under a current HEAD
-
-HEAD had been mixed-reset to origin/main, but Nextcloud never delivered the
-files: 22 tracked files matched old committed blobs, 32 were missing, and the
-YAHFC session read the OLD CLAUDE.md unnoticed. Four files held real local
-work. Fix: `git hash-object` each modified file against `git rev-list --all
---objects` (found = stale, restore from HEAD; not found = local, merge by hand).
-**After `reset origin/main`, check that the files moved too.**
