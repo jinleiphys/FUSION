@@ -58,7 +58,9 @@ def inventory(skill: Path) -> list[str]:
     """The subdirectories a Codex session will want to know exist."""
     out = []
     for d in sorted(p for p in skill.iterdir() if p.is_dir()):
-        n = len([f for f in d.rglob("*") if f.is_file()])
+        # generated files (a __pycache__ left by a run) are not part of the skill
+        n = len([f for f in d.rglob("*") if f.is_file() and "__pycache__" not in f.parts
+                 and f.suffix not in (".pyc", ".pyo") and f.name != ".DS_Store"])
         if n:
             out.append(f"- `{d.name}/` ({n} file{'s' if n > 1 else ''})")
     return out

@@ -15,7 +15,7 @@ Drive YAHFC (Yet Another Hauser-Feshbach Code), W. E. Ormand's LLNL Monte Carlo 
 - `SKILL.md`, the full protocol. Read this first.
 - `examples/` (1 file)
 - `references/` (5 files)
-- `scripts/` (6 files)
+- `scripts/` (5 files)
 
 ## Scope
 

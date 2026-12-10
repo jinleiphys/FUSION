@@ -15,7 +15,7 @@ NPTool, the simulation and analysis framework for low-energy nuclear physics exp
 - `SKILL.md`, the full protocol. Read this first.
 - `examples/` (8 files)
 - `references/` (2 files)
-- `scripts/` (6 files)
+- `scripts/` (5 files)
 
 ## Scope
 
