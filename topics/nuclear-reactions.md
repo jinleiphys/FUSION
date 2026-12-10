@@ -12,12 +12,26 @@ The field employs a range of theoretical frameworks. Transport models, such as t
 
 Active directions include constraining the density dependence of the nuclear symmetry energy at supra-saturation densities, as probed by isospin diffusion and neutron/proton ratios. Recent papers also explore jet charge modification in dense QCD matter for flavor tagging, and the development of efficient emulators for two-body scattering using eigenvector continuation. Lattice QCD calculations are beginning to connect nuclear matrix elements to electroweak and beyond-Standard-Model processes, offering a bridge to low-energy nuclear physics.
 
-**Papers:** 535 (showing first 100 of 535)
+**Papers:** 552 (showing first 100 of 552)
 
+- [2612.02698](../papers/2612.02698.md) (2026) [1] Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed Neutron Emission
+- [2611.30370](../papers/2611.30370.md) (2026) [2] Non-Equilibrium Steady States in Nucleosynthesis
+- [2611.23355](../papers/2611.23355.md) (2026) [1] Isospin effects and symmetry energy in nuclear reactions
+- [2610.38132](../papers/2610.38132.md) (2026) [2] Orientation effects of deformed nuclei in intermediate-energy nuclear scattering
+- [2610.31514](../papers/2610.31514.md) (2026) [2] Can Coulomb breakup of $N=Z$ clustered nuclei constrain capture cross sections? Analyzing the $α(d,γ){}^{6}\mathrm{Li}$ ...
+- [2610.11046](../papers/2610.11046.md) (2026) [2] $\boldsymbol{\textit{Ab initio}}$ $nα$ scattering using the Efros method
+- [2610.07849](../papers/2610.07849.md) (2026) [2] Influence of nuclear matter properties on heavy-ion sub-barrier fusion reactions
+- [2609.23706](../papers/2609.23706.md) (2026) [2] Neutron Double-Differential Cross Sections for Spallation Reactions from an ANN Model
+- [2609.00410](../papers/2609.00410.md) (2026) [1] What Are We Talking About When We Talk About Nuclear Reactions
+- [2608.28417](../papers/2608.28417.md) (2026) [2] Implications of relativistic corrections on high-momentum nucleon-transfer reactions
+- [2607.18331](../papers/2607.18331.md) (2026) [2] The Nature of the Chemonuclear Reaction
+- [2607.05514](../papers/2607.05514.md) (2026) [2] Deuterium-Proton Fusion in an Effective Field Theory Constructed from On-Shell Amplitudes
+- [2606.28987](../papers/2606.28987.md) (2026) [2] Ab initio $α$-$α$ scattering with high-fidelity chiral interactions
 - [2606.01623](../papers/2606.01623.md) (2026) [2] Quantum dominance of coherent bremsstrahlung in $^{124}$Sn + $^{124}$Sn scattering at 25 MeV/u
 - [2605.26561](../papers/2605.26561.md) (2026) [2] Spin-Dependent Nucleon-Nucleus Interactions Constrained by Neutron Observables and Their Impact on Near-Barrier Proton F...
 - [2605.23317](../papers/2605.23317.md) (2026) [2] Enhanced Stellar Production of Weakly Interacting Slim Particles from Non-Thermal Nuclear Cascades
 - [2605.15539](../papers/2605.15539.md) (2026) [2] Muon Nuclear Data Development Project
+- [2604.21845](../papers/2604.21845.md) (2026) [2] Multi-Nucleon Transfer Reactions and the Creation and the Evolution of the Compound Nucleus
 - [2604.09935](../papers/2604.09935.md) (2026) [2] From credible shell model interactions to neutron-capture uncertainties
 - [2604.05600](../papers/2604.05600.md) (2026) [1] Channel couplings redirect absorbed flux from peripheral loss to fusion in weakly bound nuclear reactions
 - [2603.00265](../papers/2603.00265.md) (2026) [2] Physics Opportunities with a Fixed-Target Program at the Electron-Ion Collider
@@ -40,7 +54,6 @@ Active directions include constraining the density dependence of the nuclear sym
 - [2509.03684](../papers/2509.03684.md) (2025) [2] Light nuclei under magnetic field and the lithium problem
 - [2508.19925](../papers/2508.19925.md) (2025) [2] Measurement of the differential and total cross-sections of $γ$-ray emission induced by $14.1$ MeV neutrons for C, Al, S...
 - [2508.09488](../papers/2508.09488.md) (2025) [2] Role of two-body dissipation on the mean-field dynamics validity
-- [2508.07584](../papers/2508.07584.md) (2025) [2] Exact Treatment of Continuum Couplings in Nuclear Optical Potentials via Feshbach Theory
 - [2507.22814](../papers/2507.22814.md) (2025) [2] Quantum Simulation of Nuclear Dynamics in First Quantization
 - [2507.13585](../papers/2507.13585.md) (2025) [2] Exploring core excitation in halo nuclei using halo effective field theory: an application to the bound states of $^{11}...
 - [2507.13291](../papers/2507.13291.md) (2025) [2] Systematic study of the validity of the eikonal model including uncertainties
@@ -101,16 +114,3 @@ Active directions include constraining the density dependence of the nuclear sym
 - [2307.01835](../papers/2307.01835.md) (2023) [2] Reaction dynamics in clustered nuclear systems
 - [2306.01682](../papers/2306.01682.md) (2023) [2] Impacts of the $^{12}\rm{C}\left(α,γ\right)^{16}\!\rm{O}$ reaction rate on $^{56}{\rm Ni}$ nucleosynthesis in pair-insta...
 - [2305.15849](../papers/2305.15849.md) (2023) [2] The electromagnetic fine-structure constant in primordial nucleosynthesis revisited
-- [2305.06742](../papers/2305.06742.md) (2023) [2] Screening of electric field and nuclear EDM in non-stationary states of atoms and molecules
-- [2304.02400](../papers/2304.02400.md) (2023) [2] A+2n compound nuclei and the unitary limit in nuclear physics
-- [2302.09984](../papers/2302.09984.md) (2023) [2] Pion production in intermediate-energy heavy-ion collisions with a relativistic quantum molecular dynamics model
-- [2302.10102](../papers/2302.10102.md) (2023) [2] Revisiting the Gamow Factor of Reactions on Light Nuclei
-- [2302.06734](../papers/2302.06734.md) (2023) [1] A quantum-classical co-processing protocol towards simulating nuclear reactions on contemporary quantum hardware
-- [2302.02697](../papers/2302.02697.md) (2023) [2] Cross section measurement of the 144Sm(alpha,n)147Gd reaction for studying the alpha-nucleus optical potential at astrop...
-- [2301.06396](../papers/2301.06396.md) (2023) [2] Machine learning in nuclear physics at low and intermediate energies
-- [2212.03648](../papers/2212.03648.md) (2022) [1] Understanding globular cluster abundances through nuclear reactions
-- [2212.03650](../papers/2212.03650.md) (2022) [2] Transfer Reactions in Nuclear Astrophysics
-- [2211.03986](../papers/2211.03986.md) (2022) [1] PANDORA project: photo-nuclear reactions below $A=60$
-- [2210.11848](../papers/2210.11848.md) (2022) [2] Core-collapse supernova simulations with reduced nucleosynthesis networks
-- [2210.07293](../papers/2210.07293.md) (2022) [2] Optical potentials for the rare-isotope beam era
-- [2210.03567](../papers/2210.03567.md) (2022) [2] Towards a unified treatment of $ΔS=0$ parity violation in low-energy nuclear processes

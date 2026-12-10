@@ -12,8 +12,9 @@ The main approaches to determining the EOS are theoretical modeling and phenomen
 
 Open questions and active directions include the precise nature of the deconfinement phase transition and the properties of exotic phases like crystalline color superconductivity, which can sustain multipolar deformations. The sensitivity of neutron star oscillations, both radial and non-radial, to the underlying EOS is a key focus, with studies investigating characteristic differences between pure and hybrid stars in their oscillation frequencies and gravitational wave emission. The impact of modified theories of gravity on neutron star mass-radius relations is also being explored, alongside efforts to better constrain the EOS from heavy-ion collision data, particularly regarding the late hadronic stage and the role of Bose-Einstein correlations.
 
-**Papers:** 10
+**Papers:** 11
 
+- [2610.41293](../papers/2610.41293.md) (2026) [2] Is XTE J1814-338 a dark matter-admixed neutron star?
 - [2605.23433](../papers/2605.23433.md) (2026) [2] Quasiradial oscillations of rotating hybrid neutron stars
 - [2308.13179](../papers/2308.13179.md) (2023) [2] Composite octet baryons in a relativistic mean field description of nuclear and neutron star matter
 - [2303.07086](../papers/2303.07086.md) (2023) [2] Non-radial oscillations and gravitational wave emission of hybrid neutron stars

@@ -12,8 +12,10 @@ The main approaches to studying confinement include analyzing hadronic resonance
 
 Open questions include the precise nature of exotic hadrons, such as the five-quark and tetraquark states studied in the chiral SU(3) quark model and nonrelativistic potential models. The competition between nucleon clustering and diquark formation in quark matter remains unresolved, as does the space-time evolution of hadronization, which is critical for interpreting jet-quenching data. Recent work also probes the asymptotic long-distance behavior of Euclidean correlators in lattice QCD and the modification of the gluon propagator in the theta-vacuum to reconcile perturbation theory with topological Ward identities.
 
-**Papers:** 40
+**Papers:** 42
 
+- [2611.27014](../papers/2611.27014.md) (2026) [1] Evidence for Y-shaped color confinement of fully heavy baryons
+- [2611.07312](../papers/2611.07312.md) (2026) [2] Background Effects on Thermal Free Energy in Conformal Field Theories
 - [2603.01819](../papers/2603.01819.md) (2026) [2] Recent developments and applications of the relativistic chiral nuclear force
 - [2602.07004](../papers/2602.07004.md) (2026) [2] Asymptotic Freedom and Vacuum Polarization Determine the Astrophysical End State of Relativistic Gravitational Collapse:...
 - [2601.12189](../papers/2601.12189.md) (2026) [2] Asymptotic Long-Distance Expansion of Euclidean Correlators in Lattice Parton Applications

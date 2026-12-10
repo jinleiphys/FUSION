@@ -12,8 +12,13 @@ The main approaches include variational and Green's function Monte Carlo methods
 
 Active directions include extending QMC methods to heavier nuclei and asymmetric nuclear matter, as noted in recent advances. The development of local chiral EFT interactions consistent with electroweak currents is a key focus, enabling studies of neutrino scattering on \(^{12}\)C. Open questions involve resolving differences in chiral EFT derivations of charge and current operators, and improving energy-density functionals to better reproduce the central density and spin-orbit splitting observed in neutron drops. The treatment of non-global logarithms in jet substructure remains an outstanding problem in QCD.
 
-**Papers:** 85
+**Papers:** 92
 
+- [2611.24825](../papers/2611.24825.md) (2026) [2] Three-nucleon potentials and their matrix elements for $δ_{\mathrm{NS}}$ in superallowed $β$ decays
+- [2610.36338](../papers/2610.36338.md) (2026) [1] Nuclear Data Evaluation Utilizing Bayesian Monte Carlo Methods
+- [2610.15210](../papers/2610.15210.md) (2026) [2] Signal-to-noise problems in fault-tolerant quantum computation
+- [2608.00529](../papers/2608.00529.md) (2026) [2] Schrödinger Generator for High-Dimensional Integration and Sampling on Quantum Many-Body States
+- [2607.06044](../papers/2607.06044.md) (2026) [1] Full Uncertainty Quantification of Sign-Problem-Free Quantum Monte Carlo Methods and Nuclear Lattice Effective Field The...
 - [2602.22515](../papers/2602.22515.md) (2026) [2] Confined and Deconfined Phases of Qubit Regularized Lattice Gauge Theories
 - [2602.18561](../papers/2602.18561.md) (2026) [2] Analytic continuation of Green's functions with a neural network
 - [2602.13826](../papers/2602.13826.md) (2026) [2] Neural-network quantum states for the nuclear many-body problem
@@ -96,6 +101,8 @@ Active directions include extending QMC methods to heavier nuclei and asymmetric
 - [nucl-th/9509038](../papers/nucl-th_9509038.md) (0000) [1] nucl-th/9509038
 - [nucl-th/9510022](../papers/nucl-th_9510022.md) (0000) [2] nucl-th/9510022
 - [nucl-th/9602006](../papers/nucl-th_9602006.md) (0000) [1] nucl-th/9602006
+- [nucl-th/9801042](../papers/nucl-th_9801042.md) (0000) [2] nucl-th/9801042
+- [nucl-th/9809066](../papers/nucl-th_9809066.md) (0000) [2] nucl-th/9809066
 - [nucl-th/9812031](../papers/nucl-th_9812031.md) (0000) [1] nucl-th/9812031
 - [nucl-th/9907116](../papers/nucl-th_9907116.md) (0000) [2] nucl-th/9907116
 - [nucl-th/9910038](../papers/nucl-th_9910038.md) (0000) [2] nucl-th/9910038

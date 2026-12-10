@@ -12,8 +12,23 @@ The dominant theoretical approach is large-scale shell model calculations, as de
 
 Open questions include the role of very neutron-rich heavy nuclei omitted from earlier rate calculations, as highlighted by recent work calling for improved estimates during the final collapse phase. The influence of nuclear excitations on Urca cooling in neutron star crusts remains an active direction, with new expressions for neutrino luminosity accounting for excited states of both members of an Urca pair. The potential for time-modulated electron capture decay in H-like ions, linked to neutrino-flavour mixing, and the damping of chiral magnetic instability by the nonzero electron mass in supernovae represent further unresolved frontiers.
 
-**Papers:** 306 (showing first 100 of 306)
+**Papers:** 321 (showing first 100 of 321)
 
+- [2612.07488](../papers/2612.07488.md) (2026) [1] Missing $L_3$-Shell Electron Capture of $^{123}$Te and the Breakdown of Lepton-Nucleus Factorization
+- [2612.03223](../papers/2612.03223.md) (2026) [2] Shell-model study for weak interaction rates of $rp$-process waiting point nuclei
+- [2611.09788](../papers/2611.09788.md) (2026) [2] Possible Solution to the Gallium Anomaly? Nuclear Transition Densities
+- [2611.02382](../papers/2611.02382.md) (2026) [2] Evaluation of $2νββ$ decay nuclear matrix elements using Lanczos techniques preserving Gamow-Teller strengths from both ...
+- [2610.14312](../papers/2610.14312.md) (2026) [2] Competitive constraints on exotic tensor currents from $EC/β^+$ ratios
+- [2609.25749](../papers/2609.25749.md) (2026) [1] Electronic-Structure Control of Nuclear Excitation by Electron Capture in Finite-Density $^{229}$Th
+- [2609.16584](../papers/2609.16584.md) (2026) [2] Supernova nucleosynthesis: a review
+- [2608.25001](../papers/2608.25001.md) (2026) [1] Resonant Induced Orbital Electron Capture: Novel method for low-energy $\barν_e$ detection
+- [2608.23122](../papers/2608.23122.md) (2026) [1] Neutron star masses from electron-capture supernovae under equation-of-state uncertainties
+- [2608.13432](../papers/2608.13432.md) (2026) [1] The Production of Electron-Capture Elements in Thermonuclear Supernovae: Theory vs. Observations
+- [2608.02998](../papers/2608.02998.md) (2026) [1] Predominant Nuclear Excitation by Electron Capture Driven by Beam-Induced Return Currents
+- [2608.00120](../papers/2608.00120.md) (2026) [1] Testing Lepton Wave Function Factorization in $^{71}\text{Ge}$ Electron Capture
+- [2607.24684](../papers/2607.24684.md) (2026) [2] Two-neutrino double-weak decays of $^{126}$Xe and $^{134}$Xe from different many-body methods
+- [2607.25055](../papers/2607.25055.md) (2026) [2] Localized magnetic pressure anisotropy in strange dwarfs with crystalline crusts
+- [2607.09447](../papers/2607.09447.md) (2026) [1] Electron-capture rates in the medium-mass nuclei $^{48}$Ti, $^{56}$Ni, $^{60}$Zn, and $^{64}$Ge within deformed quasipar...
 - [2604.26004](../papers/2604.26004.md) (2026) [2] Revisiting Turner Window Axions: The Untapped Potential of NaI Dark Matter Detectors
 - [2604.03410](../papers/2604.03410.md) (2026) [1] Precise determination of electron-capture $Q$ value of $^{113}$Sn decay related to electron neutrino mass measurements
 - [2603.22901](../papers/2603.22901.md) (2026) [2] Finite-nuclear-size effect for hydrogenlike ions under high external pressure
@@ -99,18 +114,3 @@ Open questions include the role of very neutron-rich heavy nuclei omitted from e
 - [2009.01750](../papers/2009.01750.md) (2020) [1] Electron capture in stars
 - [2008.03906](../papers/2008.03906.md) (2020) [2] The non-resonance shake mechanism of the neutrinoless double electronic capture
 - [2008.03291](../papers/2008.03291.md) (2020) [2] Nuclear and dark matter heating in massive white dwarf stars
-- [2007.14908](../papers/2007.14908.md) (2020) [1] Neutrinoless Double-Electron Capture
-- [2006.08803](../papers/2006.08803.md) (2020) [1] Stellar electron capture rates based on finite temperature relativistic quasiparticle random-phase approximation
-- [2006.07975](../papers/2006.07975.md) (2020) [2] Bulk Viscous Damping of Density Oscillations in Neutron Star Mergers
-- [2003.04921](../papers/2003.04921.md) (2020) [2] Direct measurement of the $^7$Be $L/K$ capture ratio in Ta-based superconducting tunnel junctions
-- [2003.02270](../papers/2003.02270.md) (2020) [2] How long does the hydrogen atom live?
-- [2002.05989](../papers/2002.05989.md) (2020) [1] Ab initio calculation of the electron capture spectrum of 163Ho: Auger-Meitner decay into continuum states
-- [2002.04239](../papers/2002.04239.md) (2020) [2] Detection prospects for the second-order weak decays of $^{124}$Xe in multi-tonne xenon time projection chambers
-- [2002.02602](../papers/2002.02602.md) (2020) [2] Origin of the Strong Toroidal Magnetic Field in Magnetars
-- [1910.03335](../papers/1910.03335.md) (2019) [1] Unblocking of stellar electron capture for neutron-rich $N=50$ nuclei at finite temperature
-- [1910.05326](../papers/1910.05326.md) (2019) [1] X-ray assisted nuclear excitation by electron capture in optical laser-generated plasmas
-- [1909.08930](../papers/1909.08930.md) (2019) [2] Gamow-Teller excitations at finite temperature: Competition between pairing and temperature effects
-- [1908.03985](../papers/1908.03985.md) (2019) [1] Constraints for stellar electron-capture rates on $^{86}$Kr via the $^{86}$Kr($t$,$^{3}$He$+γ$)$^{86}$Br reaction and th...
-- [1907.06877](../papers/1907.06877.md) (2019) [2] Microscopic calculations of weak decays in superheavy nuclei
-- [1906.10980](../papers/1906.10980.md) (2019) [2] The gallium anomaly revisited
-- [1906.05114](../papers/1906.05114.md) (2019) [1] Impact of electron capture rates on nuclei far from stability on core-collapse supernovae

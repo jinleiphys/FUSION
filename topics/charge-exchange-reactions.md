@@ -12,8 +12,9 @@ The field employs a range of theoretical and experimental methods. The Hugenholt
 
 Open questions and active directions include the precise determination of the axial-vector coupling strength g_A, which is known to be quenched in nuclear beta and double-beta decays, and its impact on neutrinoless double-beta decay matrix elements. A strong linear correlation has been demonstrated between the nuclear matrix elements of neutrinoless double-beta decay and double Gamow-Teller transitions, suggesting a new pathway for constraining the former. The role of forbidden transitions in neutrino-nucleus reactions at supernova-relevant energies, and the accurate description of the Gamow-Teller resonance with improved Skyrme interactions, remain areas of active investigation.
 
-**Papers:** 79
+**Papers:** 81
 
+- [2607.19924](../papers/2607.19924.md) (2026) [1] Charge-Exchange Reactions Accompanied by a Single $π^+$ Production in Medium-Energy Heavy-Ion Collisions
 - [2603.21997](../papers/2603.21997.md) (2026) [1] Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation
 - [2603.19793](../papers/2603.19793.md) (2026) [1] Probing short range correlations in Heavy-Ion Double Charge Exchange reactions
 - [2509.09776](../papers/2509.09776.md) (2025) [2] Extraction of neutron-capture cross sections on $^{92}$Zr using the charge-exchange Oslo method
@@ -81,6 +82,7 @@ Open questions and active directions include the precise determination of the ax
 - [0706.2523](../papers/0706.2523.md) (2007) [1] An in-medium full-folding model approach to quasielastic (p,n) charge-exchange reactions
 - [nucl-th/0008012](../papers/nucl-th_0008012.md) (0000) [2] nucl-th/0008012
 - [nucl-th/0106055](../papers/nucl-th_0106055.md) (0000) [1] nucl-th/0106055
+- [nucl-th/0203018](../papers/nucl-th_0203018.md) (0000) [2] nucl-th/0203018
 - [nucl-th/0210080](../papers/nucl-th_0210080.md) (0000) [2] nucl-th/0210080
 - [nucl-th/0303015](../papers/nucl-th_0303015.md) (0000) [2] nucl-th/0303015
 - [nucl-th/0305055](../papers/nucl-th_0305055.md) (0000) [2] nucl-th/0305055

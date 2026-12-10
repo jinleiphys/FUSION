@@ -12,27 +12,28 @@ The main approaches to determining the neutron skin include electroweak parity-v
 
 Active directions focus on resolving tensions between experimental results, such as the large neutron skin thickness reported by PREX-II for 208Pb, which implies a slope parameter L larger than most microscopic calculations and other nuclear experiments. Recent work uses nonparametric equation of state representations based on Gaussian processes to reconcile these astrophysical constraints with minimal modeling assumptions. The era of multi-messenger astronomy, combining gravitational wave observations of neutron star mergers with laboratory measurements, provides new opportunities to refine the equation of state and the symmetry energy across a wide density range.
 
-**Papers:** 303 (showing first 100 of 303)
+**Papers:** 305 (showing first 100 of 305)
 
+- [2610.39245](../papers/2610.39245.md) (2026) [2] Effects of the $a_0(980)$ Meson on Finite Nuclei in a Parity Doublet Model
+- [2610.11630](../papers/2610.11630.md) (2026) [2] Physics-informed interpretable forms for dipole resonances and quantities relevant for astrophysics
+- [2609.30710](../papers/2609.30710.md) (2026) [2] A new type of skin thickness in high-spin isomers to constrain equation of state of spin-polarized nuclear matter
+- [2609.06374](../papers/2609.06374.md) (2026) [2] Detectability of bulk viscosity effects on post-merger gravitational wave signals from binary neutron star mergers
 - [2606.17169](../papers/2606.17169.md) (2026) [2] Heaven and Earth: Connecting Jefferson Lab to the Cosmos
 - [2606.03760](../papers/2606.03760.md) (2026) [1] Revisiting neutron-skin thickness and dipole polarizability constraints on the symmetry energy in Antisymmetrized Molecu...
 - [2605.04841](../papers/2605.04841.md) (2026) [2] Nuclear Structure and Shape Evolution of Nd Isotopes
 - [2604.26876](../papers/2604.26876.md) (2026) [2] Neutron Stars and Neutron Skins: Connecting Finite Nuclei to Dense Matter
 - [2604.19650](../papers/2604.19650.md) (2026) [1] Probing the neutron-skin thickness through $J/ψ$ photoproduction in ultra-peripheral collisions
-- [2604.17685](../papers/2604.17685.md) (2026) [2] Constraining neutron skin impurity in $^{48}\mathrm{Ca}$ and its relevance for the CREX-PREX puzzle
 - [2604.08136](../papers/2604.08136.md) (2026) [2] The neutron skin effect in Pb+Pb collisions at 2.76A TeV at the LHC
 - [2603.11983](../papers/2603.11983.md) (2026) [2] The Matter Radius of 132Sn and the CREX-PREX Dilemma
 - [2603.03849](../papers/2603.03849.md) (2026) [2] Nuclear matter properties and neutron star structures from an extended linear sigma model
 - [2602.22722](../papers/2602.22722.md) (2026) [2] CREX and PREX-II reconciled within energy-density functional theory
 - [2602.20436](../papers/2602.20436.md) (2026) [2] Probing Neutron Skins with KDAR Neutrinos: From Coherent to Diffractive Elastic Neutrino--Nucleus Scattering
 - [2602.19039](../papers/2602.19039.md) (2026) [2] Constraining the nuclear symmetry energy from electric dipole polarizability and neutron skin in $^{208}\mathrm{Pb}$ wit...
-- [2602.18683](../papers/2602.18683.md) (2026) [2] Nucleon Size Independence of Hadronic Nucleus-Nucleus Cross Sections
 - [2602.04794](../papers/2602.04794.md) (2026) [2] A Hierarchical Bayesian Analysis of Neutron-Skin Thicknesses and Implications for the Symmetry-Energy Slope
 - [2602.03323](../papers/2602.03323.md) (2026) [1] Neutron skin thickness and its volume and surface contributions
 - [2602.04079](../papers/2602.04079.md) (2026) [2] Disentangling baryon stopping and neutron skin effects in heavy-ion collisions
 - [2601.01049](../papers/2601.01049.md) (2026) [2] Neutron skins probed in proton knockout from neutron-rich nuclei
 - [2512.00114](../papers/2512.00114.md) (2025) [2] Characterizing the Neutron Skin of $^{48}$Ca Through Collective Flow at the CERN Large Hadron Collider
-- [2511.00646](../papers/2511.00646.md) (2025) [2] Implication of multimessenger observations on the relativistic mean-field equation of state of dense nuclear matter and ...
 - [2510.20166](../papers/2510.20166.md) (2025) [2] Probing Neutron Skin through Event-by-Event Pion Asymmetry in Heavy-ion collisions
 - [2510.20554](../papers/2510.20554.md) (2025) [2] Probing the Three-dimension Emission Source and Neutron Skin via $π$-$π$ Correlations in Heavy-Ion Collisions
 - [2510.07816](../papers/2510.07816.md) (2025) [2] Probing the Neutron Skin with Extreme Collision Geometries in Heavy-Ion Collisions
@@ -113,4 +114,3 @@ Active directions focus on resolving tensions between experimental results, such
 - [2204.09000](../papers/2204.09000.md) (2022) [1] Neutron star radii, deformabilities, and moments of inertia from experimental and ab initio theory constraints on the 20...
 - [2204.04485](../papers/2204.04485.md) (2022) [2] Isospin dependent properties of the isotopic chain of Scandium and Titanium nuclei within the relativistic mean-field fo...
 - [2203.09924](../papers/2203.09924.md) (2022) [1] Probing neutron-skin thickness with free spectator neutrons in ultracentral high-energy isobaric collisions
-- [2202.08705](../papers/2202.08705.md) (2022) [2] Effects of isoscalar- and isovector-scalar meson mixing on neutron star structure

@@ -12,15 +12,27 @@ The main approaches include chiral effective field theory, which provides a syst
 
 Open questions include the numerical equivalence of post and prior DWBA formulas, assessed in recent work on inclusive breakup. The convergence of chiral interactions in few-nucleon systems is actively investigated, as seen in studies using semilocal regularized potentials. The role of Coulomb interactions in three-nucleon breakup remains a challenge, addressed via screening and renormalization techniques. Finally, fixing two-nucleon weak-axial couplings from muon capture on deuteron is needed to reduce uncertainties in neutrino-deuteron breakup cross sections, highlighting the demand for precise experimental measurements.
 
-**Papers:** 377 (showing first 100 of 377)
+**Papers:** 396 (showing first 100 of 396)
 
+- [2611.41236](../papers/2611.41236.md) (2026) [3] New Insights into Indirect Studies of the $α(d,γ){}^{6}\mathrm{Li}$ Radiative Capture
+- [2611.26481](../papers/2611.26481.md) (2026) [1] Probing the structure of the two proton Borromean nucleus $^{17}\rm{Ne}$ through inclusive breakup data
+- [2610.32331](../papers/2610.32331.md) (2026) [3] Bayesian analysis of the Coulomb breakup of C19
+- [2610.31514](../papers/2610.31514.md) (2026) [2] Can Coulomb breakup of $N=Z$ clustered nuclei constrain capture cross sections? Analyzing the $α(d,γ){}^{6}\mathrm{Li}$ ...
+- [2609.39743](../papers/2609.39743.md) (2026) [1] Are breakup reactions sensitive to spectroscopic factors? (Spoiler alert: they ain't)
+- [2609.04758](../papers/2609.04758.md) (2026) [2] Rotational Feshbach resonances in the deformed halo nucleus $^{31}$Ne
+- [2609.02704](../papers/2609.02704.md) (2026) [3] Halo-EFT: an effective and efficient tool to study reactions with halo nuclei
+- [2608.28325](../papers/2608.28325.md) (2026) [3] Spin-State Teleportation and Tests of EPR Correlations Using 151 MeV Entangled Protons
+- [2608.12118](../papers/2608.12118.md) (2026) [3] Quasi-real photons as a probe of exotic nuclei
+- [2607.21730](../papers/2607.21730.md) (2026) [3] Deformation, halo, and bubble structure: A paradigm shift of exotic phenomena in light to medium mass nuclei
 - [2605.23541](../papers/2605.23541.md) (2026) [2] Coulomb bridge mechanism for peripheral polarization of weakly bound projectiles
+- [2605.22805](../papers/2605.22805.md) (2026) [1] Two bodies left behind
 - [2605.16890](../papers/2605.16890.md) (2026) [1] A self-consistent spectral framework for inclusive non-elastic breakup, with the Trojan Horse method as the sub-Coulomb ...
 - [2605.03342](../papers/2605.03342.md) (2026) [1] Inclusive breakup of three-body projectiles: A unified four-body framework for pair-detected and single-particle observa...
 - [2604.22537](../papers/2604.22537.md) (2026) [2] Fusion of light nuclei in a multicluster realization of the three-body problem
 - [2604.11226](../papers/2604.11226.md) (2026) [1] Inclusive breakup reactions with non-spectator fragments: Generalization of the IAV sum rules
 - [2603.10339](../papers/2603.10339.md) (2026) [3] Insensitivity of the Coulomb breakup of halo nuclei to spectroscopic factors
 - [2602.16674](../papers/2602.16674.md) (2026) [3] Comparison of Pauli projection and supersymetric transformation methods for three-body nuclear structure and reactions
+- [2602.15492](../papers/2602.15492.md) (2026) [2] Description of nucleon elastic scattering off $^6$Li with the four-body continuum-discretized coupled-channels method
 - [2601.08245](../papers/2601.08245.md) (2026) [3] Coherent Absorption Dynamics: The Dual Role of Off-Diagonal Couplings in Weakly Bound Nuclei
 - [2510.21102](../papers/2510.21102.md) (2025) [3] Paths to Superheavy Nuclei
 - [2510.15619](../papers/2510.15619.md) (2025) [1] Faddeev-type calculation of nonelastic breakup in deuteron-nucleus scattering
@@ -102,15 +114,3 @@ Open questions include the numerical equivalence of post and prior DWBA formulas
 - [2005.05605](../papers/2005.05605.md) (2020) [3] Systematic study on the role of various higher-order processes in the breakup of weakly-bound projectiles
 - [2004.14612](../papers/2004.14612.md) (2020) [3] Determining $B(E1)$ distributions of weakly bound nuclei from breakup cross sections using Continuum Discretized Coupled...
 - [2004.13588](../papers/2004.13588.md) (2020) [2] The Lagrange-mesh R-matrix method for inhomogenous equations
-- [2003.06175](../papers/2003.06175.md) (2020) [3] Uncertainty of three-nucleon continuum observables arising from uncertainties of two-nucleon potential parameters
-- [2003.05123](../papers/2003.05123.md) (2020) [3] Investigation of contributions of the $2_2^+$ resonance in $^6$He via analysis of $^6$He($p$, $p'$)
-- [2002.06087](../papers/2002.06087.md) (2020) [3] Three-nucleon force effects in inclusive spectra of the neutron-deuteron breakup reaction
-- [2001.09019](../papers/2001.09019.md) (2020) [3] Deuteron-induced reactions on manganese at low energies
-- [2001.07230](../papers/2001.07230.md) (2020) [3] Probing few-body nuclear dynamics via 3H and 3He (e,e'p)pn cross-section measurements
-- [1911.11446](../papers/1911.11446.md) (2019) [3] The eikonal model of reactions involving exotic nuclei; Roy Glauber's legacy in today's nuclear physics
-- [1911.11021](../papers/1911.11021.md) (2019) [3] Recent advances in the description of reactions involving exotic nuclei
-- [1911.08269](../papers/1911.08269.md) (2019) [2] Simplified dynamical eikonal approximation
-- [1911.01489](../papers/1911.01489.md) (2019) [2] Sensitivity of one-neutron knockout of halo nuclei to their nuclear structure
-- [1910.14094](../papers/1910.14094.md) (2019) [3] Indirect methods in nuclear astrophysics with relativistic radioactive beams
-- [1910.07925](../papers/1910.07925.md) (2019) [3] Quantum theory of complete and incomplete fusion in collisions of weakly bound nuclei
-- [1910.06625](../papers/1910.06625.md) (2019) [2] Unraveling the reaction mechanisms leading to partial fusion of weakly bound nuclei

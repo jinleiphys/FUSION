@@ -12,8 +12,83 @@ The primary approach to studying parity violation in QCD matter involves the Chi
 
 Open questions remain regarding the unambiguous isolation of the CME signal from background effects like charge conservation and cluster correlations. The possibility of spontaneous parity violation in hot QCD, as suggested by Pisarski et al., and the behavior of parity partners in chiral symmetry restoration, reviewed by Rapp et al., are active directions. Future experiments aim to refine these observables and extend measurements to new systems, while ab initio calculations, such as those by Hu et al., seek to link the neutron skin of \(^{208}\)Pb directly to nuclear forces.
 
-**Papers:** 2018 (showing first 100 of 2018)
+**Papers:** 2110 (showing first 100 of 2110)
 
+- [2611.40516](../papers/2611.40516.md) (2026) [2] Shell Evolution and Cross-Shell Correlations near $^{78}$Ni Revealed by the Spin and Electromagnetic Moments of $^{81}$Z...
+- [2611.41886](../papers/2611.41886.md) (2026) [2] How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?
+- [2612.00467](../papers/2612.00467.md) (2026) [2] Higher partial waves and the tensor force in two-nucleon scattering at a heavy SU(3) flavor-symmetric point
+- [2611.36510](../papers/2611.36510.md) (2026) [2] Quadratic response of the Wigner function at local thermodynamic equilibrium: spin polarization and pion spectra
+- [2611.29141](../papers/2611.29141.md) (2026) [2] Antinucleon--nucleon interaction at next-to-next-to-leading order in covariant chiral effective field theory
+- [2611.26404](../papers/2611.26404.md) (2026) [2] Interpretation follows computation for deformed atomic nuclei
+- [2611.26784](../papers/2611.26784.md) (2026) [1] Parity-violating optical rotation in the Th-229 nuclear clock transition
+- [2611.13408](../papers/2611.13408.md) (2026) [2] Coherent control of quadrupolar order in solid spin-1 systems:\ majorization bounds, orientation-indexed adiabatic inver...
+- [2611.11454](../papers/2611.11454.md) (2026) [1] Anomalous charge conjugation and parity in (2+1)-dimensional relativistic hydrodynamics
+- [2611.08163](../papers/2611.08163.md) (2026) [1] Chiral invariant mass and scale symmetry in dense matter from a dilaton compensated parity doublet model
+- [2611.03751](../papers/2611.03751.md) (2026) [2] Electroweak Constraints on Nuclear Neutron Distributions and the Low-Energy Weak Mixing Angle
+- [2611.00851](../papers/2611.00851.md) (2026) [1] Study of pion condensate in nuclear matter based on a Parity Doublet Model
+- [2610.39245](../papers/2610.39245.md) (2026) [1] Effects of the $a_0(980)$ Meson on Finite Nuclei in a Parity Doublet Model
+- [2610.37263](../papers/2610.37263.md) (2026) [2] On-shell reduction of spin-zero Duffin-Kemmer-Petiau covariants and implications for the relativistic impulse approximat...
+- [2610.31408](../papers/2610.31408.md) (2026) [2] Anisotropic spin hydrodynamics in a magnetized medium: entropy-current formulation and minimal linear modes
+- [2610.28202](../papers/2610.28202.md) (2026) [2] Reconciling anomalous quadrupole deformation in $^{200,202}$Hg with Coulomb excitation
+- [2610.21385](../papers/2610.21385.md) (2026) [2] Algebraic coefficients of fractional parentage for three particles in the oscillator Jacobi basis
+- [2610.16095](../papers/2610.16095.md) (2026) [2] Relativistic Covariance from Hamiltonian Hydrodynamics in the Chiral Limit
+- [2610.13449](../papers/2610.13449.md) (2026) [1] Constrained coupled-cluster computations yield negative-parity rotational bands
+- [2610.09862](../papers/2610.09862.md) (2026) [2] Tensor-structure sum rules for spin-1 targets at all $Q^2$
+- [2610.08294](../papers/2610.08294.md) (2026) [1] Probing alternating-parity bands in even-even nuclei within an axial quadrupole-octupole-hexadecapole collective model
+- [2610.07263](../papers/2610.07263.md) (2026) [2] Gravitational-Wave Propagation in Quadratic Einstein--Cartan--Dirac Gravity: A Conditional Tensor-Sector Analysis
+- [2610.03018](../papers/2610.03018.md) (2026) [1] Energy-Resolved Spin and Parity Distributions of Fission Fragments
+- [2610.01396](../papers/2610.01396.md) (2026) [2] Gravitational D-form factors of the nucleon and pion with mixing between two-quark and four-quark states
+- [2609.32624](../papers/2609.32624.md) (2026) [2] Landscape of pentaquark bound states with neural-network Variational Monte Carlo
+- [2609.28861](../papers/2609.28861.md) (2026) [2] Electromagnetic properties in $^{160-170}$Dy nuclei: A microscopic description by the pseudo-SU(3) shell model
+- [2609.28763](../papers/2609.28763.md) (2026) [2] Microscopic study of low-lying energy levels and electromagnetic properties in even-even $^{168-178}$Yb nuclei
+- [2609.24536](../papers/2609.24536.md) (2026) [2] Spectroscopic parameters of $B_c$ meson
+- [2609.23300](../papers/2609.23300.md) (2026) [2] Exploring interference between $P_{c \bar c}$ resonances and background in the pion-induced reaction
+- [2609.38200](../papers/2609.38200.md) (2026) [2] $β$-Oslo and Shape analyses with unresolved parent-state mixtures
+- [2609.22450](../papers/2609.22450.md) (2026) [2] Evidence for a Continuous Hadron--Quark Transition in Cold Dense Matter
+- [2609.16529](../papers/2609.16529.md) (2026) [2] Dark Matter Inelastic Scattering with Nuclei for Direct Detection
+- [2609.16615](../papers/2609.16615.md) (2026) [2] Revisiting nuclear chirality in $^{128}$Cs with relativistic configuration-interaction density functional theory
+- [2609.17328](../papers/2609.17328.md) (2026) [2] Imprints of the nuclear liquid-gas phase transition on net-baryon number fluctuations
+- [2609.15181](../papers/2609.15181.md) (2026) [1] The $γZ$-box correction and its impact on parity-violating deep-inelastic scattering
+- [2609.15856](../papers/2609.15856.md) (2026) [2] Neutron Skin Effects on Particle Emission in Heavy-Ion Collisions: A Topic Review with Astrophysical and Nuclear Structu...
+- [2609.13782](../papers/2609.13782.md) (2026) [2] Nuclear mass prediction using bidirectional recurrent neural networks with isotopic and isotonic chain correlations
+- [2609.13913](../papers/2609.13913.md) (2026) [2] Low-energy collective structure of $^{92,94}$Zr and $^{94}$Mo from ($e,e^{\prime}$) and ($p,p^{\prime}$) scattering II. ...
+- [2609.11026](../papers/2609.11026.md) (2026) [1] Properties of the positive and negative parity charm-strange and bottom-strange mesons $D_s$, $D_s^*$, $D_{s0}^*$, $D_{s...
+- [2609.12182](../papers/2609.12182.md) (2026) [2] Radiative corrections to weak interaction processes
+- [2609.07190](../papers/2609.07190.md) (2026) [2] Chiral Doubling, Renormalization Group Fixed Points, and Dense Matter Equations of State
+- [2609.07799](../papers/2609.07799.md) (2026) [2] Precision $β$-delayed charged-particle emission spectroscopy at FRIB: Proof of principle with the $β$-decay of $^{25}\ma...
+- [2608.30492](../papers/2608.30492.md) (2026) [2] Polarized jet anisotropy at the Electron-Ion Collider
+- [2608.30936](../papers/2608.30936.md) (2026) [2] Effects of isospin imbalance on the chiral phase transition within a Chiral Dual Partner Model
+- [2608.27193](../papers/2608.27193.md) (2026) [2] Scale Invariance and Compact Star Matter
+- [2608.23514](../papers/2608.23514.md) (2026) [2] Core Breaking at Low Spin in $^{68}$Zn from Nuclear Resonance Fluorescence
+- [2608.20945](../papers/2608.20945.md) (2026) [2] Fresh Look at Polarized Deuterons at the Nuclotron/NICA \& HIAF and Beyond
+- [2608.21459](../papers/2608.21459.md) (2026) [2] A Hydrogen-Like Model for Pion and Kaon Masses Based on Dirac Quark-Hamiltonians and Numerical Methods
+- [2608.18219](../papers/2608.18219.md) (2026) [2] Probing the electroweak structure of nuclei with rare atoms and molecules
+- [2608.16830](../papers/2608.16830.md) (2026) [2] Implementation of the Moments Method in TALYS: Sensitivity of $^{56,57}$Fe$(n,γ)$ observables to shell model nuclear lev...
+- [2608.15759](../papers/2608.15759.md) (2026) [2] Renormalization Group Analysis of Pairing Instabilities in Nuclear Fermi Liquids
+- [2609.26248](../papers/2609.26248.md) (2026) [2] A novel projected shell model method for nuclear level density
+- [2608.11347](../papers/2608.11347.md) (2026) [2] Nuclear level density studied in odd-mass nuclei in the framework of the projected shell model
+- [2608.11374](../papers/2608.11374.md) (2026) [2] Projected shell model description of nuclear level density: Collective, pair-breaking, and multiquasiparticle regimes in...
+- [2608.09386](../papers/2608.09386.md) (2026) [1] Long-lived opposite-parity states and the onset of octupole collectivity in atomic nuclei
+- [2608.07268](../papers/2608.07268.md) (2026) [2] Chiral Doubling of Heavy-Light Hadrons and the New Beauty--Strange $B_{s0}^*(5700)^0$ Candidate
+- [2608.05708](../papers/2608.05708.md) (2026) [2] Three-baryon femtoscopy as an effective 3$\rightarrow$3 scattering experiment
+- [2608.01237](../papers/2608.01237.md) (2026) [2] A femtoscopic tale of two $C$-parities: the $Z_c(3900)$ and the isovector partner of the $X(3872)$
+- [2607.27921](../papers/2607.27921.md) (2026) [2] Configuration crossing, shape evolution, and odd-proton polarization in yttrium isotopes
+- [2607.26546](../papers/2607.26546.md) (2026) [2] Intruder-driven mirror energy differences between $^{29}$Cl and $^{29}$Mg studied with antisymmetrized molecular dynamic...
+- [2607.26958](../papers/2607.26958.md) (2026) [2] Spectroscopic basis for short-range three-nucleon forces
+- [2607.25178](../papers/2607.25178.md) (2026) [1] A quark-diquark model for parity doublet structure of baryons
+- [2607.25747](../papers/2607.25747.md) (2026) [1] Heavy and heavy-light mesons with arbitrary spin and parity in the Covariant Spectator Theory
+- [2607.24156](../papers/2607.24156.md) (2026) [1] Microscopic Spin-Parity Distributions of Fission Fragments
+- [2607.17156](../papers/2607.17156.md) (2026) [2] Kaon-induced $ϕΣ$ production off the proton
+- [2606.31040](../papers/2606.31040.md) (2026) [2] FRG analysis of dense two-color QCD within the linear sigma model
+- [2606.31162](../papers/2606.31162.md) (2026) [2] Symmetry energy of baryon- and neutron-rich nuclear matter
+- [2606.29944](../papers/2606.29944.md) (2026) [2] Soft-Radiation-Induced Decoherence of Heavy-Quark Spin Entanglement at the Electron-Ion Collider
+- [2606.30174](../papers/2606.30174.md) (2026) [2] Interplay of quadrupole and octupole degrees of freedom in the Gd isotopes
+- [2606.28950](../papers/2606.28950.md) (2026) [2] Dineutron clusters
+- [2606.28496](../papers/2606.28496.md) (2026) [2] Polarization interference in exclusive $V+$jets at all orders in $α_s$
+- [2606.25019](../papers/2606.25019.md) (2026) [1] Ab initio calculations of parity-violating electron scattering off $^{48}$Ca and $^{208}$Pb
+- [2606.25093](../papers/2606.25093.md) (2026) [2] Low lying excitations in $^{150}$Pm
+- [2606.21269](../papers/2606.21269.md) (2026) [2] Evidence of the Excited X(5)-like Critical-Point Symmetry Structures in 152Sm
+- [2606.21547](../papers/2606.21547.md) (2026) [2] A short-range effective theory for single-neutron halo nuclei with a deformed core
 - [2606.18165](../papers/2606.18165.md) (2026) [2] Observation of a dominant $\boldsymbol{0f_{7/2}}$ neutron configuration in the $\boldsymbol{^{32}}$Si $\boldsymbol{J^π=5...
 - [2606.11143](../papers/2606.11143.md) (2026) [2] Hindered $ΔK=1$ Dipole Strength in octupole bands in $N=90$ $^{154}$Gd from Lifetime Measurements with $γ-γ$ fast timing...
 - [2606.06263](../papers/2606.06263.md) (2026) [2] Spin-orbit correlation of quarks within quarkonium
@@ -39,78 +114,3 @@ Open questions remain regarding the unambiguous isolation of the CME signal from
 - [2603.27657](../papers/2603.27657.md) (2026) [2] Magnetic moments of open bottom--charm molecular pentaquark octets
 - [2603.22581](../papers/2603.22581.md) (2026) [1] Electroweak Radiative Corrections to Parity-Violating Electron-Nucleus Scattering
 - [2603.11983](../papers/2603.11983.md) (2026) [2] The Matter Radius of 132Sn and the CREX-PREX Dilemma
-- [2603.09747](../papers/2603.09747.md) (2026) [2] Architecture as physical prior: cooperative neural network for nuclear masses
-- [2603.06978](../papers/2603.06978.md) (2026) [2] Ab initio study of the halo structure in $^{11}$Be
-- [2603.06789](../papers/2603.06789.md) (2026) [1] Enhanced Neutrino Cooling from Parity-Doubled Nucleons in Neutron Star Cooling Simulations
-- [2603.02979](../papers/2603.02979.md) (2026) [2] Scattering and Femtoscopic Correlation Functions of the $Σ_c^{++}π^{+}$, $Σ_c^{0}π^{-}$ and $Σ_b^{+}π^{+}$ Systems
-- [2603.03044](../papers/2603.03044.md) (2026) [2] Effects of isovector spin-orbit interaction on the charge-weak form factor difference in $^{48}$Ca, $^{208}$Pb, $^{90}$Z...
-- [2603.00274](../papers/2603.00274.md) (2026) [2] Spin-2 Mesons in a Relativistic Hartree Description of Nuclei
-- [2602.21705](../papers/2602.21705.md) (2026) [2] Phase diagram of the single-flavor Gross--Neveu--Wilson model from the Grassmann corner transfer matrix renormalization ...
-- [2602.20436](../papers/2602.20436.md) (2026) [2] Probing Neutron Skins with KDAR Neutrinos: From Coherent to Diffractive Elastic Neutrino--Nucleus Scattering
-- [2602.17611](../papers/2602.17611.md) (2026) [2] Evidence for Multimodal Superfluidity of Neutrons
-- [2602.12503](../papers/2602.12503.md) (2026) [2] Chiral symmetry restoration and hyperon suppression in neutron stars
-- [2602.01759](../papers/2602.01759.md) (2026) [2] Fully strange tetra- and penta-quarks in a chiral quark model
-- [2602.02429](../papers/2602.02429.md) (2026) [2] Radiative decay and electromagnetic moments in $^{229}$Th determined within nuclear DFT
-- [2601.22234](../papers/2601.22234.md) (2026) [2] Low-energy 17O(n,g)18O reaction within the microscopic potential model and its role for the weak r-process
-- [2601.20329](../papers/2601.20329.md) (2026) [1] From first to second minimum: Parity-dependent level densities in $^{240,242}$Pu
-- [2601.13819](../papers/2601.13819.md) (2026) [2] $\mathbf{γZ}$ Box at Low Energy
-- [2601.09424](../papers/2601.09424.md) (2026) [2] Shell and cluster structures in $^{20}$Ne in the variation of multiple bases of the antisymmetrized molecular dynamics
-- [2601.06582](../papers/2601.06582.md) (2026) [2] Lattice QCD determination of the $γZ$ box contribution to the proton weak charge
-- [2601.03692](../papers/2601.03692.md) (2026) [2] Role of $Σ(1660)$ in the $K^- p \toπ^0π^0Σ^0$ reaction
-- [2601.03804](../papers/2601.03804.md) (2026) [2] Improved microscopic nuclear level densities within the triaxial Hartree-Fock-Bogoliubov plus combinatorial method
-- [2601.04346](../papers/2601.04346.md) (2026) [2] Experimental study of $^{53}$Cr via the $(d,pγ)$ reaction
-- [2601.01615](../papers/2601.01615.md) (2026) [1] Comment on QED Corrections to the Parity Violating Asymmetry in High-Energy Electron-Nucleus Scattering
-- [2512.22057](../papers/2512.22057.md) (2025) [2] Unified Royer law revision for alpha-decay half-lives: shell corrections, pairing,and orbital-angular-momentum
-- [2512.20258](../papers/2512.20258.md) (2025) [2] Proton-neutron correlations in baryon-number fluctuations near the liquid-gas transition
-- [2512.18074](../papers/2512.18074.md) (2025) [2] Octupole deformation in quasiparticle states of odd-mass and odd-odd nuclei
-- [2512.16773](../papers/2512.16773.md) (2025) [2] Comparing invariant-mass spectroscopy of 8B with ab initio predictions
-- [2512.15865](../papers/2512.15865.md) (2025) [2] Weak Charge Form Factor Determination at the Electron-Ion Collider
-- [2512.13824](../papers/2512.13824.md) (2025) [2] Generalized relativistic second order magnetohydrodynamics: A correlation function approach using Zubarev's nonequilibri...
-- [2512.07172](../papers/2512.07172.md) (2025) [1] Chiral, parity-doublet, effective-Lagrangian mean-field theories for nuclear and astrophysical phenomenology
-- [2512.03776](../papers/2512.03776.md) (2025) [2] Impact of octupole deformation on the nuclear electromagnetic response
-- [2512.03894](../papers/2512.03894.md) (2025) [1] Kinetic Mixing and Axial Charges in the Parity-Doublet Model
-- [2512.01192](../papers/2512.01192.md) (2025) [1] Linear realization of SU(3) parity doublet model for octet baryons with bad diquark
-- [2512.01468](../papers/2512.01468.md) (2025) [1] Probing the three-body force in hadronic systems with specific charge parity
-- [2511.21141](../papers/2511.21141.md) (2025) [2] A Bottom-Up EFT Approach To Superdense Baryonic Matter
-- [2511.15385](../papers/2511.15385.md) (2025) [2] Resolving the PREX-CREX puzzle in covariant density functional theory
-- [2511.14674](../papers/2511.14674.md) (2025) [2] Deviations from the Isobaric Multiplet Mass Equation due to threshold states
-- [2511.10955](../papers/2511.10955.md) (2025) [2] Constraining Neutron Capture Cross Sections for $^{88}\mathrm{Y}$ with Gamma-ray Strength Function in $(p,p^\primeγ)$ Su...
-- [2511.10145](../papers/2511.10145.md) (2025) [2] Possible $K \bar{K}^*$ and $D \bar{D}^*$ resonances by solving Schrödinger equation
-- [2511.09739](../papers/2511.09739.md) (2025) [2] CP violation
-- [2511.07226](../papers/2511.07226.md) (2025) [1] Renormalization-Group Invariant Parity-Doublet Model for Nuclear and Neutron-Star Matter
-- [2510.27125](../papers/2510.27125.md) (2025) [2] First evidence for the J$>$1 components of the pygmy dipole resonance in neutron-rich nuclei
-- [2510.24894](../papers/2510.24894.md) (2025) [2] Isotensor $πππ$ scattering with a $ρ$ resonant subsystem from QCD
-- [2510.23779](../papers/2510.23779.md) (2025) [2] Microscopic study of the low-energy enhancement in the gamma-decay strength of \(^{50}\)V
-- [2510.14933](../papers/2510.14933.md) (2025) [2] Nucleon Electric Dipole Moments in Paramagnetic Molecules through Effective Field Theory
-- [2509.20468](../papers/2509.20468.md) (2025) [2] Roles of $U(1)$ axial anomaly effects in cold and dense two-color QCD with $2+2$ flavors
-- [2509.15897](../papers/2509.15897.md) (2025) [2] Effects of energy levels on the double-differential cross sections of outgoing charged particles for the n+19F reaction ...
-- [2509.13630](../papers/2509.13630.md) (2025) [2] $Δ(1232)$ production in the $γp \to ϕπp$ reaction
-- [2509.04854](../papers/2509.04854.md) (2025) [2] Dissipative contributions to spin polarization
-- [2509.03008](../papers/2509.03008.md) (2025) [2] Origin of nucleon mass in the light of PSR J0614-3329 with quark-hadron crossover
-- [2509.03138](../papers/2509.03138.md) (2025) [2] Suppression of dynamical momentum-space shell by chiral symmetry
-- [2508.18686](../papers/2508.18686.md) (2025) [2] A New Evidence of Interplay Between Tetrahedral and Octahedral Symmetries and Symmetry Breaking: Exotic Rotational Bands...
-- [2508.11937](../papers/2508.11937.md) (2025) [2] Cluster-breaking and reconfiguration effects in $_Λ^{12}\rm{B}$ hypernucleus
-- [2508.11251](../papers/2508.11251.md) (2025) [2] Low-lying level structures in $^{162}$Lu
-- [2508.00243](../papers/2508.00243.md) (2025) [2] Implication of neutron star observations to the origin of nucleon mass
-- [2507.23282](../papers/2507.23282.md) (2025) [2] Mapped $spdf$ interacting boson model for quadrupole-octupole collective states in nuclei
-- [2507.21498](../papers/2507.21498.md) (2025) [2] Heavy flavored hydrogen molecule systems
-- [2507.21806](../papers/2507.21806.md) (2025) [2] Shape evolution in neutron-rich odd-even $^{105-109}$Nb isotopes
-- [2507.19811](../papers/2507.19811.md) (2025) [2] Nuclear Schiff moment of fluorine isotope $^{19}$F
-- [2507.15380](../papers/2507.15380.md) (2025) [1] Radiative corrections to the parity-violating spin asymmetry
-- [2507.13728](../papers/2507.13728.md) (2025) [2] Triply heavy tetraquarks $\bar{b}c\bar{q}c$ and $\bar{c}b\bar{q}b$ in a constituent quark model
-- [2507.10505](../papers/2507.10505.md) (2025) [1] Signatures of Odd-Parity $s$-wave $Ξ^*$ States in Femtoscopic Correlation Functions
-- [2507.10660](../papers/2507.10660.md) (2025) [1] Lattice QCD Study of Positive Parity Dibaryons with Maximal Charm and Strangeness
-- [2507.08466](../papers/2507.08466.md) (2025) [2] Spectroscopic and femtoscopic insights into vector-baryon interactions in the strangeness $-1$ sector
-- [2507.05224](../papers/2507.05224.md) (2025) [2] Laser spectroscopy and CP-violation sensitivity of actinium monofluoride
-- [2507.01369](../papers/2507.01369.md) (2025) [2] Effects of beyond-mean-field correlations on nuclear Schiff moments
-- [2506.18964](../papers/2506.18964.md) (2025) [2] Novel Phases of a Baryon-Dense QCD-like Theory
-- [2506.16684](../papers/2506.16684.md) (2025) [1] Chiral Invariant Mass Constraints from HESS J1731 347 in an Extended Parity Doublet Model with Isovector Scalar Meson
-- [2506.07764](../papers/2506.07764.md) (2025) [2] Level order of quark systems: The puzzle of the Roper resonance, and related questions
-- [2505.24674](../papers/2505.24674.md) (2025) [2] Review on recent progress in the study of the $N^*(920)$ subthreshold singularity and the $σ/f_0(500)$ meson
-- [2505.21970](../papers/2505.21970.md) (2025) [2] Constraints on the strength of first-order phase transition and its relation to nucleon mass
-- [2505.10237](../papers/2505.10237.md) (2025) [2] Competition between the neutron-proton pair break-ups delineating the level structure of 202Po
-- [2505.06844](../papers/2505.06844.md) (2025) [2] Continuum Lambda spectra for a 6Li_Lambda hypernucleus in the 6Li(K-, pi-) reaction
-- [2505.05230](../papers/2505.05230.md) (2025) [2] Theoretical characterisation of the barium II and radium II ions
-- [2505.04191](../papers/2505.04191.md) (2025) [2] Heisenberg Uncertainty Inequality and Breaking of Isospin Symmetry in Atomic Nuclei
-- [2505.02067](../papers/2505.02067.md) (2025) [2] Tilted-axis-cranking covariant density functional theory for the high-spin spectroscopy in $^{69}$Ga
-- [2504.20604](../papers/2504.20604.md) (2025) [2] Investigation of the properties of $1^-_1$ excited states of even-even nuclei

@@ -14,8 +14,9 @@ The main approaches include effective field theory and the stochastic variationa
 
 Open questions and active directions include the role of an intrinsic four-body scale in universal few-boson systems, which is debated in the context of effective field theory, and the need for a four-body force at next-to-leading order to renormalize binding energies. The anomaly in the oxygen isotope neutron drip-line is explained by three-nucleon forces established in few-body systems, while violations of discrete space-time symmetries in chiral effective field theory are being explored for parity-violating and time-reversal-violating interactions. The construction of low-momentum effective theories for nucleons aims to systematically treat relativistic effects and effective chiral few-nucleon forces.
 
-**Papers:** 141 (showing first 100 of 141)
+**Papers:** 142 (showing first 100 of 142)
 
+- [2610.02745](../papers/2610.02745.md) (2026) [2] AI-Assisted GPU optimization of the Stochastic Variational Method for Few-Body Boson System
 - [2604.25792](../papers/2604.25792.md) (2026) [1] Exact emulation of few-body systems at low cost
 - [2604.13430](../papers/2604.13430.md) (2026) [2] Quantum computing for effective nuclear lattice model
 - [2604.06139](../papers/2604.06139.md) (2026) [2] Uncertainty quantified three-body model applied to the two-neutron halo $^{22}$C
@@ -115,4 +116,3 @@ Open questions and active directions include the role of an intrinsic four-body 
 - [chao-dyn/9701008](../papers/chao-dyn_9701008.md) (0000) [1] chao-dyn/9701008
 - [cond-mat/0308481](../papers/cond-mat_0308481.md) (0000) [2] cond-mat/0308481
 - [cond-mat/0410049](../papers/cond-mat_0410049.md) (0000) [2] cond-mat/0410049
-- [cond-mat/0410417](../papers/cond-mat_0410417.md) (0000) [1] cond-mat/0410417

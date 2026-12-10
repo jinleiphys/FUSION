@@ -12,8 +12,9 @@ The main approaches include relativistic mean field (RMF) theory, which is exten
 
 Open questions visible in recent papers include the precise role of the delta-meson in modifying the symmetry energy and the need for stronger rho-meson couplings to fit empirical values. The transition to uniform nuclear matter at densities just below saturation remains an active direction, with comprehensive microscopic studies needed for finite temperature and high neutron fraction. Holographic approaches also face the challenge of accurately reproducing the softness of real-world nuclear matter at saturation density.
 
-**Papers:** 8
+**Papers:** 9
 
+- [2607.08850](../papers/2607.08850.md) (2026) [1] Magnetised Dense Nuclear Matter in Neutron Stars: A Relativistic Mean-Field Study of the Equation of State
 - [2510.12352](../papers/2510.12352.md) (2025) [2] The probe limit in MHD and its implications for magnetic transport
 - [2509.02216](../papers/2509.02216.md) (2025) [2] Softening holographic nuclear matter
 - [2305.16058](../papers/2305.16058.md) (2023) [2] Equation of state of nuclear matter and neutron stars: Quark mean-field model versus relativistic mean-field model

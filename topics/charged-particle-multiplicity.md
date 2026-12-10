@@ -14,8 +14,20 @@ The main approaches to studying multiplicity are diverse. Early work at RHIC ext
 
 Active directions focus on using multiplicity as a differential probe. The correlation between elliptic flow and mean transverse momentum at fixed multiplicity is predicted to reveal the origin of momentum anisotropies in small systems (Schenke et al.). The rise of mean transverse momentum with multiplicity in ultracentral collisions is proposed as a direct measure of the QGP speed of sound (Gardim et al.). Furthermore, the extraction of linear and mode-coupled anisotropic flow coefficients shows a common acoustic scaling pattern, enabling a precision extraction of the specific shear viscosity (Qian et al.).
 
-**Papers:** 141 (showing first 100 of 141)
+**Papers:** 154 (showing first 100 of 154)
 
+- [2611.32516](../papers/2611.32516.md) (2026) [2] Softer charged-hadron spectra in Ne+Ne than in O+O collisions at the same multiplicity at $\sqrt{s_{\rm NN}} = 5.36$ TeV
+- [2610.41607](../papers/2610.41607.md) (2026) [2] Characterizing $\pT$-differential Radial-Flow Fluctuations in Au+Au Collisions at FAIR with a Multi-Phase Transport Mode...
+- [2610.36846](../papers/2610.36846.md) (2026) [2] Extracting the QCD speed of sound in the presence of quantum fluctuations
+- [2610.36922](../papers/2610.36922.md) (2026) [2] Improved nonflow control for multiparticle correlators and system-size-dependent evolution from OO to Pb--Pb collisions ...
+- [2610.13828](../papers/2610.13828.md) (2026) [2] Final-state centrality in relativistic heavy-ion simulations from neural networks
+- [2609.14000](../papers/2609.14000.md) (2026) [2] Near-thermal state and thermodynamic response of a QCD system in ultra-central heavy-ion collisions
+- [2609.11526](../papers/2609.11526.md) (2026) [2] Study of the multiplicity dependence of non-flow correlations in pp collisions at $\sqrt{s}=200$ GeV using PYTHIA
+- [2608.14045](../papers/2608.14045.md) (2026) [1] Bayesian inference of event-by-event collision geometry from charged-particle multiplicity in heavy-ion collisions
+- [2608.10578](../papers/2608.10578.md) (2026) [2] Scaling of soft QGP signatures in relativistic lead, xenon and oxygen collisions in EPOS4
+- [2608.10717](../papers/2608.10717.md) (2026) [2] Evolution of the underlying event and non-extensive thermodynamics in pp collisions from RHIC to LHC energies
+- [2608.06444](../papers/2608.06444.md) (2026) [2] Reconstructability and directed flow of short-lived resonances in Au+Au collisions at 19.6 and 200 GeV
+- [2607.02042](../papers/2607.02042.md) (2026) [2] Probing hot QCD medium with heavy quarkonium in small and large collision systems
 - [2604.05307](../papers/2604.05307.md) (2026) [2] Equilibrated fraction of QCD matter in high-energy oxygen--oxygen collisions
 - [2603.13203](../papers/2603.13203.md) (2026) [2] $π$, K, and p production in high-multiplicity pp collisions at $\sqrt{s} = 13$ TeV
 - [2603.13217](../papers/2603.13217.md) (2026) [2] Measurement of correlations between elliptic flow and mean transverse momentum in pp, p-Pb, and Pb-Pb collisions at the ...
@@ -104,15 +116,3 @@ Active directions focus on using multiplicity as a differential probe. The corre
 - [1702.06885](../papers/1702.06885.md) (2017) [2] Multiplicity Dependence of Non-extensive Parameters for Strange and Multi-Strange Particles in Proton-Proton Collisions ...
 - [1610.02419](../papers/1610.02419.md) (2016) [1] Charged-particle multiplicity and transverse-energy distribution using the Weibull-Glauber approach in heavy-ion collisi...
 - [1609.08609](../papers/1609.08609.md) (2016) [2] Comprehending particle production at RHIC and LHC energies using global measurements
-- [1609.06496](../papers/1609.06496.md) (2016) [2] Initial Temperature and Extent of Chemical Equilibration of Partons in Relativistic Collision of Heavy Nuclei
-- [1608.04784](../papers/1608.04784.md) (2016) [2] Revealing the source of the radial flow patterns in proton--proton collisions using hard probes
-- [1605.06012](../papers/1605.06012.md) (2016) [2] Multiplicity density at mid-rapidity in $AA$ collisions: effect of meson cloud
-- [1602.03414](../papers/1602.03414.md) (2016) [2] Charm production in high multiplicity pp events
-- [1502.00537](../papers/1502.00537.md) (2015) [2] Event-by-event mean p_T fluctuations in pp and Pb-Pb collisions at the LHC
-- [1501.03381](../papers/1501.03381.md) (2015) [2] Open charm production in high multiplicity proton-proton events at the LHC
-- [1407.6687](../papers/1407.6687.md) (2014) [2] Geometrical Scaling and the Dependence of the Average Transverse Momentum on the Multiplicity and Energy for the ALICE E...
-- [1402.6813](../papers/1402.6813.md) (2014) [2] Indication of transverse radial flow in high-multiplicity proton-proton collisions at the Large Hadron Collider
-- [1401.4409](../papers/1401.4409.md) (2014) [2] p-Pb collisions at 5.02 TeV in the Parton-Hadron-String-Dynamics transport approach
-- [1308.4736](../papers/1308.4736.md) (2013) [2] Comparison of the Color Glass Condensate to multiplicity dependence of the average transverse momentum in p+p, p+Pb and ...
-- [1304.2969](../papers/1304.2969.md) (2013) [2] Selected Experimental Results from Heavy Ion Collisions at LHC
-- [1303.0675](../papers/1303.0675.md) (2013) [2] Characterizing quark gluon plasma by thermal photons and lepton pairs

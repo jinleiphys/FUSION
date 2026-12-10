@@ -12,8 +12,51 @@ The main approaches to studying GPDs include lattice QCD calculations and large-
 
 Active directions visible in recent papers include the extraction of GPDs from exclusive meson electroproduction at high photon virtualities, as described in "Studies of Nucleon Resonance Structure in Exclusive Meson Electroproduction," which aims to probe excited nucleon structures at distance scales where effective degrees of freedom transition to quark-gluon dynamics. The "TMD Handbook" highlights the complementary role of transverse-momentum-dependent distributions in describing the internal momentum and spin structure of hadrons. Open questions remain regarding the decomposition of total angular momentum into spin and orbital contributions for gluons, a controversy discussed in "The angular momentum controversy," and the precise extraction of nucleon form factors with two-photon exchange corrections, as addressed in "Global analysis of proton elastic form factor data with two-photon exchange corrections."
 
-**Papers:** 658 (showing first 100 of 658)
+**Papers:** 702 (showing first 100 of 702)
 
+- [2612.07954](../papers/2612.07954.md) (2026) [3] Transverse momentum dependent distributions: phenomenology
+- [2612.04241](../papers/2612.04241.md) (2026) [2] Viscosity, entanglement and parton distributions
+- [2612.00206](../papers/2612.00206.md) (2026) [2] Quantifying the Shadow Ambiguity in Deeply Virtual Compton Scattering
+- [2611.37868](../papers/2611.37868.md) (2026) [1] Bayesian reconstruction of pixelated generalized parton distributions
+- [2611.36693](../papers/2611.36693.md) (2026) [2] Probing nuclear D-term in deeply virtual Compton scattering
+- [2611.31454](../papers/2611.31454.md) (2026) [3] Gluon GPDs from hard-exclusive electroproduction of heavy quarkonium at NLO
+- [2611.18386](../papers/2611.18386.md) (2026) [3] On the origin and geometry of anomaly-related poles in Double Deeply Virtual Compton Scattering
+- [2611.09297](../papers/2611.09297.md) (2026) [3] Collins-Soper kernel at large $b$ from Chiral Perturbation Theory
+- [2611.07869](../papers/2611.07869.md) (2026) [1] Generalized parton distributions of the nucleon in the chiral quark soliton model II: Chiral anomaly mediation in the po...
+- [2611.05635](../papers/2611.05635.md) (2026) [1] Proton generalized parton distributions from electromagnetic form factors: A theoretically constrained phenomenological ...
+- [2610.39128](../papers/2610.39128.md) (2026) [3] Proton GTMDs and Wigner Distributions in the Chiral Quark Soliton Model: Orbital Angular Momentum and Spin-Orbit Correla...
+- [2610.32741](../papers/2610.32741.md) (2026) [2] Timelike Compton scattering on a deuteron target
+- [2610.26004](../papers/2610.26004.md) (2026) [3] Transverse momentum dependent parton distributions at small $x$
+- [2610.17624](../papers/2610.17624.md) (2026) [3] Octupole parton structure of spin-3/2 targets
+- [2609.37354](../papers/2609.37354.md) (2026) [1] Generalized parton distributions of the nucleon in the chiral quark soliton model: Sum over all quark states at nonzero ...
+- [2609.32800](../papers/2609.32800.md) (2026) [3] Quantum tomography at the Electron-Ion Collider
+- [2609.25780](../papers/2609.25780.md) (2026) [3] Impact parameter and transverse charge densities of the pion and kaon
+- [2609.22405](../papers/2609.22405.md) (2026) [3] Coherent deeply virtual Compton scattering on helium-4 beyond the leading twist approximation
+- [2609.19544](../papers/2609.19544.md) (2026) [1] Generalized parton distributions: Theory meets experiment
+- [2609.19620](../papers/2609.19620.md) (2026) [3] Higher twists in QCD
+- [2609.20545](../papers/2609.20545.md) (2026) [2] Computability of GPDs near $x=\pmξ$ in Lattice QCD
+- [2609.17974](../papers/2609.17974.md) (2026) [3] Internal structure of exotic hadron candidate $f_0$(980) by using fragmentation functions
+- [2609.16892](../papers/2609.16892.md) (2026) [2] Double parton scattering off nuclei and the double-EMC effect
+- [2608.26207](../papers/2608.26207.md) (2026) [3] Frontier Questions and Emerging Directions in Nuclear Science and Technology
+- [2608.24708](../papers/2608.24708.md) (2026) [2] Resummed Power Corrections in Nuclear DVCS
+- [2608.23737](../papers/2608.23737.md) (2026) [3] Femtoscale imaging of the proton with Ioffe-time distributions
+- [2608.19867](../papers/2608.19867.md) (2026) [1] Skewness dependence of the pion and kaon generalized parton distributions
+- [2608.18030](../papers/2608.18030.md) (2026) [3] Three-qubit entanglement in the Bethe-Heitler process
+- [2608.11712](../papers/2608.11712.md) (2026) [3] Physics of the Electron-Ion Collider in China
+- [2608.05330](../papers/2608.05330.md) (2026) [3] Photon-nucleon entanglement in Compton scattering at low and high energies
+- [2608.04259](../papers/2608.04259.md) (2026) [3] Direct versus resolved photons in DPS in photoproduction on proton and nuclei
+- [2607.25099](../papers/2607.25099.md) (2026) [3] Spin resummation of heavy quarkonium photoproduction: from the gluonic gravitational form factors to the holographic pom...
+- [2607.24864](../papers/2607.24864.md) (2026) [1] Form-Factor-Constrained Non-Factorized Transition-GPD Tomography of $N\toΔ(1232)$ Multipole Structure
+- [2607.18535](../papers/2607.18535.md) (2026) [3] Ultra-peripheral Collisions
+- [2607.14986](../papers/2607.14986.md) (2026) [3] Relativistic corrections and high-energy resummation for exclusive heavy quarkonium photoproduction
+- [2607.15214](../papers/2607.15214.md) (2026) [2] Next-to-next-to-leading order QCD corrections to pion (kaon)-induced exclusive Drell-Yan process
+- [2607.04482](../papers/2607.04482.md) (2026) [2] Exclusive Quark and Gluon Dijet Production as Probes of GPDs at Collider Energies
+- [2607.03123](../papers/2607.03123.md) (2026) [3] Polarized Nucleon as a Topological Dipole
+- [2607.02302](../papers/2607.02302.md) (2026) [2] A Maximum-Entropy Method for Zero-Skewness Valence GPDs Constrained by Nucleon Electromagnetic Form Factors
+- [2606.22602](../papers/2606.22602.md) (2026) [1] Quantum Simulation of Generalized Parton Distributions in the Schwinger Model
+- [2606.20998](../papers/2606.20998.md) (2026) [2] Pion structure from its light-front wave function
+- [2606.20923](../papers/2606.20923.md) (2026) [3] Event-Level QCD Inference Framework for Quark-Gluon Imaging
+- [2606.20981](../papers/2606.20981.md) (2026) [2] Gluon GTMD at strong coupling: fixed-spin saddle factorization and Reggeization
 - [2606.13908](../papers/2606.13908.md) (2026) [3] Anomalies, Topology, and Hadron Structure in QCD
 - [2606.11491](../papers/2606.11491.md) (2026) [2] Polarized Nuclear DVCS at the EIC
 - [2606.06263](../papers/2606.06263.md) (2026) [3] Spin-orbit correlation of quarks within quarkonium
@@ -52,6 +95,7 @@ Active directions visible in recent papers include the extraction of GPDs from e
 - [2511.11516](../papers/2511.11516.md) (2025) [2] Exclusive photoproduction of a $π^0γ$ pair in the saturation framework
 - [2511.09019](../papers/2511.09019.md) (2025) [3] The color force acting on a quark in the pion and nucleon
 - [2511.05970](../papers/2511.05970.md) (2025) [2] Accessing baryon-antibaryon generalized distribution amplitudes in $e^{\pm} γ\to e^{\pm} B \bar{B} $
+- [2511.03851](../papers/2511.03851.md) (2025) [3] Characterizing the initial state of hydrodynamics in pp and pA collisions
 - [2511.03065](../papers/2511.03065.md) (2025) [1] Updated flexible global parametrization of generalized parton distributions from elastic and deep inelastic inclusive sc...
 - [2511.01818](../papers/2511.01818.md) (2025) [1] Skewness-dependent moments of the pion GPD from nonlocal quark-bilinear correlators
 - [2510.27425](../papers/2510.27425.md) (2025) [3] Improved phenomenology of $πN$ transition distribution amplitudes
@@ -70,47 +114,3 @@ Active directions visible in recent papers include the extraction of GPDs from e
 - [2508.15245](../papers/2508.15245.md) (2025) [1] Transversity Generalized Parton Distributions of $Δ$ with the Diquark Spectator Model
 - [2508.00817](../papers/2508.00817.md) (2025) [2] String-based axial and helicity-flip GPDs: a comparison to lattice QCD
 - [2507.18615](../papers/2507.18615.md) (2025) [2] Rapidity-Dependent Spin Decomposition of the Nucleon
-- [2507.21144](../papers/2507.21144.md) (2025) [3] Hadron Production Processes
-- [2507.12664](../papers/2507.12664.md) (2025) [3] Parton Distribution Functions and their Generalizations
-- [2507.09557](../papers/2507.09557.md) (2025) [1] Off-shell modifications of the pion generalized parton distributions and transverse momentum dependent parton distributi...
-- [2506.19347](../papers/2506.19347.md) (2025) [3] Kaon structure modifications in strange hadronic matter
-- [2506.18905](../papers/2506.18905.md) (2025) [2] Relativistic corrections to exclusive photoproduction of Quarkonia near-threshold
-- [2506.09854](../papers/2506.09854.md) (2025) [2] Baryon-antibaryon generalized distribution amplitudes and $e^+ e^- \to B \bar{B} γ$
-- [2506.04961](../papers/2506.04961.md) (2025) [3] Toward an advanced phenomenology of $πN$ transition distribution amplitudes
-- [2506.05025](../papers/2506.05025.md) (2025) [2] Mapping Parton Distributions of Hadrons with Lattice QCD
-- [2506.00639](../papers/2506.00639.md) (2025) [3] Regularization Prescription for the Mixing Between Nonlocal Gluon and Quark Operators
-- [2505.14619](../papers/2505.14619.md) (2025) [3] Large-Momentum Effective Theory's Asymptotic Extrapolation vs the Inverse Problem
-- [2505.06726](../papers/2505.06726.md) (2025) [3] Pseudoscalar Meson Parton Distributions Within Gauge-Invariant Nonlocal Chiral Quark Model
-- [2505.00583](../papers/2505.00583.md) (2025) [3] Gluon Parts of Gravitational Form Factors and Mass Distribution
-- [2504.15458](../papers/2504.15458.md) (2025) [3] Compton Form Factor Extraction using Quantum Deep Neural Networks
-- [2504.09367](../papers/2504.09367.md) (2025) [2] Extracting Meson Distribution Amplitudes from Nonlocal Euclidean Correlations at Next-to-Next-to-Leading Order
-- [2504.02657](../papers/2504.02657.md) (2025) [2] Backward DVCS in a Sullivan process
-- [2503.14152](../papers/2503.14152.md) (2025) [3] Double parton interactions initiated by direct photons in $γp$ and $γA$ collisions revisited
-- [2503.12574](../papers/2503.12574.md) (2025) [3] Gluon gravitational form factors of the proton in a light-front spectator model
-- [2503.05908](../papers/2503.05908.md) (2025) [2] Study of deeply virtual Compton scattering at the future Electron-Ion Collider
-- [2502.16689](../papers/2502.16689.md) (2025) [3] Mechanical properties of proton using flavor-decomposed gravitational form factors
-- [2501.16706](../papers/2501.16706.md) (2025) [2] Effect of nuclear medium on the spatial distribution of pions
-- [2501.10119](../papers/2501.10119.md) (2025) [1] Gluon skewed generalized parton distributions of proton from a light-front Hamiltonian approach
-- [2501.10532](../papers/2501.10532.md) (2025) [3] Bayesian Inferring Nucleon's Gravitation Form Factors via Near-threshold $J/ψ$ Photoproduction
-- [2501.05092](../papers/2501.05092.md) (2025) [3] Spin-orbit correlation and spatial distributions for spin-0 hadrons
-- [2412.13450](../papers/2412.13450.md) (2024) [1] Kernel methods for evolution of generalized parton distributions
-- [2412.14110](../papers/2412.14110.md) (2024) [2] Gluon Unpolarized, Polarized, and Transversity GPDs from Lattice QCD: Lorentz-Covariant Parametrization (Part I)
-- [2412.06025](../papers/2412.06025.md) (2024) [2] Mapping spatial distributions within pseudoscalar mesons
-- [2411.12497](../papers/2411.12497.md) (2024) [3] Small-$x$ evolution of dipole amplitude in momentum space: forward--off-forward correspondence
-- [2411.04162](../papers/2411.04162.md) (2024) [2] Parametrization of GPDs from t-channel string exchange in AdS spaces
-- [2410.21604](../papers/2410.21604.md) (2024) [2] Transverse Orbital Angular Momentum in the Proton
-- [2410.17432](../papers/2410.17432.md) (2024) [1] Overview on the theory and phenomenology of generalized parton distributions
-- [2410.13442](../papers/2410.13442.md) (2024) [1] Heavy-light Pseudoscalar Mesons: Light-Front Wave Functions and Generalized Parton Distributions
-- [2410.13068](../papers/2410.13068.md) (2024) [2] Sketching pion and proton mass distributions
-- [2410.11388](../papers/2410.11388.md) (2024) [2] Non-diagonal DVCS and transition GPDs: A unified framework for spinless hadron case $γ^* π\to γππ$
-- [2410.03539](../papers/2410.03539.md) (2024) [1] Moments of Axial-Vector GPD from Lattice QCD: Quark Helicity, Orbital Angular Momentum, and Spin-Orbit Correlation
-- [2410.03966](../papers/2410.03966.md) (2024) [3] Impressions of Parton Distribution Functions
-- [2410.03793](../papers/2410.03793.md) (2024) [1] Accessing Generalized Parton Distributions through $2 \to 3$ exclusive processes
-- [2409.20544](../papers/2409.20544.md) (2024) [1] Complete 1-loop study of exclusive $ J/ψ$ and $ Υ$ photoproduction with full GPD evolution
-- [2409.18407](../papers/2409.18407.md) (2024) [3] The glue that binds us all -- Latin America and the Electron-Ion Collider
-- [2409.17231](../papers/2409.17231.md) (2024) [1] Small-$x$ gluon GPD constrained from deeply virtual $J/ψ$ production and gluon PDF through universal-moment parameteriza...
-- [2409.16067](../papers/2409.16067.md) (2024) [3] Evidence of collinear factorization breaking due to collinear-to-soft Glauber exchanges for a $2 \to 3$ exclusive proces...
-- [2409.06882](../papers/2409.06882.md) (2024) [1] Unified and optimal frame choice for generalized parton distributions
-- [2409.05098](../papers/2409.05098.md) (2024) [3] Heavy flavor-asymmetric pseudoscalar mesons on the light front
-- [2409.00366](../papers/2409.00366.md) (2024) [3] Mini-Proceedings of the "Fourth International Workshop on the Extension Project for the J-PARC Hadron Experimental Facil...
-- [2408.13213](../papers/2408.13213.md) (2024) [3] Spatial imaging of polarized deuterons at the Electron-Ion Collider

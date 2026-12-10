@@ -14,8 +14,18 @@ The main theoretical approaches include nuclear density functional theory (DFT) 
 
 Open questions include the origin of unexpected charge radius increases in neutron-rich calcium and potassium isotopes, which challenge current theory and the magic character of N=32. The role of short-range correlated nucleon pairs in influencing long-range nuclear properties like charge radii remains an active direction. Additionally, the bulk versus surface nature of neutron skin formation and its correlation with the symmetry energy slope L continues to be investigated, with recent mirror pair measurements suggesting L ≤ 60 MeV.
 
-**Papers:** 79
+**Papers:** 89
 
+- [2611.09242](../papers/2611.09242.md) (2026) [2] Independent nuclear charge radius determinations: bound-electron $g$ factor versus muonic atom spectroscopy
+- [2610.27546](../papers/2610.27546.md) (2026) [2] Dynamical Triaxial Correlations in the Charge Radii of Neutron-Rich Ruthenium Isotopes
+- [2609.40130](../papers/2609.40130.md) (2026) [2] Nuclear moments, charge radii, and magnetization distribution parameters of Ag isotopes from laser spectroscopy and \tex...
+- [2609.20448](../papers/2609.20448.md) (2026) [2] A comprehensive theory framework for perturbative calculations of $δ_C$ in superallowed beta decays
+- [2609.12393](../papers/2609.12393.md) (2026) [1] Quantum convolutional neural network for predicting nuclear charge radii
+- [2608.25624](../papers/2608.25624.md) (2026) [2] Directional correlations in nuclear charge-radius model residuals enable extrapolation with calibrated uncertainties
+- [2607.26781](../papers/2607.26781.md) (2026) [2] Recent Progress in Ab-Initio Nuclear Theory for Precision Physics Searches in Muonic Atoms and Superallowed $β$ Decays
+- [2607.15064](../papers/2607.15064.md) (2026) [1] Extracting nuclear charge radii from binding energies: a single-parameter empirical formula with structural corrections
+- [2607.01298](../papers/2607.01298.md) (2026) [1] Nuclear shell evolution near N = 6, 14, 20 and 28: insights from nuclear charge radii of short-lived nuclei derived from...
+- [2606.22937](../papers/2606.22937.md) (2026) [1] Input-driven analysis in predicting nuclear charge radii using Monte Carlo dropout Bayesian neural network
 - [2606.07829](../papers/2606.07829.md) (2026) [2] Clustering in hadrons and light nuclei from Lorentz boosted form factors
 - [2605.13985](../papers/2605.13985.md) (2026) [2] Taming nuclear size and shape effects in superallowed beta-decay
 - [2605.09139](../papers/2605.09139.md) (2026) [1] Nuclear charge radii of aluminium isotopes at the proton drip line

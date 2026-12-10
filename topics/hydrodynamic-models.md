@@ -10,8 +10,11 @@ The main approaches involve coupling 2+1D or 3+1D viscous hydrodynamic models fo
 
 Open questions and active directions include resolving the \(v_2\)-to-\(v_3\) puzzle in ultracentral Pb+Pb collisions, which may require incorporating nuclear deformation effects from low-energy structure. The role of pre-equilibrium dynamics and the full opacity dependence of flow are being evaluated by comparing kinetic theory to hydrodynamic simulations to identify inaccuracies. Additionally, the study of helicity polarization in 3+1D viscous hydrodynamics and the \(p_T\) dependence of principal components of multiplicity fluctuations represent ongoing efforts to refine hydrodynamic descriptions against experimental data.
 
-**Papers:** 78
+**Papers:** 81
 
+- [2612.02945](../papers/2612.02945.md) (2026) [1] Rigorous bounds on transport for hydrodynamic models
+- [2611.18290](../papers/2611.18290.md) (2026) [1] Are hybrid hydrodynamic models missing soft-pion physics?
+- [2609.09114](../papers/2609.09114.md) (2026) [2] Hydrodynamic attractors
 - [2602.22490](../papers/2602.22490.md) (2026) [1] The shape of transverse momentum spectra in hybrid hydrodynamic models
 - [2601.19475](../papers/2601.19475.md) (2026) [2] How transverse momentum conservation breaks azimuthal correlation factorization
 - [2601.15023](../papers/2601.15023.md) (2026) [2] Carroll hydrodynamics with spin

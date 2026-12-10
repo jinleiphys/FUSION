@@ -12,8 +12,16 @@ The primary theoretical challenge is the accurate calculation of nuclear matrix 
 
 Active directions focus on refining the theoretical framework and reducing uncertainties. The inclusion of chiral two-body currents is shown by Menendez et al. to provide significant contributions that must be included in all calculations. A major open question is the determination of the finite part of the newly identified short-range coupling, with strategies proposed to match to lattice QCD or relate it to isospin-breaking observables. The broader effort, as described by Hagen et al., aims to ground nuclear physics in QCD using exascale computing to produce a predictive theory with quantifiable uncertainties, which is essential for interpreting the results of next-generation experiments.
 
-**Papers:** 282 (showing first 100 of 282)
+**Papers:** 291 (showing first 100 of 291)
 
+- [2612.04528](../papers/2612.04528.md) (2026) [1] Neutrinoless double beta decay: an Effective Field Theory perspective
+- [2610.32947](../papers/2610.32947.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at n...
+- [2609.05640](../papers/2609.05640.md) (2026) [2] Measurement of the $^{99}$Tc $β$ spectrum with Silicon Drift Detectors
+- [2608.22369](../papers/2608.22369.md) (2026) [2] Long-range scalar interactions in the effective field theory approach to $0νββ$
+- [2606.31107](../papers/2606.31107.md) (2026) [2] Direct Calculation of the Two-Neutrino Double-Beta Decay Rate Including the Full Lepton-Energy Dependence
+- [2606.25486](../papers/2606.25486.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at l...
+- [2606.26097](../papers/2606.26097.md) (2026) [2] Positron-Emitting and Electron-Capturing Double-Beta Processes in the Standard Model and Beyond
+- [2606.17132](../papers/2606.17132.md) (2026) [2] Are neutrinos Majorana? Fixed-target and high-energy astrophysical searches decide
 - [2606.09288](../papers/2606.09288.md) (2026) [1] Global Ab initio Neutrino Mass Limits from Neutrinoless Double-Beta Decay
 - [2605.21657](../papers/2605.21657.md) (2026) [1] Uncertainty Quantification of the $^{76}$Ge Neutrinoless Double-Beta Decay Nuclear Matrix Element
 - [2604.22727](../papers/2604.22727.md) (2026) [1] Ab initio short-range nuclear matrix elements for neutrinoless double-beta decay
@@ -35,6 +43,7 @@ Active directions focus on refining the theoretical framework and reducing uncer
 - [2412.10497](../papers/2412.10497.md) (2024) [1] Neutrinoless double beta decay with light sterile neutrinos: the contact terms
 - [2411.09634](../papers/2411.09634.md) (2024) [2] The lowest-radiation environments in the Solar System: new opportunities for underground rare-event searches
 - [2411.04895](../papers/2411.04895.md) (2024) [2] Effective field theories for collective excitations of atomic nuclei
+- [2410.12180](../papers/2410.12180.md) (2024) [2] Testable leptogenesis and $0νββ$ decay in extended seesaw model
 - [2410.11517](../papers/2410.11517.md) (2024) [2] Constraints on neutrino-Majoron couplings using SN1987A data
 - [2408.02169](../papers/2408.02169.md) (2024) [1] Correlation of neutrinoless double-beta decay nuclear matrix elements with nucleon-nucleon phase shifts
 - [2408.01488](../papers/2408.01488.md) (2024) [1] Restricting Sterile Neutrinos by Neutrinoless Double Beta Decay
@@ -105,12 +114,3 @@ Active directions focus on refining the theoretical framework and reducing uncer
 - [2003.05060](../papers/2003.05060.md) (2020) [2] Role of individual components of two-nucleon interaction in nuclear matrix elements of $2νββ$ and $0νββ$ of $^\textbf{48...
 - [2002.07182](../papers/2002.07182.md) (2020) [1] Sterile neutrinos and neutrinoless double beta decay in effective field theory
 - [2001.00890](../papers/2001.00890.md) (2020) [1] The calculation of the neutrinoless double-beta decay matrix element within the realistic shell model
-- [1912.02850](../papers/1912.02850.md) (2019) [2] Interference Effects for $0νββ$ Decay in the Left-Right Symmetric Model
-- [1911.12117](../papers/1911.12117.md) (2019) [1] Neutrinoless Double-Beta Decay and Realistic Shell Model
-- [1910.07961](../papers/1910.07961.md) (2019) [2] Towards grounding nuclear physics in QCD
-- [1910.04146](../papers/1910.04146.md) (2019) [1] Short-range correlations for neutrinoless double-beta decay and low-momentum NN potentials
-- [1910.03000](../papers/1910.03000.md) (2019) [2] 20Ne + 76Ge elastic and inelastic scattering at 306 MeV
-- [1909.13525](../papers/1909.13525.md) (2019) [1] Long-distance Contributions to Neutrinoless Double Beta Decay $π^- \toπ^+ e e$
-- [1909.06501](../papers/1909.06501.md) (2019) [1] Benchmark neutrinoless double-beta decay matrix elements in a light nucleus
-- [1908.05424](../papers/1908.05424.md) (2019) [1] Ab Initio Treatment of Collective Correlations and the Neutrinoless Double Beta Decay of $^{48}$Ca
-- [1908.01873](../papers/1908.01873.md) (2019) [1] The union of rotational and vibrational modes in generator-coordinate-type calculations, with application to neutrinoles...

@@ -14,8 +14,57 @@ The main approaches to studying fusion span ab initio calculations, reaction dyn
 
 Open questions and active directions include the density dependence of the symmetry energy in neutron-rich matter, a focus of "Reaction Dynamics with Exotic Beams" and "Recent Progress and New Challenges in Isospin Physics with Heavy-Ion Reactions." The precise nature of the Hoyle state and its rotational excitations remains a challenge, as does the accurate determination of solar fusion cross sections. Furthermore, the role of neutrino emission from neutron stars, reviewed in "Neutrino Emission from Neutron Stars," and the application of lattice QCD to multi-channel systems, as in "Moving Multi-Channel Systems in a Finite Volume with Application to Proton-Proton Fusion," represent frontiers where theory and experiment continue to converge.
 
-**Papers:** 1624 (showing first 100 of 1624)
+**Papers:** 1677 (showing first 100 of 1677)
 
+- [2612.06686](../papers/2612.06686.md) (2026) [3] A Tour of Nuclear Density Functional Theory: Foundations and Frontiers
+- [2612.07340](../papers/2612.07340.md) (2026) [1] A Geometric Model for Complete Fusion Probability and Its Application to the Synthesis of Superheavy Nuclei with Z=119 a...
+- [2612.03223](../papers/2612.03223.md) (2026) [3] Shell-model study for weak interaction rates of $rp$-process waiting point nuclei
+- [2611.39657](../papers/2611.39657.md) (2026) [3] Systematic Study of the $Q$-Value-Dependent Surface Diffuseness and $α$-Decay Half-Lives of Superheavy Nuclei within the...
+- [2611.28513](../papers/2611.28513.md) (2026) [3] Exploring the phase diagram of dense and hot matter with HBT interferometry
+- [2611.26481](../papers/2611.26481.md) (2026) [3] Probing the structure of the two proton Borromean nucleus $^{17}\rm{Ne}$ through inclusive breakup data
+- [2611.21368](../papers/2611.21368.md) (2026) [3] Astrophysical Constraints for Bosonic Dark Matter in and Around Quark Stars
+- [2611.20085](../papers/2611.20085.md) (2026) [2] The Future Circular Collider as a photon-photon collider
+- [2611.18066](../papers/2611.18066.md) (2026) [2] Product units in gated recurrent networks enhance prediction of nuclear masses and charge radii
+- [2611.13953](../papers/2611.13953.md) (2026) [2] Formation of superheavy elements 119 and 120 in the $^{50}$Ti+$^{249}$Bk and $^{50}$Ti+$^{249}$Cf reactions: dinuclear s...
+- [2611.04197](../papers/2611.04197.md) (2026) [2] Carbon-Reaction Constraints on Stellar Evolution: White-Dwarf Heating, Carbon-Burning Products, and Black-Hole Masses
+- [2610.41020](../papers/2610.41020.md) (2026) [1] Two gluon fusion into a $π^0$, $η$, or $η'$ in a relatively weak magnetic field
+- [2610.31507](../papers/2610.31507.md) (2026) [2] Macroscopic Nuclear Resonance Energy Transfer Mediated by Coherent Magnons
+- [2610.24444](../papers/2610.24444.md) (2026) [2] ECC3: a global model for evaporation residue cross sections in the synthesis of superheavy nuclei
+- [2610.17850](../papers/2610.17850.md) (2026) [1] Contribution of incomplete fusion to the evaporation residue cross sections in the $^{30}$Si$+^{186}$W reaction
+- [2610.11061](../papers/2610.11061.md) (2026) [1] Beam filamentation instability drives deuterium-tritium fusion with polarized neutron emission
+- [2610.11311](../papers/2610.11311.md) (2026) [2] The effect of the coupling between the neutron multiplicity and the fission competition on the evaporation residue cross...
+- [2610.07849](../papers/2610.07849.md) (2026) [1] Influence of nuclear matter properties on heavy-ion sub-barrier fusion reactions
+- [2610.08084](../papers/2610.08084.md) (2026) [3] Early galactic heavy element production - a phenomenological approach
+- [2609.38940](../papers/2609.38940.md) (2026) [2] Universal empirical coupled channel calculations for capture cross sections in synthesis of superheavy nuclei
+- [2609.29830](../papers/2609.29830.md) (2026) [3] Sensitivity of quasifission dynamics to the nuclear symmetry energy in $^{48}$Ca+$^{249}$Cf
+- [2609.25621](../papers/2609.25621.md) (2026) [2] The Quest for Superheavy Nuclei: A Theoretical Perspective
+- [2609.25996](../papers/2609.25996.md) (2026) [1] Systematic study of macroscopic interaction models and short-range effects in $^{12}\mathrm{C}+{}^{12}\mathrm{C}$ fusion
+- [2609.16543](../papers/2609.16543.md) (2026) [2] The chiral filter
+- [2609.16584](../papers/2609.16584.md) (2026) [3] Supernova nucleosynthesis: a review
+- [2609.07442](../papers/2609.07442.md) (2026) [2] A phenomenological approach to direct ${\rm{K}}^{*}$ production and hadronic medium effects in nucleus-nucleus collision...
+- [2609.04742](../papers/2609.04742.md) (2026) [1] FUSION: a skill-based research agent for publicly obtainable nuclear-physics codes
+- [2609.04498](../papers/2609.04498.md) (2026) [1] Breakdown of the Plane-Wave Trojan Horse Analysis of the $^{12}\mathrm{C}+{}^{12}\mathrm{C}$ Fusion Reaction: Critical R...
+- [2609.01366](../papers/2609.01366.md) (2026) [1] Science of Nuclear Fusion: Insights and Ideas
+- [2608.27585](../papers/2608.27585.md) (2026) [2] Tidal effects on radiation in gravitational shockwave collisions
+- [2608.26207](../papers/2608.26207.md) (2026) [2] Frontier Questions and Emerging Directions in Nuclear Science and Technology
+- [2608.22947](../papers/2608.22947.md) (2026) [1] Microscopic study of quasifission dynamics in hot fusion reactions for synthesizing superheavy nuclei with Z = 112-120
+- [2608.21600](../papers/2608.21600.md) (2026) [1] Photon production from gluon splitting and fusion induced by a magnetic field of arbitrary strength in relativistic heav...
+- [2608.05555](../papers/2608.05555.md) (2026) [2] Millisecond-Scale Neural Operator Surrogates for Double-Null Free-Boundary Grad-Shafranov Equilibria
+- [2607.29362](../papers/2607.29362.md) (2026) [1] Nonlinear polarization effects on plasma screening for fusion reactions
+- [2607.27024](../papers/2607.27024.md) (2026) [1] Rotating mirror with all-directional pinch compressions - The beauty and simplicity in controlled nuclear fusion
+- [2607.17238](../papers/2607.17238.md) (2026) [2] Chemonuclear Transmutation and Noble Metal Synthesis
+- [2607.18331](../papers/2607.18331.md) (2026) [2] The Nature of the Chemonuclear Reaction
+- [2607.17006](../papers/2607.17006.md) (2026) [3] The equation of state for neutron stars
+- [2607.14422](../papers/2607.14422.md) (2026) [1] Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions
+- [2607.12677](../papers/2607.12677.md) (2026) [3] Role of the pre-equilibrium particle emission in the $^{249-251}$No production in the $^{204}$Pb($^{48}$Ca, xn)$^{252-x}...
+- [2607.10989](../papers/2607.10989.md) (2026) [1] A Lawson-inspired Cycle-Closure Criterion for Deuterium--Tritium Muon-Catalyzed Fusion
+- [2607.11195](../papers/2607.11195.md) (2026) [1] Comparative folding-model study of low-energy elastic scattering and fusion of the $^{12}$C+$^{12}$C and $^{16}$O+$^{16}...
+- [2607.08502](../papers/2607.08502.md) (2026) [1] Microscopic description of $^{12}$C+$^{12,13}$C fusion reactions at nuclear astrophysical energies
+- [2607.07551](../papers/2607.07551.md) (2026) [1] Extracting Barrier Distributions from Fusion Cross Sections
+- [2607.05514](../papers/2607.05514.md) (2026) [1] Deuterium-Proton Fusion in an Effective Field Theory Constructed from On-Shell Amplitudes
+- [2607.01745](../papers/2607.01745.md) (2026) [3] Quasiparticle structure and $α$-decay scheme of nuclei along alpha-decay chain of $^{288}$Mc
+- [2607.00487](../papers/2607.00487.md) (2026) [1] Astrophysical S-factor Calculation for p-p Fusion Reaction
+- [2607.01309](../papers/2607.01309.md) (2026) [1] Determining the dynamic deformation of $^{140}$Ce by constraining coupled-channels parameters for fusion
 - [2606.07077](../papers/2606.07077.md) (2026) [1] External-Field-Assisted Muon Reactivation in Muon-Catalyzed Fusion: A Rate-Network Criterion for Reducing Alpha Sticking
 - [2606.06773](../papers/2606.06773.md) (2026) [3] Lepton interactions from GeV to EeV
 - [2606.03272](../papers/2606.03272.md) (2026) [2] How long can an atomic nucleus remain standing ? -- a fundamental quantum question
@@ -28,7 +77,6 @@ Open questions and active directions include the density dependence of the symme
 - [2605.19062](../papers/2605.19062.md) (2026) [2] Coulomb Corrections to Three-Nucleon Moments
 - [2605.10869](../papers/2605.10869.md) (2026) [1] New perspective on cold fusion reactions: A microscopic description
 - [2605.11252](../papers/2605.11252.md) (2026) [2] Quantum tunneling, global phases and the limits of classical action reconstructions
-- [2605.03342](../papers/2605.03342.md) (2026) [3] Inclusive breakup of three-body projectiles: A unified four-body framework for pair-detected and single-particle observa...
 - [2604.27020](../papers/2604.27020.md) (2026) [3] Chiral-Transport-Induced Collective Modes in Strong Magnetic Fields and Their Implications for Neutron Star Phenomenolog...
 - [2604.22537](../papers/2604.22537.md) (2026) [1] Fusion of light nuclei in a multicluster realization of the three-body problem
 - [2604.18928](../papers/2604.18928.md) (2026) [1] A novel approach to proton-boron-11 fusion
@@ -68,51 +116,3 @@ Open questions and active directions include the density dependence of the symme
 - [2510.21102](../papers/2510.21102.md) (2025) [3] Paths to Superheavy Nuclei
 - [2510.19940](../papers/2510.19940.md) (2025) [3] Computing nuclear response functions with time-dependent coupled-cluster theory
 - [2510.11038](../papers/2510.11038.md) (2025) [3] Microscopic description of the proton halo in $^{12}$N
-- [2510.10794](../papers/2510.10794.md) (2025) [2] Realizing the Scientific Program with Polarized Ion Beams at EIC
-- [2510.05726](../papers/2510.05726.md) (2025) [2] Microscopic study of nuclei synthesis in pycnonuclear reaction $^{12}$C + $^{12}$C in neutron stars
-- [2510.05953](../papers/2510.05953.md) (2025) [3] Low lying isomers in the region of superheavy nuclei
-- [2510.02764](../papers/2510.02764.md) (2025) [2] Role of universal function of the nuclear proximity potential: A systematic study on the alpha-decay of heavy/super-heav...
-- [2509.22006](../papers/2509.22006.md) (2025) [3] Isoenergetic description of induced fission pathways within energy-density functional theory
-- [2509.14717](../papers/2509.14717.md) (2025) [3] Refining the deep sub-barrier 12C+12C excitation function with STELLA
-- [2509.10721](../papers/2509.10721.md) (2025) [2] SIV Guided Resolution of the Lithium-7 BBN Problem
-- [2509.03684](../papers/2509.03684.md) (2025) [3] Light nuclei under magnetic field and the lithium problem
-- [2509.02228](../papers/2509.02228.md) (2025) [2] Polarized tau decay and CP violation in ultraperipheral heavy-ion collisions
-- [2508.18686](../papers/2508.18686.md) (2025) [2] A New Evidence of Interplay Between Tetrahedral and Octahedral Symmetries and Symmetry Breaking: Exotic Rotational Bands...
-- [2508.12783](../papers/2508.12783.md) (2025) [1] Reaction processes of muon-catalyzed fusion in the muonic molecule $ddμ$ studied with the tractable $T$-matrix model
-- [2508.09431](../papers/2508.09431.md) (2025) [1] Extracting temperature of plasma through fusion reactions within a transport approach
-- [2508.07584](../papers/2508.07584.md) (2025) [2] Exact Treatment of Continuum Couplings in Nuclear Optical Potentials via Feshbach Theory
-- [2508.05125](../papers/2508.05125.md) (2025) [2] Probing surface vibration of spherical nuclei in relativistic heavy-ion collisions
-- [2508.05456](../papers/2508.05456.md) (2025) [3] Weak interaction rates of $sd$-shell Urca pairs in stellar environment using a shell-model approach
-- [2508.05814](../papers/2508.05814.md) (2025) [3] Wigner Phase-Space Densities of Nuclear Clusters and Hypernuclei
-- [2508.04879](../papers/2508.04879.md) (2025) [2] Ab Initio Study of $^7$Li with Coupled $^6$Li + $n$ and $^6$He + $p$ Mass Partitions
-- [2508.02428](../papers/2508.02428.md) (2025) [3] Coulomb-Corrected Wormhole Model for Neon-20
-- [2507.21498](../papers/2507.21498.md) (2025) [3] Heavy flavored hydrogen molecule systems
-- [2507.18065](../papers/2507.18065.md) (2025) [1] Re-examination of fusion hindrance in astrophysical $^{12}$C+$^{12}$C and $^{12}$C+$^{13}$C reactions
-- [2507.18234](../papers/2507.18234.md) (2025) [1] New superconvergence relations for spin and tensor structure functions of $γγ$ fusion
-- [2507.11050](../papers/2507.11050.md) (2025) [2] Nucleus-nucleus potentials in the scattering of tightly and weakly bound systems
-- [2507.00074](../papers/2507.00074.md) (2025) [3] Studying few cluster resonances with quantum neural network driven iterative Harrow-Hassidim-Lloyd algorithm
-- [2506.20929](../papers/2506.20929.md) (2025) [3] Iterative Harrow-Hassidim-Lloyd quantum algorithm for solving resonances with eigenvector continuation
-- [2506.16865](../papers/2506.16865.md) (2025) [3] Photon Emission from Nucleon-Nucleon Bremsstrahlung in Fermi-energy Heavy-Ion Collisions
-- [2506.16632](../papers/2506.16632.md) (2025) [2] An unusual type-I X-ray burst from the neutron star X-ray binary IGR J17591-2342: a double-photospheric-radius-expansion...
-- [2506.13354](../papers/2506.13354.md) (2025) [2] Hot pygmy dipole strength in nickel isotopes
-- [2506.12889](../papers/2506.12889.md) (2025) [2] Studying Maximal Entanglement and Bell Nonlocality at an Electron-Ion Collider
-- [2506.13823](../papers/2506.13823.md) (2025) [1] KHIFC-user friendly program for studying Heavy ion fusion barrier characteristics
-- [2506.08044](../papers/2506.08044.md) (2025) [3] Estimation of Electron Screening Potential in the 6Li(d,α)4He Reaction Using Multi-Layer Perceptron Neural Network
-- [2506.04261](../papers/2506.04261.md) (2025) [2] Nuclear Quantum Many-Body Dynamics: From Collective Vibrations to Heavy-Ion Collisions (2nd edition)
-- [2505.15390](../papers/2505.15390.md) (2025) [1] Enhancing the creation of elements in laser-assisted heavy-ion fusion reactions
-- [2505.10237](../papers/2505.10237.md) (2025) [2] Competition between the neutron-proton pair break-ups delineating the level structure of 202Po
-- [2505.07551](../papers/2505.07551.md) (2025) [2] Astrophysical $S$ factor and reaction rate of the direct $^{12}{\rm C}(p, γ)^{13}{\rm N}$ capture process within a poten...
-- [2505.08019](../papers/2505.08019.md) (2025) [1] Influence of effective interactions and nuclear densities on the dynamics of heavy-ion fusion
-- [2505.05754](../papers/2505.05754.md) (2025) [2] Synthesis of the superheavy elements beyond Og: extrapolating from ${}^{48}\mathrm{Ca}$ to ${}^{54}\mathrm{Cr}$
-- [2505.02371](../papers/2505.02371.md) (2025) [1] Exploring the role of low-lying intrinsic degrees of freedom and their impact on fusion cross-sections
-- [2505.03849](../papers/2505.03849.md) (2025) [1] Improved Dimensionality Reduction for Inverse Problems in Nuclear Fusion and High-Energy Astrophysics
-- [2504.19650](../papers/2504.19650.md) (2025) [2] Investigation of the formation of superheavy elements with atomic numbers 116 and 120 through $^{50}$Ti-induced reaction
-- [2504.18342](../papers/2504.18342.md) (2025) [3] Probing Quantum Phenomena through Photoproduction in Relativistic Heavy-Ion Collisions
-- [2504.15016](../papers/2504.15016.md) (2025) [3] Probing high-order deformation effects in neutron-deficient nuclei $^{246,248}$No with improved potential-energy-surface...
-- [2504.10420](../papers/2504.10420.md) (2025) [2] Role of Coulomb-nuclear breakup of 6,7Li projectiles with heavy deformed 232Th target
-- [2504.20057](../papers/2504.20057.md) (2025) [1] Can 1957 cold-fusion explain 1989 cold-fusion?
-- [2504.07648](../papers/2504.07648.md) (2025) [3] Simultaneous calculation of elastic scattering, transfer, breakup, and other direct cross sections for $d$+$^{197}$Au re...
-- [2504.05003](../papers/2504.05003.md) (2025) [3] The role of the screening potential in the deuteron-deuteron thermonuclear reaction rates
-- [2504.03112](../papers/2504.03112.md) (2025) [3] Numerical Assessment of Convergence in the Post Form Ichimura-Austern-Vincent model
-- [2504.02491](../papers/2504.02491.md) (2025) [3] ToMCCA-3: A realistic 3-body coalescence model
-- [2504.01371](../papers/2504.01371.md) (2025) [1] A simple schematic model for a cross section deficit in $^{12}$C+$^{12}$C fusion reactions

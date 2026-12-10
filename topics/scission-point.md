@@ -12,13 +12,14 @@ The main theoretical approaches to the scission point are diverse. Fully microsc
 
 Open questions and active directions focus on the detailed dynamics and properties at the scission point. Recent work explores the competition between static collective structure and stochastic dynamics to understand the tails of yield distributions. The angular momentum of fragments, including its deformation and thermal contributions, is an active area, with studies using TDHF to examine torques from nuclear and Coulomb interactions. Experimental efforts now derive scission configuration properties, such as the distance between fragments and proton-neutron number sharing, from measured fragment velocities. Finally, the role of the scission point in late-time prompt fission gamma-ray emission, including the influence of isomers, is being investigated within the Hauser-Feshbach formalism.
 
-**Papers:** 40
+**Papers:** 41
 
 - [2604.19576](../papers/2604.19576.md) (2026) [2] Shell effects and the neutron emission within the multi-dimensional Langevin model for nuclear fission
 - [2603.03519](../papers/2603.03519.md) (2026) [2] Microscopic description of cluster radioactivity fission valleys along isotopic and isotonic chains
 - [2512.21619](../papers/2512.21619.md) (2025) [2] Shell effects in quasifission toward $^{180} \mathrm{Hg}$: insights into fission asymmetric modes
 - [2510.19291](../papers/2510.19291.md) (2025) [2] Kinetic energy of fission fragments within a dynamical model
 - [2510.18205](../papers/2510.18205.md) (2025) [2] Neutron emission during fission and its impact on fission-fragment mass distribution studied by Langevin model
+- [2412.04410](../papers/2412.04410.md) (2024) [2] Spin distribution of fission fragments involving bending and wriggling modes
 - [2411.04505](../papers/2411.04505.md) (2024) [2] Dumbbell shapes in the super-asymmetric fission of heavy nuclei
 - [2410.09565](../papers/2410.09565.md) (2024) [2] Fission fragment distributions within time-dependent density functional theory
 - [2410.02187](../papers/2410.02187.md) (2024) [2] On the extraction of fission mode properties from fragment mass distributions

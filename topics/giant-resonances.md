@@ -12,8 +12,12 @@ The primary theoretical framework for describing these excitations is the random
 
 Active directions include the study of double giant resonances, such as the double giant dipole resonance (DGDR), to test the harmonic picture of nuclear vibrations, as discussed in the microscopic studies on two-phonon giant resonances and their decay theory. The incorporation of particle-vibration coupling (PVC) beyond mean-field theory, as in the paper extending covariant density functional theory, represents a significant frontier for improving the description of damping and fragmentation. Furthermore, the interplay between giant resonance data and astrophysical constraints is a vibrant area, with the relativistic effective interaction paper explicitly linking laboratory measurements of the neutron skin in 208Pb to the extrapolations needed for neutron star simulations.
 
-**Papers:** 204 (showing first 100 of 204)
+**Papers:** 210 (showing first 100 of 210)
 
+- [2611.25816](../papers/2611.25816.md) (2026) [2] Particle-vibration coupling model with explicit doorway states based on the Skyrme density functional
+- [2611.17721](../papers/2611.17721.md) (2026) [2] Self-Consistent Subtracted Second Quasiparticle Random-Phase Approximation for Dipole Responses in Neutron-Rich Oxygen I...
+- [2611.14707](../papers/2611.14707.md) (2026) [1] Relativistic Second Random-Phase Approximation: Formalism and Applications to Giant Resonances
+- [2609.13913](../papers/2609.13913.md) (2026) [2] Low-energy collective structure of $^{92,94}$Zr and $^{94}$Mo from ($e,e^{\prime}$) and ($p,p^{\prime}$) scattering II. ...
 - [2604.07229](../papers/2604.07229.md) (2026) [1] Nuclear giant resonances from first principles
 - [2603.27243](../papers/2603.27243.md) (2026) [1] Microscopic theory of the $γ$ decay of giant resonances in superfluid nuclei
 - [2512.20694](../papers/2512.20694.md) (2025) [1] Isoscalar Giant Resonances in Highly-Deformed $^{172}$Yb
@@ -110,7 +114,3 @@ Active directions include the study of double giant resonances, such as the doub
 - [1211.1649](../papers/1211.1649.md) (2012) [2] Information content of the low-energy electric dipole strength: correlation analysis
 - [1209.4969](../papers/1209.4969.md) (2012) [2] Linear-response calculation in the time-dependent density functional theory
 - [1209.0971](../papers/1209.0971.md) (2012) [1] Continuum time-dependent Hartree-Fock for giant resonances in spherical nuclei
-- [1208.3417](../papers/1208.3417.md) (2012) [2] Pygmies, Giants, and Skins
-- [1202.3902](../papers/1202.3902.md) (2012) [2] Skyrme Interaction and Nuclear Matter Constraints
-- [1201.5723](../papers/1201.5723.md) (2012) [1] Study of nuclear giant resonances using a Fermi-liquid method
-- [1111.0619](../papers/1111.0619.md) (2011) [1] Microscopic theory of the γ-decay of nuclear giant resonances

@@ -12,8 +12,28 @@ The main approaches include the construction of effective field theories that sy
 
 Open questions and active directions visible in the recent papers include the precise nature of the many charmonium-like and bottomonium-like states, such as the charged Z_c and Z_b states and the hidden-charm pentaquarks, which challenge the naive quark model and require clarification between tetraquark and molecular interpretations. Another active direction is the transport of heavy quarkonia in the quark-gluon plasma, where the interplay between dissociation and recombination, the role of quantum corrections to semiclassical transport, and the factorization of the quarkonium-bath coupling are under active investigation. The study of nuclear-bound quarkonia and heavy-flavor hadrons also presents a promising frontier, with new experimental opportunities at FAIR, Jefferson Lab, and J-PARC motivating further theoretical predictions.
 
-**Papers:** 295 (showing first 100 of 295)
+**Papers:** 316 (showing first 100 of 316)
 
+- [2612.02109](../papers/2612.02109.md) (2026) [3] Quarkonium in the Quark-Gluon Plasma
+- [2611.40419](../papers/2611.40419.md) (2026) [3] Quarkonium and Heavy-Flavor Transport
+- [2611.37043](../papers/2611.37043.md) (2026) [3] Cold QCD in nuclear media: theory
+- [2611.31454](../papers/2611.31454.md) (2026) [3] Gluon GPDs from hard-exclusive electroproduction of heavy quarkonium at NLO
+- [2611.27014](../papers/2611.27014.md) (2026) [3] Evidence for Y-shaped color confinement of fully heavy baryons
+- [2611.22960](../papers/2611.22960.md) (2026) [3] A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I: Medium-mass nuclei and nu...
+- [2611.22974](../papers/2611.22974.md) (2026) [3] A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles II: Hidden unitary transform...
+- [2611.21361](../papers/2611.21361.md) (2026) [2] Inclusive Heavy Quarkonium Production in Lepton-Hadron Scattering in a Joint QCD+QED Factorization Approach
+- [2611.06707](../papers/2611.06707.md) (2026) [2] Heavy quarkonium spin transport in a hot medium
+- [2610.39959](../papers/2610.39959.md) (2026) [3] $P$-wave quarkonia in jets at the LHC
+- [2610.27396](../papers/2610.27396.md) (2026) [3] The $b\bar{b}c\bar{c}$ Fully Heavy Tetraquark at the LHC and the FCC: Multimodal Fragmentation and Observability
+- [2610.02313](../papers/2610.02313.md) (2026) [2] How Quantum Is Bottomonium in the Quark-Gluon Plasma?
+- [2609.31889](../papers/2609.31889.md) (2026) [3] Scattering amplitudes from quantum hardware a la RESOs
+- [2609.14440](../papers/2609.14440.md) (2026) [2] Thermal modifications of the B-meson spectrum
+- [2609.11604](../papers/2609.11604.md) (2026) [1] Collinear fragmentation of pseudoscalar quarkonia from NLO NRQCD
+- [2609.04049](../papers/2609.04049.md) (2026) [2] TQ4Q2.0 Fragmentation Functions for Fully Heavy Tetraquark Production
+- [2608.18922](../papers/2608.18922.md) (2026) [2] $Υ(nS)$ Production within Jets at the LHC
+- [2608.17372](../papers/2608.17372.md) (2026) [2] From the universal Lindblad equation to Boltzmann equations: in-QGP quarkonium dynamics
+- [2608.10570](../papers/2608.10570.md) (2026) [3] Probing Gluon Linear Polarization with Dihadron Fragmentation in $χ_b$ Decays
+- [2607.07312](../papers/2607.07312.md) (2026) [3] Double quarkonium production in hadronic collisions at fixed-target experiments
 - [2606.12175](../papers/2606.12175.md) (2026) [2] Factorizing quarkonium LDMEs and TMDSTFs using effective field theory
 - [2605.30441](../papers/2605.30441.md) (2026) [2] Factorizing quarkonium production matrix elements using effective field theory
 - [2605.05150](../papers/2605.05150.md) (2026) [3] The $T_{bc}$ tetraquarks near the $B\bar{D}$ threshold
@@ -26,6 +46,7 @@ Open questions and active directions visible in the recent papers include the pr
 - [2604.01871](../papers/2604.01871.md) (2026) [3] Triply Heavy $Ω$ Baryons with JETHAD: A High-Energy Viewpoint
 - [2603.28389](../papers/2603.28389.md) (2026) [2] Heavy-Flavor Fragmentation from HF-NRevo: Status, Prospects, and Intrinsic Charm
 - [2603.27391](../papers/2603.27391.md) (2026) [3] Probe charmonium-nucleon interactions in high energy proton-proton collisions
+- [2603.18874](../papers/2603.18874.md) (2026) [2] Probing the Color-Octet Mechanism via Dihadron Fragmentation in $χ_b$ Decays
 - [2603.12418](../papers/2603.12418.md) (2026) [2] Binding energy of the $T_{bb}$ tetraquark from lattice QCD with relativistic and nonrelativistic heavy-quark actions
 - [2602.19887](../papers/2602.19887.md) (2026) [3] Unquenched Charmonium and Beyond
 - [2602.14916](../papers/2602.14916.md) (2026) [3] Inclusive hadroproduction of $χ_{c1}(3872)$, $X_b$ and pentaquarks
@@ -93,24 +114,3 @@ Open questions and active directions visible in the recent papers include the pr
 - [2210.17345](../papers/2210.17345.md) (2022) [2] Inclusive production of $J/ψ$, $ψ(2S)$, and $Υ$ states in pNRQCD
 - [2210.13698](../papers/2210.13698.md) (2022) [3] Study of Differential Scattering Cross-section using Yukawa term of medium-modified Cornell potential
 - [2210.12056](../papers/2210.12056.md) (2022) [3] The exploration of hot and dense nuclear matter: Introduction to relativistic heavy-ion physics
-- [2209.04072](../papers/2209.04072.md) (2022) [2] Fixed-target charmonium production and pion parton distributions
-- [2208.08323](../papers/2208.08323.md) (2022) [2] Unraveling Gluon Jet Quenching through $J/ψ$ Production in Heavy-Ion Collisions
-- [2207.10752](../papers/2207.10752.md) (2022) [3] Effective-theory description of heavy-flavored hadrons and their properties in a hot medium
-- [2207.03012](../papers/2207.03012.md) (2022) [3] gamma-UPC: Automated generation of exclusive photon-photon processes in ultraperipheral proton and nuclear collisions wi...
-- [2206.01477](../papers/2206.01477.md) (2022) [3] Towards a theory of hadron resonances
-- [2205.10289](../papers/2205.10289.md) (2022) [3] Heavy quarkonium dynamics at next-to-leading order in the binding energy over temperature
-- [2205.02862](../papers/2205.02862.md) (2022) [3] Strongly Bound Dibaryon with Maximal Beauty Flavor from Lattice QCD
-- [2204.11295](../papers/2204.11295.md) (2022) [2] Quark Nuclear Physics with Heavy Quarks
-- [2204.08716](../papers/2204.08716.md) (2022) [3] Chiral perturbation theory for heavy hadrons and chiral effective field theory for heavy hadronic molecules
-- [2203.16911](../papers/2203.16911.md) (2022) [3] Exclusive production of light vector mesons at next-to-leading order in the dipole picture
-- [2203.13516](../papers/2203.13516.md) (2022) [2] $\cos2ϕ_t$ azimuthal asymmetry in back-to-back $J/ψ$-jet production in $e~p\rightarrow e~J/ψ~Jet~ X$ at the EIC
-- [2203.07778](../papers/2203.07778.md) (2022) [1] Production and polarization of $S$-wave quarkonia in potential nonrelativistic QCD
-- [2202.03054](../papers/2202.03054.md) (2022) [3] Heavy quarks at finite temperature
-- [2201.09158](../papers/2201.09158.md) (2022) [3] $Υ$ and $η_{b}$ mass shifts in nuclear matter and the nucleus bound states
-- [2112.07043](../papers/2112.07043.md) (2021) [2] Bottomonia screening masses from $2 + 1$ flavor QCD
-- [2112.02116](../papers/2112.02116.md) (2021) [2] Reconstruction of bottomonium spectral functions in thermal QCD using Kernel Ridge Regression
-- [2112.00460](../papers/2112.00460.md) (2021) [2] Machine learning Hadron Spectral Functions in Lattice QCD
-- [2111.10788](../papers/2111.10788.md) (2021) [3] Effective Field Theories and Lattice QCD for the X Y Z frontier
-- [2111.07087](../papers/2111.07087.md) (2021) [3] Light-front wavefunctions of mesons by design
-- [2110.04013](../papers/2110.04013.md) (2021) [3] Quarkonium production in pNRQCD: the $P$-wave case
-- [2108.03479](../papers/2108.03479.md) (2021) [3] Forming Molecular States with Hadronic Rescattering

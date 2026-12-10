@@ -12,9 +12,11 @@ The main theoretical approaches include advanced many-body techniques and symmet
 
 Open questions and active directions include the role of pairing fluctuations and isospin symmetry restoration at high spins. "Pairing fluctuations and gauge symmetry restoration" highlights the transition from superfluid to normal phase, where dynamic fluctuations beyond mean-field become important. "Onset of T=0 Pairing and Deformations" shows that T=0 neutron-proton pairing correlations decisively influence deformation and excitation energies above 16ħ in N=Z nuclei. "Isospin-symmetry restoration within the nuclear density functional theory" proposes a projection scheme for consistent treatment of isospin breaking in high-spin states, while "An effective and efficient algorithm for the Wigner rotation matrix" addresses long-standing numerical instability in angular-momentum projection, hindering precise calculations for high-spin states.
 
-**Papers:** 72
+**Papers:** 76
 
+- [2611.15805](../papers/2611.15805.md) (2026) [1] Cross-shell excitations and the evolution of high spin states in $^{89}\mathrm{Y}$: A shell-model revisit
 - [2601.18688](../papers/2601.18688.md) (2026) [2] First observation of multi-phonon $γ$-vibrations in an odd-odd nuclear system
+- [2601.17163](../papers/2601.17163.md) (2026) [2] Degenerate coupled-cluster theory
 - [2502.06184](../papers/2502.06184.md) (2025) [2] Octupole correlations in superdeformed bands of $^{56}$Ni
 - [2405.13856](../papers/2405.13856.md) (2024) [2] In-beam $γ-$spectroscopy of the transitional nucleus $^{217}$Ac
 - [2312.01593](../papers/2312.01593.md) (2023) [2] Impacts of hexadecapole deformations on the collective energy spectra of axially deformed nuclei
@@ -67,8 +69,10 @@ Open questions and active directions include the role of pairing fluctuations an
 - [0912.4381](../papers/0912.4381.md) (2009) [2] Isospin-symmetry restoration within the nuclear density functional theory: formalism and applications
 - [0908.4486](../papers/0908.4486.md) (2009) [2] Global nuclear structure effects of tensor interaction
 - [0801.0296](../papers/0801.0296.md) (2008) [2] Triaxial projected shell model study of gamma-vibrational bands in even-even Er isotopes
+- [0707.3130](../papers/0707.3130.md) (2007) [2] Angular momentum projection of cranked Hartree-Fock states: Application to terminating bands in A~44 nuclei
 - [0706.3288](../papers/0706.3288.md) (2007) [2] Alternative experimental evidence for chiral restoration in excited baryons
 - [nucl-th/0004009](../papers/nucl-th_0004009.md) (0000) [2] nucl-th/0004009
+- [nucl-th/0105017](../papers/nucl-th_0105017.md) (0000) [2] nucl-th/0105017
 - [nucl-th/0204041](../papers/nucl-th_0204041.md) (0000) [2] nucl-th/0204041
 - [nucl-th/0211033](../papers/nucl-th_0211033.md) (0000) [2] nucl-th/0211033
 - [nucl-th/0212101](../papers/nucl-th_0212101.md) (0000) [1] nucl-th/0212101

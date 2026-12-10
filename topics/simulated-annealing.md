@@ -12,8 +12,9 @@ The main methodological threads are parameter optimization and clusterization. F
 
 Open questions and active directions include the sensitivity of cluster formation to the parameters governing the simulated annealing algorithm, as demonstrated by the FRIGA approach and studies of spectator fragmentation at low incident energies. The development of a common clusterization library (CCL) aims to standardize comparisons between methods like SACA, minimum spanning tree, and coalescence. Furthermore, the extension of these techniques to hypernuclei production and the exploration of hybrid quantum-classical schemes, such as hybrid quantum annealing via molecular dynamics, represent emerging frontiers that seek to improve computational efficiency and accuracy for large-scale nuclear many-body problems.
 
-**Papers:** 20
+**Papers:** 21
 
+- [2611.27402](../papers/2611.27402.md) (2026) [2] Quantum computing for gearing down complex many-fermion problems
 - [2512.02084](../papers/2512.02084.md) (2025) [1] Modifications in clusterization procedures for heavy-ion collisions: minimum spanning tree, simulated annealing, coalesc...
 - [2312.15534](../papers/2312.15534.md) (2023) [2] The imprint of conservation laws on correlated particle production
 - [2312.09648](../papers/2312.09648.md) (2023) [2] Structure of single $Λ$-hypernuclei with Gogny-type $Λ$-nucleon forces

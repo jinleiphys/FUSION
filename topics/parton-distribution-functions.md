@@ -14,8 +14,37 @@ The main approaches include global DGLAP analyses of nuclear PDFs, as in the EPS
 
 Open questions and active directions include the determination of parton distributions at large x, where new data on weak boson production and the free neutron structure function from Jefferson Lab have reduced uncertainties on the d/u ratio. The gluon distribution in nuclei remains poorly constrained, with large uncertainties at moderate x, and the momentum fraction carried by gluons in the pion is now estimated at about 30% from combined Drell-Yan and HERA data. Lattice QCD calculations at the physical point now show overlap with phenomenological PDFs for polarized distributions, offering a path toward first-principles extraction. The interplay between open heavy flavor transport and quarkonium dissociation in the quark-gluon plasma is also an active area, studied via coupled Boltzmann transport equations.
 
-**Papers:** 521 (showing first 100 of 521)
+**Papers:** 551 (showing first 100 of 551)
 
+- [2611.33662](../papers/2611.33662.md) (2026) [2] Introducing Parton-Level Fluctuations in the TRENTo-Sea Model
+- [2611.31745](../papers/2611.31745.md) (2026) [2] Light-cone distributions of vector and scalar bound states in the Schwinger model from tensor networks
+- [2611.31401](../papers/2611.31401.md) (2026) [2] Nuclear deep-inelastic scattering as a BSM probe via SMEFT
+- [2611.10259](../papers/2611.10259.md) (2026) [2] Evidence for quark+quark pairing in proton formation
+- [2610.31122](../papers/2610.31122.md) (2026) [1] Parton distribution functions of the proton in a hot isospin-asymmetric nuclear medium and finite nuclei
+- [2610.28778](../papers/2610.28778.md) (2026) [2] Quark TMDPDFs from Large to Small $x$: A Unified Description of CSS, DGLAP, and Small-$x$ Double Logarithms
+- [2610.19415](../papers/2610.19415.md) (2026) [2] Constraints on pion parton distributions at small $x$ from leading-neutron electroproduction data
+- [2610.17485](../papers/2610.17485.md) (2026) [2] Parton and nuclear dynamics at large $x$: the CJ26 global QCD analysis
+- [2610.13633](../papers/2610.13633.md) (2026) [1] nCTEQ26 nuclear parton distribution functions
+- [2610.08360](../papers/2610.08360.md) (2026) [1] Medium modification of pseudoscalar meson structure: Distribution amplitudes and parton distribution functions
+- [2610.06483](../papers/2610.06483.md) (2026) [2] Nuclear structure functions and EMC effect in a relativistic deuteron
+- [2609.37152](../papers/2609.37152.md) (2026) [2] Impact of Open Heavy-Flavour Production on nCTEQ Nuclear PDFs
+- [2609.24783](../papers/2609.24783.md) (2026) [2] Comparative Study of Color Glass Condensate and Collinear Frameworks for Large-Transverse-Momentum Semi-Inclusive Deep I...
+- [2609.19620](../papers/2609.19620.md) (2026) [2] Higher twists in QCD
+- [2609.17974](../papers/2609.17974.md) (2026) [2] Internal structure of exotic hadron candidate $f_0$(980) by using fragmentation functions
+- [2609.16945](../papers/2609.16945.md) (2026) [2] Matching relations for gluon TMDs up to one-loop accuracy
+- [2609.16292](../papers/2609.16292.md) (2026) [2] Comprehensive study of $Υ$($n$S) production in Oxygen+Oxygen collisions at LHC
+- [2609.01163](../papers/2609.01163.md) (2026) [2] Saturation effects in diffractive deep inelastic scattering
+- [2608.09608](../papers/2608.09608.md) (2026) [2] Prospects for early heavy-quark measurements at the EIC
+- [2607.23497](../papers/2607.23497.md) (2026) [1] Effects of flavor-mixings on charged kaon and pion parton distribution functions
+- [2607.18581](../papers/2607.18581.md) (2026) [2] Transport phenomena and observables associated with viscous properties of an anisotropic hot QCD medium at finite baryon...
+- [2607.09237](../papers/2607.09237.md) (2026) [1] Tensor-polarized parton distribution functions of the deuteron by a convolution model
+- [2607.07664](../papers/2607.07664.md) (2026) [2] Single inclusive hadron and jet production in lepton-hadron scattering
+- [2607.02302](../papers/2607.02302.md) (2026) [2] A Maximum-Entropy Method for Zero-Skewness Valence GPDs Constrained by Nucleon Electromagnetic Form Factors
+- [2607.02438](../papers/2607.02438.md) (2026) [2] Event-axis TMD measurements in $e^+e^-$ and SIDIS
+- [2607.02441](../papers/2607.02441.md) (2026) [2] Transverse-spin dependent energy-energy correlators in proton-proton collisions within the dihadron fragmentation framew...
+- [2606.22602](../papers/2606.22602.md) (2026) [2] Quantum Simulation of Generalized Parton Distributions in the Schwinger Model
+- [2606.20923](../papers/2606.20923.md) (2026) [2] Event-Level QCD Inference Framework for Quark-Gluon Imaging
+- [2606.20981](../papers/2606.20981.md) (2026) [2] Gluon GTMD at strong coupling: fixed-spin saddle factorization and Reggeization
 - [2606.17133](../papers/2606.17133.md) (2026) [2] Short-Range Correlations Between Partons in a Proton
 - [2606.08830](../papers/2606.08830.md) (2026) [2] Nuclear parton distributions and nuclear shadowing
 - [2606.03042](../papers/2606.03042.md) (2026) [1] Chiral Quark Soliton Model And Nucleon Parton Distribution Functions
@@ -31,6 +60,7 @@ Open questions and active directions include the determination of parton distrib
 - [2604.15724](../papers/2604.15724.md) (2026) [2] Theoretical modeling of charged current $ν_μ(\barν_μ)-^{40}Ar$ DIS at DUNE energies
 - [2604.14133](../papers/2604.14133.md) (2026) [2] AI-assisted modeling and Bayesian inference of unpolarized quark transverse momentum distributions from Drell-Yan data
 - [2604.13157](../papers/2604.13157.md) (2026) [2] Proton Structure from Neural Simulation-Based Inference at the LHC
+- [2604.07509](../papers/2604.07509.md) (2026) [2] Forward trijet production in proton-nucleus collisions: gluon initiated channel
 - [2604.01996](../papers/2604.01996.md) (2026) [2] Tackling inverse problems for PDFs from lattice QCD
 - [2604.01248](../papers/2604.01248.md) (2026) [2] Origin of the Covariant Wigner Operator as a Quantum Amplitude in QCD
 - [2603.25941](../papers/2603.25941.md) (2026) [2] Kaon Boer-Mulders function using a contact interaction
@@ -86,33 +116,3 @@ Open questions and active directions include the determination of parton distrib
 - [2502.16259](../papers/2502.16259.md) (2025) [2] A systematic study of initial state quark energy loss in fixed target proton nucleus collision
 - [2502.02667](../papers/2502.02667.md) (2025) [2] Bremsstrahlung photon contributions to parton energy loss at high virtuality ($Q^2$) : a perturbative calculation at $O(...
 - [2501.18044](../papers/2501.18044.md) (2025) [2] Recent open heavy flavor studies for the Electron-Ion Collider
-- [2501.07059](../papers/2501.07059.md) (2025) [2] Test for universality of short-range correlations in pion-induced Drell-Yan Process
-- [2501.03476](../papers/2501.03476.md) (2025) [2] Strange mesons with one dynamical gluon: A light-front approach
-- [2501.00665](../papers/2501.00665.md) (2024) [2] Strangeness in the proton from W+charm production and SIDIS data
-- [2412.15958](../papers/2412.15958.md) (2024) [2] Heavy-quark mass effects in off-light-cone distributions
-- [2412.14154](../papers/2412.14154.md) (2024) [2] Small-$x$ Asymptotics of the Leading-Twist Flavor Singlet Quark TMDs
-- [2412.14247](../papers/2412.14247.md) (2024) [2] Secondary Lund jet plane as a gluon enriched sample
-- [2412.08682](../papers/2412.08682.md) (2024) [2] Jet substructure of light and heavy flavor jets at RHIC
-- [2412.07717](../papers/2412.07717.md) (2024) [2] Probing nonperturbative transverse momentum dependent PDFs with chiral perturbation theory: the $\bar{d}-\bar{u}$ asymme...
-- [2411.15376](../papers/2411.15376.md) (2024) [2] Kaon Distribution Functions from Empirical Information
-- [2411.09762](../papers/2411.09762.md) (2024) [2] Efficient Quantum Simulation of QCD Jets on the Light Front
-- [2410.22405](../papers/2410.22405.md) (2024) [2] No-quenching baseline for energy loss signals in oxygen-oxygen collisions
-- [2410.13225](../papers/2410.13225.md) (2024) [2] Twist-3 contribution in the Drell-Yan process with tensor-polarized deuteron
-- [2410.13442](../papers/2410.13442.md) (2024) [2] Heavy-light Pseudoscalar Mesons: Light-Front Wave Functions and Generalized Parton Distributions
-- [2410.12910](../papers/2410.12910.md) (2024) [2] Effects of threshold resummation for large-$x$ PDF in large momentum effective theory
-- [2410.03966](../papers/2410.03966.md) (2024) [1] Impressions of Parton Distribution Functions
-- [2410.02747](../papers/2410.02747.md) (2024) [2] Transverse Energy-Energy Correlator for Vector Boson-Tagged Hadron Production in $pp$ and $pA$ collisions
-- [2410.00198](../papers/2410.00198.md) (2024) [1] Unlocking higher-order moments of parton distribution functions from lattice QCD
-- [2409.17234](../papers/2409.17234.md) (2024) [2] Polarized and unpolarized gluon PDFs: generative machine learning applications for lattice QCD matrix elements at short ...
-- [2409.11568](../papers/2409.11568.md) (2024) [2] Pion Boer-Mulders function using a contact interaction
-- [2409.05738](../papers/2409.05738.md) (2024) [2] Exclusive vector-quarkonium photoproduction at NLO in alpha_s in collinear factorisation with evolution of the generalis...
-- [2409.05098](../papers/2409.05098.md) (2024) [2] Heavy flavor-asymmetric pseudoscalar mesons on the light front
-- [2409.01441](../papers/2409.01441.md) (2024) [1] Parton distribution functions and transverse momentum dependence of heavy mesons
-- [2409.00221](../papers/2409.00221.md) (2024) [1] tParton: Implementation of next-to-leading order evolution of transversity parton distribution functions
-- [2408.07334](../papers/2408.07334.md) (2024) [2] Pions valence quark distributions in asymmetric nuclear matter at finite temperature
-- [2407.17107](../papers/2407.17107.md) (2024) [1] The nuclear matter effect on parton distribution functions
-- [2407.17665](../papers/2407.17665.md) (2024) [2] Incoherent diffractive production of jets in electron DIS off nuclei at high energy
-- [2407.10719](../papers/2407.10719.md) (2024) [1] Global analysis of nuclear parton distribution functions
-- [2406.18878](../papers/2406.18878.md) (2024) [1] Gluonic contributions to the pion parton distribution functions
-- [2406.17592](../papers/2406.17592.md) (2024) [2] MC-EKRT: Monte Carlo event generator with saturated minijet production for initializing 3+1 D fluid dynamics in high ene...
-- [2406.09644](../papers/2406.09644.md) (2024) [2] Bridging Electromagnetic and Gravitational Form Factors: Insights from LFHQCD

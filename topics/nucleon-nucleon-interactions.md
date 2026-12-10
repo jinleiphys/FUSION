@@ -12,8 +12,13 @@ A major theoretical approach is chiral effective field theory (EFT), which syste
 
 Open questions include the nature of nuclear binding near a quantum phase transition, as explored via lattice simulations in "Nuclear binding near a quantum phase transition." The extension of chiral EFT to hyperon-nucleon interactions is addressed in "Leading order relativistic hyperon-nucleon interactions in chiral effective field theory." Furthermore, lattice QCD calculations at unphysical pion masses, as in "Two Nucleon Systems at m_pi ~ 450 MeV from Lattice QCD," provide direct constraints from QCD, while the development of ab initio covariant density functionals, discussed in "Towards an ab initio covariant density functional for nuclear structure," aims to bridge the gap between fundamental interactions and phenomenological models.
 
-**Papers:** 305 (showing first 100 of 305)
+**Papers:** 309 (showing first 100 of 309)
 
+- [2610.40724](../papers/2610.40724.md) (2026) [2] Nuclear-geometry-tagging events in high-energy Ne--Ne collisions
+- [2610.39036](../papers/2610.39036.md) (2026) [2] Configuration-Interaction Studies of Alpha Clustering in Atomic Nuclei
+- [2608.26343](../papers/2608.26343.md) (2026) [2] Single-particle potentials in asymmetric nuclear matter within the LOCV framework
+- [2607.05080](../papers/2607.05080.md) (2026) [2] A Phenomenological Extension for Microscopic Optical Potentials
+- [2606.24343](../papers/2606.24343.md) (2026) [2] Asteroseismology of neutron stars with both hyperons and $Δ$ resonances
 - [2604.13766](../papers/2604.13766.md) (2026) [2] Spectroscopy of $^{11}$Be from the $^{10}$Be($d,p$) reaction measured in inverse kinematics by the AT-TPC in SOLARIS
 - [2603.08908](../papers/2603.08908.md) (2026) [2] Mass measurements of $^{179-184}$Yb identify an anomalous proton-neutron interaction
 - [2602.24175](../papers/2602.24175.md) (2026) [2] Theoretical Studies of alpha Clustering in Nuclei and Beyond
@@ -22,7 +27,6 @@ Open questions include the nature of nuclear binding near a quantum phase transi
 - [2512.00099](../papers/2512.00099.md) (2025) [2] Triplet pairing in neutron matter in a comprehensive diagrammatic approach
 - [2511.08366](../papers/2511.08366.md) (2025) [2] Finite-range pairing in nuclear density functional theory
 - [2509.01539](../papers/2509.01539.md) (2025) [2] Physics-Guided Neural Networks for Constructing Nucleon-Nucleon Inverse Potentials
-- [2509.00315](../papers/2509.00315.md) (2025) [2] Impacts of isolated nucleon-nucleon correlations in relativistic $^{16}$O+$^{16}$O collisions
 - [2508.09890](../papers/2508.09890.md) (2025) [2] Separable character of ab initio No-Core Shell Model one-body densities
 - [2506.10745](../papers/2506.10745.md) (2025) [2] HFB3: an axial HFB solver with Gogny forces using a 2-center HO basis (C++/Python)
 - [2505.24753](../papers/2505.24753.md) (2025) [2] Heavy Ion Double Charge Exchange Reactions as Probes for Two-Body Transition Densities
@@ -110,7 +114,3 @@ Open questions include the nature of nuclear binding near a quantum phase transi
 - [1706.07668](../papers/1706.07668.md) (2017) [2] Quantum Monte Carlo calculations of light nuclei with local chiral two- and three-nucleon interactions
 - [1701.05279](../papers/1701.05279.md) (2017) [2] Calculation of Relativistic Nucleon-Nucleon Potentials in Three-Dimensions
 - [1612.08482](../papers/1612.08482.md) (2016) [2] Leading order relativistic hyperon-nucleon interactions in chiral effective field theory
-- [1612.00685](../papers/1612.00685.md) (2016) [2] Deeply quasi-bound state in single- and double-$\bar{K}$ nuclear clusters
-- [1608.08127](../papers/1608.08127.md) (2016) [2] Realistic calculations for $c$-coefficients of the isobaric mass multiplet equation in $1p0f$ shell nuclei
-- [1608.05680](../papers/1608.05680.md) (2016) [2] Formation of hypernuclei in heavy-ion collisions around the threshold energies
-- [1608.01241](../papers/1608.01241.md) (2016) [2] Role of nuclear physics in oscillations of magnetars

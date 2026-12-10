@@ -12,13 +12,18 @@ The main approaches combine nuclear theory with astrophysical modeling. Many stu
 
 Active directions include refining the crust-core transition using Bayesian methods that incorporate nuclear experiment data and gravitational wave observations like GW170817. The role of the symmetry energy slope parameter L in determining inner crust thickness remains debated. Open questions involve the electrical conductivity of warm crusts in magnetic fields, the thermodynamics of nuclear pasta phases, and the composition and heating of accreting neutron star crusts, where multicomponent models and pycnonuclear fusion rates are under investigation.
 
-**Papers:** 146 (showing first 100 of 146)
+**Papers:** 151 (showing first 100 of 151)
 
+- [2611.17920](../papers/2611.17920.md) (2026) [1] What constrains the neutron-star crust? Present data, future measurements, and EOS doppelgängers
+- [2611.07022](../papers/2611.07022.md) (2026) [2] General-relativistic neutrino-radiation hydrodynamics of crust ejection in magnetar giant flares
+- [2611.02064](../papers/2611.02064.md) (2026) [2] Effects of Competing Reactions on $^{59}\mathrm{Cu}$ and $^{63}\mathrm{Ga}$ on Abundance Distributions in Type I X-Ray B...
+- [2611.00143](../papers/2611.00143.md) (2026) [2] Global and crustal properties of neutron stars
 - [2606.09247](../papers/2606.09247.md) (2026) [1] Bayesian analysis of the shear modulus in the neutron-star crust
 - [2606.10090](../papers/2606.10090.md) (2026) [1] Thermodynamic versus Dynamical Description of the Neutron-Star Crust-Core Instability: Implications for Crustal Observab...
 - [2601.07722](../papers/2601.07722.md) (2026) [1] Multi-Physics Bayesian Analysis of Neutron Star Crust Using Relativistic Mean-Field Model
 - [2512.19593](../papers/2512.19593.md) (2025) [1] Neutron star crust and outer core equation of state from chiral effective field theory with quantified uncertainties
 - [2512.12866](../papers/2512.12866.md) (2025) [2] Local Quantum Friction with Pairing: Unitary Dissipation in Large Fermi Systems
+- [2512.00874](../papers/2512.00874.md) (2025) [1] Thermal conduction and thermopower of inner crusts of magnetized neutron stars
 - [2507.06837](../papers/2507.06837.md) (2025) [2] Does HESS J1731-347 have a thick crust ?
 - [2507.05746](../papers/2507.05746.md) (2025) [2] Dynamical scheme for computing the mass parameter of a system in a medium
 - [2506.05603](../papers/2506.05603.md) (2025) [1] Bayesian inference of neutron star crust properties using an ab initio-benchmarked meta-model
@@ -109,8 +114,3 @@ Active directions include refining the crust-core transition using Bayesian meth
 - [1307.4202](../papers/1307.4202.md) (2013) [1] Clusterized nuclear matter in the (proto-)neutron star crust and the symmetry energy
 - [1307.1436](../papers/1307.1436.md) (2013) [2] Imprint of the symmetry energy on the inner crust and strangeness content of neutron stars
 - [1304.4318](../papers/1304.4318.md) (2013) [1] Nuclear "pasta" structures in low-density nuclear matter and neutron star crust
-- [1303.3270](../papers/1303.3270.md) (2013) [2] Magnetar giant flare oscillations and the nuclear symmetry energy
-- [1303.1343](../papers/1303.1343.md) (2013) [2] Nuclear Masses and Neutron Stars
-- [1302.3776](../papers/1302.3776.md) (2013) [2] Some aspects of the phase diagram of nuclear matter relevant to compact stars
-- [1212.6405](../papers/1212.6405.md) (2012) [2] Review of Multi-messenger observations of neutron rich matter
-- [1212.4539](../papers/1212.4539.md) (2012) [2] Constraints on the symmetry energy from neutron star observations

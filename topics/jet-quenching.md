@@ -14,8 +14,22 @@ The theoretical framework is built on perturbative QCD approaches to parton ener
 
 Active directions include the development of a hybrid strong/weak coupling approach that treats high-$Q^2$ perturbative jet evolution separately from its interactions with a strongly coupled medium. Recent reviews emphasize the importance of jet-induced medium response and its effects on experimental observables. Open questions concern the role of interference effects in medium-induced gluon radiation, particularly for color singlet antennas, and the need to reconcile theoretical predictions with heavy quark tomography data by incorporating both elastic and inelastic energy loss mechanisms alongside path length fluctuations.
 
-**Papers:** 526 (showing first 100 of 526)
+**Papers:** 540 (showing first 100 of 540)
 
+- [2612.05846](../papers/2612.05846.md) (2026) [1] Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching
+- [2611.37065](../papers/2611.37065.md) (2026) [2] Hard Probes of QGP over the Decades
+- [2611.29777](../papers/2611.29777.md) (2026) [2] Few-gluon interactions in high-energy collisions
+- [2611.27971](../papers/2611.27971.md) (2026) [2] Soft--hard Bayesian inference in heavy-ion collisions
+- [2611.17801](../papers/2611.17801.md) (2026) [1] Novel observables for exploring jet quenching effects in individual jets
+- [2611.03757](../papers/2611.03757.md) (2026) [2] Thermofractal Dynamics in the Multisource Thermal Model: A Unified Approach to Multiparticle Production
+- [2609.11604](../papers/2609.11604.md) (2026) [2] Collinear fragmentation of pseudoscalar quarkonia from NLO NRQCD
+- [2609.09114](../papers/2609.09114.md) (2026) [2] Hydrodynamic attractors
+- [2609.05609](../papers/2609.05609.md) (2026) [1] The Colors of Jet Quenching
+- [2608.25983](../papers/2608.25983.md) (2026) [1] Jet Quenching Meets Gluon Saturation
+- [2608.25984](../papers/2608.25984.md) (2026) [2] Color Coherence and the Soft Structure of QCD Jets in Vacuum and the QGP
+- [2607.26143](../papers/2607.26143.md) (2026) [1] An Equilibrating Parton Shower for Jet Quenching and Medium Response
+- [2607.12041](../papers/2607.12041.md) (2026) [2] Using $γ$+jets to quantify medium-induced jet broadening in heavy-ion collisions
+- [2606.23971](../papers/2606.23971.md) (2026) [2] Mapping jet substructure in heavy-ion collisions with track functions
 - [2606.02693](../papers/2606.02693.md) (2026) [2] Stochastic Dynamics of Heavy Quarks in Strongly Coupled Plasma
 - [2605.30816](../papers/2605.30816.md) (2026) [1] Functional renormalization group study of the jet quenching parameter near the QCD critical end point
 - [2605.10413](../papers/2605.10413.md) (2026) [2] Light-front Hamiltonian jet evolution in the Glasma
@@ -102,17 +116,3 @@ Active directions include the development of a hybrid strong/weak coupling appro
 - [2309.00145](../papers/2309.00145.md) (2023) [2] Semi-inclusive direct photon+jet and $π^{0}$+jet correlations measured in $p+p$ and central Au+Au collisions at $\sqrt{s...
 - [2309.00156](../papers/2309.00156.md) (2023) [2] Measurement of in-medium jet modification using direct photon+jet and $π^{0}$+jet correlations in $p+p$ and central Au+A...
 - [2308.14538](../papers/2308.14538.md) (2023) [2] Production of leptons from decay of heavy-flavor hadrons in high-energy nuclear collisions
-- [2308.10035](../papers/2308.10035.md) (2023) [1] Overview: Jet quenching with machine learning
-- [2307.16250](../papers/2307.16250.md) (2023) [2] Classical vs. quantum corrections to jet broadening in a weakly coupled QGP
-- [2307.06226](../papers/2307.06226.md) (2023) [2] In-medium gluon radiation spectrum with all-order resummation of multiple scatterings in longitudinally evolving media
-- [2305.19989](../papers/2305.19989.md) (2023) [1] Jet quenching in mini-quark-gluon plasma: Medium modification factor $I_{pA}$ for photon-tagged jets
-- [2305.15491](../papers/2305.15491.md) (2023) [2] Predictions for the sPHENIX physics program
-- [2304.07196](../papers/2304.07196.md) (2023) [1] Jet substructure observables for jet quenching in Quark Gluon Plasma: a Machine Learning driven analysis
-- [2304.04649](../papers/2304.04649.md) (2023) [2] Multijet topology in high-energy nuclear collisions: jet broadening
-- [2304.03241](../papers/2304.03241.md) (2023) [2] Glasma properties in small proper time expansion
-- [2303.14660](../papers/2303.14660.md) (2023) [2] Heavy-Flavour Jets in High-Energy Nuclear Collisions
-- [2303.12595](../papers/2303.12595.md) (2023) [2] Jet momentum broadening during initial stages in heavy-ion collisions
-- [2303.08620](../papers/2303.08620.md) (2023) [2] Substructures of heavy flavor jets in $pp$ and PbPb collisions at $\sqrt{s}$ = 5.02 TeV
-- [2303.03773](../papers/2303.03773.md) (2023) [1] Search for jet quenching effects on the plain jet mass in Pb+Pb collisions at the LHC with a multiphase transport model
-- [2302.10215](../papers/2302.10215.md) (2023) [2] The LPM effect in sequential bremsstrahlung: gluon shower development
-- [2301.13467](../papers/2301.13467.md) (2023) [2] Perfect QCD -- a new Universal approach to soft QCD

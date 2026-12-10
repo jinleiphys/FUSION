@@ -12,8 +12,17 @@ The field is advanced through two main theoretical approaches. Macroscopic-micro
 
 Active directions include refining predictions for the location and properties of the superheavy island of stability, with shell corrections suggesting a central region around N=176-178 and Z=116-120. Open questions concern the precise role of continuum effects in drip-line nuclei, the angular dependence of bremsstrahlung in alpha decay, and the need for improved collective inertias and fission lifetimes for r-process calculations. The interplay between alpha decay and competing fission modes in the heaviest nuclei remains a key area of investigation, as does the extension of these models to describe charged-particle emissions from highly unstable nuclei.
 
-**Papers:** 171 (showing first 100 of 171)
+**Papers:** 180 (showing first 100 of 180)
 
+- [2611.29394](../papers/2611.29394.md) (2026) [2] Tabular Prior-data Fitted Network (TabPFN) optimization of residual correction of $α$-decay energy based on Weizsacker-S...
+- [2610.39203](../papers/2610.39203.md) (2026) [1] Enhanced structure-dependent alpha decay tunneling in deformed odd-odd nuclei via intense two-color laser pulses
+- [2609.25162](../papers/2609.25162.md) (2026) [1] Universal $Z^{2/3}/\sqrt{Q_α}$ Scaling Law in Alpha Decay from Nuclei to Neutron-Star Mergers
+- [2609.17944](../papers/2609.17944.md) (2026) [2] Alpha-cluster Formation and Decay: Four-Body Correlation and Configuration Mixing
+- [2609.03902](../papers/2609.03902.md) (2026) [1] \texorpdfstring{$α$}{}-decay for superheavy nucleus: The alpha decay energy to the one-fourth power
+- [2608.14202](../papers/2608.14202.md) (2026) [1] Enhancement of alpha-decay by positive hexadecapole deformation
+- [2607.12238](../papers/2607.12238.md) (2026) [1] Analytical penetration probability including the centrifugal potential: An improved Buck--Merchant--Perez model for alph...
+- [2607.01745](../papers/2607.01745.md) (2026) [1] Quasiparticle structure and $α$-decay scheme of nuclei along alpha-decay chain of $^{288}$Mc
+- [2606.03272](../papers/2606.03272.md) (2026) [2] How long can an atomic nucleus remain standing ? -- a fundamental quantum question
 - [2605.11252](../papers/2605.11252.md) (2026) [2] Quantum tunneling, global phases and the limits of classical action reconstructions
 - [2604.04187](../papers/2604.04187.md) (2026) [1] Nonlocality Effect in the Alpha decay half-lives of superheavy nuclei with XGBRegressor
 - [2603.16199](../papers/2603.16199.md) (2026) [1] Prediction of Alpha-Decay Half-Lives of Actinide Nuclei Using the DDM3Y Effective Interaction Potential
@@ -105,12 +114,3 @@ Active directions include refining predictions for the location and properties o
 - [1212.0419](../papers/1212.0419.md) (2012) [1] Electron shell and the alpha-decay
 - [1208.1422](../papers/1208.1422.md) (2012) [1] Alpha Decay in the Complex Energy Shell Model
 - [1208.1215](../papers/1208.1215.md) (2012) [2] Spontaneous fission modes and lifetimes of super-heavy elements in the nuclear density functional theory
-- [1205.2568](../papers/1205.2568.md) (2012) [2] Relativistic Energy Density Functional Description of Shape Transition in Superheavy Nuclei
-- [1203.5013](../papers/1203.5013.md) (2012) [2] Ground State and Saddle Point: masses and deformations for even-even superheavy nuclei with 98 < Z < 126 and 134< N < 19...
-- [1112.1026](../papers/1112.1026.md) (2011) [2] Fission properties for r-process nuclei
-- [1111.1948](../papers/1111.1948.md) (2011) [1] Decay studies of $^{288-287}115$ alpha-decay chains
-- [1111.0497](../papers/1111.0497.md) (2011) [1] Correlation between alpha-decay Energies of Superheavy Nuclei Involving Effect of Symmetry Energy
-- [1111.0505](../papers/1111.0505.md) (2011) [1] New approach for alpha decay half-lives of superheavy nuclei and applicability of WKB approximation
-- [1110.6688](../papers/1110.6688.md) (2011) [1] Alpha decay chains study for the recently observed superheavy element Z=117 within the Isospin Cluster Model
-- [1110.5822](../papers/1110.5822.md) (2011) [1] Alpha Decay Processes under a Diproton, Dineutron and Deuteron Pairing Scheme
-- [1108.3508](../papers/1108.3508.md) (2011) [2] Quasiparticle-vibration coupling in relativistic framework: shell structure of Z=120 isotopes

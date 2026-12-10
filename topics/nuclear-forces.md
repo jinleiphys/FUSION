@@ -14,12 +14,23 @@ The dominant modern approach is chiral effective field theory (chiEFT), which pr
 
 Active directions focus on refining the theory and extending its reach. Open questions include the proper renormalization of chiral forces, particularly in triplet channels as discussed by Long and Yang, and the behavior of nuclear forces in the chiral limit, relevant for connecting to lattice QCD. A major frontier is the ab initio description of heavy nuclei, where recent work by Hu et al. links the neutron skin of 208Pb to nuclear forces, bridging nuclear structure and neutron star properties. The systematic quantification of uncertainties in chiral interactions, as pursued by Ekström et al., is also a critical ongoing effort.
 
-**Papers:** 409 (showing first 100 of 409)
+**Papers:** 421 (showing first 100 of 421)
 
+- [2611.35044](../papers/2611.35044.md) (2026) [1] Contribution to the theoretical and phenomenological study of nuclear forces
+- [2611.08122](../papers/2611.08122.md) (2026) [1] Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis
+- [2610.38828](../papers/2610.38828.md) (2026) [2] Ab Initio Calculations of $^6$He + $p$ Reactions
+- [2608.27781](../papers/2608.27781.md) (2026) [2] Nuclear lattice effective field theory as a testing ground for $α$-cluster structures in ${}^{24}\mathrm{Mg}$
+- [2608.17813](../papers/2608.17813.md) (2026) [2] Data-Driven Statistical Ensembles of Chiral Nuclear Interactions
+- [2607.24211](../papers/2607.24211.md) (2026) [2] 3-body cluster gas structures in the excited $0^+$ states of $N=6$ nuclei
+- [2607.22887](../papers/2607.22887.md) (2026) [2] What we talk about when we talk about nuclear structure
+- [2607.11452](../papers/2607.11452.md) (2026) [2] Ab initio study of $β$-decay and pairing in $N=Z$ nuclei
+- [2607.05086](../papers/2607.05086.md) (2026) [2] High-precision ab initio calculations of nuclear binding energies: Tin isotopes from dripline to dripline
+- [2606.28987](../papers/2606.28987.md) (2026) [2] Ab initio $α$-$α$ scattering with high-fidelity chiral interactions
+- [2606.25019](../papers/2606.25019.md) (2026) [2] Ab initio calculations of parity-violating electron scattering off $^{48}$Ca and $^{208}$Pb
 - [2605.02826](../papers/2605.02826.md) (2026) [2] Structure of the $^8$B and $^8$Li nuclei and the astrophysical $S_{17}(0)$-factor of the $^7$Be($p,γ$)$^8$B direct captu...
 - [2604.22727](../papers/2604.22727.md) (2026) [2] Ab initio short-range nuclear matrix elements for neutrinoless double-beta decay
 - [2604.02612](../papers/2604.02612.md) (2026) [2] Halo Nuclei from Ab Initio Nuclear Theory
-- [2603.26905](../papers/2603.26905.md) (2026) [2] Linking Electromagnetic Moments to Nuclear Interactions with a Global Physics-Driven Machine-Learning Emulator
+- [2603.26905](../papers/2603.26905.md) (2026) [1] Linking Electromagnetic Moments to Nuclear Interactions with a Global Physics-Driven Machine-Learning Emulator
 - [2603.04311](../papers/2603.04311.md) (2026) [1] Similarity renormalization group for nuclear forces
 - [2603.01819](../papers/2603.01819.md) (2026) [2] Recent developments and applications of the relativistic chiral nuclear force
 - [2603.00274](../papers/2603.00274.md) (2026) [2] Spin-2 Mesons in a Relativistic Hartree Description of Nuclei
@@ -34,7 +45,6 @@ Active directions focus on refining the theory and extending its reach. Open que
 - [2509.08552](../papers/2509.08552.md) (2025) [2] A comprehensive view of nuclear shapes, rotations and vibrations from fully quantum mechanical perspectives
 - [2509.06812](../papers/2509.06812.md) (2025) [2] Ab initio calculations of beta-decay half-lives for $N=50$ neutron-rich nuclei
 - [2509.01303](../papers/2509.01303.md) (2025) [2] Zemach radii and nuclear structure effects in hyperfine splitting of Lithium
-- [2509.00315](../papers/2509.00315.md) (2025) [2] Impacts of isolated nucleon-nucleon correlations in relativistic $^{16}$O+$^{16}$O collisions
 - [2508.09252](../papers/2508.09252.md) (2025) [2] $\textit{Ab initio}$ Exact Calculation of Strongly-Correlated Nucleonic Matter
 - [2508.06838](../papers/2508.06838.md) (2025) [1] Perturbative renormalization of chiral nuclear forces at subleading order in 3S1-3D1 channel
 - [2508.06221](../papers/2508.06221.md) (2025) [2] Realistic shell model for ordinary muon capture of sd-shell nuclei
@@ -72,6 +82,7 @@ Active directions focus on refining the theory and extending its reach. Open que
 - [2404.00058](../papers/2404.00058.md) (2024) [2] Multiscale physics of atomic nuclei from first principles
 - [2402.14032](../papers/2402.14032.md) (2024) [1] Recent advances in chiral EFT based nuclear forces and their applications
 - [2402.11759](../papers/2402.11759.md) (2024) [2] Lattice QCD and Baryon-Baryon Interactions
+- [2401.11638](../papers/2401.11638.md) (2024) [2] Chiral perturbation theory with vector mesons and the pion form factors
 - [2401.06625](../papers/2401.06625.md) (2024) [2] Imaging Shapes of Atomic Nuclei in High-Energy Nuclear Collisions
 - [2401.06675](../papers/2401.06675.md) (2024) [2] Neutron-rich nuclei and neutron skins from chiral low-resolution interactions
 - [2312.13932](../papers/2312.13932.md) (2023) [2] Towards consistent nuclear interactions from chiral Lagrangians II: Symmetry preserving regularization
@@ -105,14 +116,3 @@ Active directions focus on refining the theory and extending its reach. Open que
 - [2201.02719](../papers/2201.02719.md) (2022) [2] Theory of Nuclear Fission
 - [2112.14256](../papers/2112.14256.md) (2021) [2] Prediction of (p,n) Charge-Exchange Reactions with Uncertainty Quantification
 - [2112.10582](../papers/2112.10582.md) (2021) [1] Measurement of the α-particle monopole transition form factor challenges theory: a low-energy puzzle for nuclear forces?
-- [2112.02307](../papers/2112.02307.md) (2021) [2] Laser-coolable AcOH$^+$ ion for $\mathcal{CP}$-violation searches
-- [2112.02076](../papers/2112.02076.md) (2021) [2] A comparison of two possible nuclear effective field theory expansions around the one- and two-pion exchange potentials
-- [2112.01125](../papers/2112.01125.md) (2021) [1] Ab initio predictions link the neutron skin of ${}^{208}$Pb to nuclear forces
-- [2111.11919](../papers/2111.11919.md) (2021) [2] Implications of NICER for neutron star matter: the QHC21 equation of state
-- [2111.08488](../papers/2111.08488.md) (2021) [2] Coherent elastic neutrino-nucleus scattering (CE$ν$NS) event rates for Ge, Zn and Si detector materials
-- [2111.00930](../papers/2111.00930.md) (2021) [2] What Can Possibly Go Wrong?
-- [2110.08916](../papers/2110.08916.md) (2021) [2] Low Density Neutron Star Matter with Quantum Molecular Dynamics: The Role of Vector Interactions
-- [2109.10068](../papers/2109.10068.md) (2021) [2] Approaching nuclear interactions with lattice QCD
-- [2108.10452](../papers/2108.10452.md) (2021) [2] Chiral Effective Field Theory's Impact on Advancing Quantum Monte Carlo Methods
-- [2108.03771](../papers/2108.03771.md) (2021) [2] A brief account of Steven Weinberg's legacy in ab initio many-body theory
-- [2107.08968](../papers/2107.08968.md) (2021) [1] Highest weight irreducible representations favored by nuclear forces within SU(3)-symmetric fermionic systems

@@ -12,8 +12,10 @@ The field relies on a combination of nuclear physics inputs and large-scale dete
 
 Open questions and active directions include resolving the solar abundance problem through nonstandard models with accretion, as explored in "Solar models with accretion. I." Another major challenge is controlling spallation backgrounds from cosmic-ray muons, which limit sensitivity in the MeV range for detectors like Super-Kamiokande and DUNE, as detailed in "Spallation Backgrounds in Super-Kamiokande" and "Developing the MeV potential of DUNE." Future experiments such as DUNE aim to deliver world-leading solar neutrino results by leveraging separate detection channels and the day-night effect, while also probing new physics through comparisons with reactor data.
 
-**Papers:** 91
+**Papers:** 95
 
+- [2608.25001](../papers/2608.25001.md) (2026) [2] Resonant Induced Orbital Electron Capture: Novel method for low-energy $\barν_e$ detection
+- [2606.18347](../papers/2606.18347.md) (2026) [1] Self-Calibration of the Neutrino-Argon Cross Section with Solar Neutrinos
 - [2510.12873](../papers/2510.12873.md) (2025) [2] New Spallation Background Rejection Techniques to Greatly Improve the Solar Neutrino Sensitivity of JUNO
 - [2504.11736](../papers/2504.11736.md) (2025) [2] Low-energy neutrino responses for 71Ga by electron capture rates, charge exchange reactions and shell model calculations
 - [2502.17546](../papers/2502.17546.md) (2025) [2] Determining the Density of the Sun with Neutrinos
@@ -87,6 +89,7 @@ Open questions and active directions include resolving the solar abundance probl
 - [hep-ph/9711358](../papers/hep-ph_9711358.md) (0000) [2] hep-ph/9711358
 - [hep-ph/9905220](../papers/hep-ph_9905220.md) (0000) [2] hep-ph/9905220
 - [nucl-ex/9707006](../papers/nucl-ex_9707006.md) (0000) [2] nucl-ex/9707006
+- [nucl-th/0006055](../papers/nucl-th_0006055.md) (0000) [2] nucl-th/0006055
 - [nucl-th/0009012](../papers/nucl-th_0009012.md) (0000) [2] nucl-th/0009012
 - [nucl-th/0212042](../papers/nucl-th_0212042.md) (0000) [1] nucl-th/0212042
 - [nucl-th/0310083](../papers/nucl-th_0310083.md) (0000) [2] nucl-th/0310083
@@ -100,6 +103,7 @@ Open questions and active directions include resolving the solar abundance probl
 - [nucl-th/9802050](../papers/nucl-th_9802050.md) (0000) [1] nucl-th/9802050
 - [nucl-th/9802078](../papers/nucl-th_9802078.md) (0000) [2] nucl-th/9802078
 - [nucl-th/9803003](../papers/nucl-th_9803003.md) (0000) [2] nucl-th/9803003
+- [nucl-th/9804011](../papers/nucl-th_9804011.md) (0000) [2] nucl-th/9804011
 - [nucl-th/9806067](../papers/nucl-th_9806067.md) (0000) [2] nucl-th/9806067
 - [nucl-th/9811081](../papers/nucl-th_9811081.md) (0000) [1] nucl-th/9811081
 - [nucl-th/9812033](../papers/nucl-th_9812033.md) (0000) [2] nucl-th/9812033

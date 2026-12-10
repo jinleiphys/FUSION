@@ -14,8 +14,9 @@ The field employs diverse theoretical approaches. The Color Glass Condensate (CG
 
 Active directions include the extension of TMD formalism to threshold limits, where joint threshold and TMD factorization introduces new distribution functions with universal evolution properties. The role of quantum statistics and entanglement is being investigated, with studies of double quark production in p-A collisions revealing correlations from identical fermions in quadrupole amplitudes. Future experimental opportunities, such as the AFTER@LHC fixed-target program and the JLab 12 GeV upgrade with CLAS12, promise high-luminosity measurements of TMDs and GPDs, while open questions remain about the decomposition of transverse orbital angular momentum and the reconciliation of model predictions with high-energy data.
 
-**Papers:** 13
+**Papers:** 14
 
+- [2610.17624](../papers/2610.17624.md) (2026) [2] Octupole parton structure of spin-3/2 targets
 - [2512.21228](../papers/2512.21228.md) (2025) [2] Quantum entanglement between partons in a strongly coupled quantum field theory
 - [2509.14208](../papers/2509.14208.md) (2025) [2] Gluon generalized transverse momentum dependent parton distributions and Wigner functions of the Proton
 - [2410.21604](../papers/2410.21604.md) (2024) [2] Transverse Orbital Angular Momentum in the Proton

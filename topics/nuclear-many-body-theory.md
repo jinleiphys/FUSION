@@ -10,8 +10,9 @@ The field employs a range of complementary approaches. Ab initio methods, such a
 
 Active directions include extending calculations to heavy and exotic nuclei, where the Singular Value Decomposition paper addresses the challenge of computational cost. The tidal deformation of neutron stars from GW170817 provides new constraints on dense matter models. Neutrino nucleus cross sections, as studied in the impulse approximation regime and for the spectral function of 40Ar, are a key source of systematics for experiments like LBNE. The origin of the EMC effect is being probed through correlations with nucleon removal energies, and the unbound nature of pure neutron matter imposes intrinsic correlations among equation of state parameters that help constrain high density behavior.
 
-**Papers:** 33
+**Papers:** 34
 
+- [2606.27541](../papers/2606.27541.md) (2026) [2] Single- and Double-$Λ$ Hypernuclear Correlations Calibrate $ΛΛ$ Interaction Energies
 - [2606.07035](../papers/2606.07035.md) (2026) [2] Solution of the Equation-of-Motion Phonon Method eigenvalue problems on the D-Wave quantum annealer
 - [2604.24577](../papers/2604.24577.md) (2026) [2] Neutrino Cross Sections: Low Energy
 - [2512.23644](../papers/2512.23644.md) (2025) [2] Recent advancements in the strongly coupled many-body theory for nuclear spectral computation

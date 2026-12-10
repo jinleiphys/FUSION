@@ -10,8 +10,14 @@ The main approaches rely on precise calculations of key nuclear reaction rates, 
 
 Active directions include resolving the lithium problem through improved nuclear data for 7Be destruction channels (New determination of the spectroscopic factor of 7Be ground state) and ruling out exotic explanations like enhanced electron screening (Electron screening and its effects on Big-Bang nucleosynthesis). The possibility of cosmological variation of fundamental constants remains a vibrant area, with studies deriving limits on quark mass variation from BBN and other cosmological data (Limits on Cosmological Variation of Strong Interaction and Quark Masses; Dependence of hadronic properties on Quark Masses).
 
-**Papers:** 171 (showing first 100 of 171)
+**Papers:** 177 (showing first 100 of 177)
 
+- [2609.18168](../papers/2609.18168.md) (2026) [1] Constraints from big bang nucleosynthesis and cosmological observations on varying Higgs vacuum expectation value
+- [2609.04480](../papers/2609.04480.md) (2026) [2] Astrophysical $S$-factors in primordial nucleosynthesis
+- [2607.17238](../papers/2607.17238.md) (2026) [2] Chemonuclear Transmutation and Noble Metal Synthesis
+- [2607.09158](../papers/2607.09158.md) (2026) [2] Monte Carlo rate uncertainty of the $^{8}$Li(n,$γ$)$^{9}$Li reaction within $R$-matrix framework
+- [2607.05514](../papers/2607.05514.md) (2026) [2] Deuterium-Proton Fusion in an Effective Field Theory Constructed from On-Shell Amplitudes
+- [2607.00681](../papers/2607.00681.md) (2026) [2] Elastic deuteron-deuteron scattering in the ${}^5S_2$ channel within Nuclear Lattice Effective Field Theory
 - [2604.16600](../papers/2604.16600.md) (2026) [2] A data-driven prediction for the primordial deuterium abundance
 - [2603.18717](../papers/2603.18717.md) (2026) [2] Primordial deuterium abundance from calculations of $p(n,γ)$ and $d(p,γ)$ reactions within potential-model approach
 - [2603.02652](../papers/2603.02652.md) (2026) [2] Weinberg Angle, Neutron Abundance in BBN, and Lifetime
@@ -106,9 +112,3 @@ Active directions include resolving the lithium problem through improved nuclear
 - [1401.5488](../papers/1401.5488.md) (2014) [2] Light WIMPs, Equivalent Neutrinos, BBN, and the CMB
 - [1312.5725](../papers/1312.5725.md) (2013) [2] BBN And The CMB Constrain Light, Electromagnetically Coupled WIMPs
 - [1308.3240](../papers/1308.3240.md) (2013) [2] Precision measures of the primordial abundance of deuterium
-- [1305.6155](../papers/1305.6155.md) (2013) [1] 7Be charge exchange between 7Be3+ ion and exotic long-lived negatively charged massive particle in big bang nucleosynthe...
-- [1304.3715](../papers/1304.3715.md) (2013) [2] A resolution of the cosmic Lithium problem
-- [1304.3153](../papers/1304.3153.md) (2013) [2] R-matrix analysis of reactions in the 9B compound system
-- [1303.2291](../papers/1303.2291.md) (2013) [1] A Big-Bang Nucleosynthesis Limit on the Neutral Fermion Decays into Neutrinos
-- [1301.1738](../papers/1301.1738.md) (2013) [1] Varying the light quark mass: impact on the nuclear force and Big Bang nucleosynthesis
-- [1301.1474](../papers/1301.1474.md) (2013) [2] Influence of the variation of fundamental constants on the primordial nucleosynthesis

@@ -12,8 +12,10 @@ Two main methodological threads emerge from the literature. The first uses relat
 
 Active directions visible in recent papers include the use of isobar collisions to differentiate nucleon distributions between nuclei of equal mass, with Bayesian imaging and charmonium production as probes. The evolution of clustering structure in light nuclei like beryllium isotopes is investigated through momentum distributions, while lattice effective field theory provides spatial distribution information for proton-rich nuclei such as 22Si. Open questions remain about the precise shape of nucleon distribution amplitudes and their role in hard exclusive processes like backward pion electroproduction.
 
-**Papers:** 29
+**Papers:** 31
 
+- [2609.08437](../papers/2609.08437.md) (2026) [2] Analyzing momentum distributions in light nuclei with the operator product expansion
+- [2608.14957](../papers/2608.14957.md) (2026) [2] Best Reaction Target To Determine Proton Distribution Radii of Atomic Nuclei
 - [2606.09254](../papers/2606.09254.md) (2026) [2] Meson-Nucleus Bound States with Neural-Network Quantum States
 - [2506.16865](../papers/2506.16865.md) (2025) [2] Photon Emission from Nucleon-Nucleon Bremsstrahlung in Fermi-energy Heavy-Ion Collisions
 - [2506.04961](../papers/2506.04961.md) (2025) [2] Toward an advanced phenomenology of $πN$ transition distribution amplitudes

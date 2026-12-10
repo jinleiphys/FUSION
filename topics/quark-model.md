@@ -12,8 +12,28 @@ The main theoretical approaches to this problem are diverse. One prominent metho
 
 Open questions and active directions are visible in recent papers. The existence of additional, experimentally uncharted strange hadrons predicted by quark models is suggested by comparisons of lattice QCD thermodynamics with hadron resonance gas models. The role of hyperons in massive neutron stars remains an open problem, with the maximum neutron star mass appearing to depend linearly on the strangeness content of the core. Furthermore, the nature of the third family of hybrid compact stars, modeled using a nonlocal chiral quark model, is actively investigated, particularly regarding the conditions for diquark condensation and the existence of a stable hybrid star branch.
 
-**Papers:** 1313 (showing first 100 of 1313)
+**Papers:** 1338 (showing first 100 of 1338)
 
+- [2611.27363](../papers/2611.27363.md) (2026) [2] Mass Spectra and Radiative Decay Widths of \(D_{s0}^{*}(2317)^+\), \(D_{s1}(2460)^+\) and \(D'_{s1}(2536)^+\)
+- [2611.24985](../papers/2611.24985.md) (2026) [1] Hadron masses and pseudoscalar meson form factors in a Poincaré-invariant constituent quark model
+- [2611.20588](../papers/2611.20588.md) (2026) [1] Doubly strange tetraquark as a $KK^*$ virtual state: quark-model study with harmonic traps
+- [2611.15388](../papers/2611.15388.md) (2026) [2] A unified mean-field description of dense hadron matter constrained from $χ$EFT and lattice QCD
+- [2611.01154](../papers/2611.01154.md) (2026) [2] Behavior of the zero modes in the Light-front for pseudo scalar particles: pion case
+- [2610.36316](../papers/2610.36316.md) (2026) [2] Quark Saturation in Magnetized Pure Neutron Matter
+- [2610.23041](../papers/2610.23041.md) (2026) [1] $NΛ$ interaction from a quark model: $pΛ$ femtoscopy and the hypertriton
+- [2610.12525](../papers/2610.12525.md) (2026) [2] Mass and decay angles in the $Ξ_c$--$Ξ_c'$ mixing tension: Virtual hybrids and a single-direction criterion
+- [2610.08360](../papers/2610.08360.md) (2026) [2] Medium modification of pseudoscalar meson structure: Distribution amplitudes and parton distribution functions
+- [2609.24536](../papers/2609.24536.md) (2026) [2] Spectroscopic parameters of $B_c$ meson
+- [2609.16654](../papers/2609.16654.md) (2026) [1] Constraining Proton Spin at Small $x$ with Valence Quark Model
+- [2609.04616](../papers/2609.04616.md) (2026) [2] Systematic study of baryon-baryon interactions in singly bottomed systems
+- [2608.20989](../papers/2608.20989.md) (2026) [2] Neutron star matter with hyperons: Bayesian comparison of nucleonic and SU(6)/SU(3) hyperonic models
+- [2608.18949](../papers/2608.18949.md) (2026) [1] Three-body forces in the quark model
+- [2608.15263](../papers/2608.15263.md) (2026) [2] Spin-dependent polarizabilities of heavy vector mesons
+- [2607.09288](../papers/2607.09288.md) (2026) [2] Diffusion Monte Carlo study of deuteron-like fully light hexaquarks
+- [2607.08707](../papers/2607.08707.md) (2026) [2] Heavy quark coalescence probability in the presence of a potential
+- [2606.31697](../papers/2606.31697.md) (2026) [2] Hadronic exceptional points
+- [2606.24764](../papers/2606.24764.md) (2026) [2] Radiative decays of dynamically generated pentaquarks in the chiral unitary approach: the $P_c(4457)\to P_c(4312)\,γ$ tr...
+- [2606.22865](../papers/2606.22865.md) (2026) [2] A novel approach for studying two-particle momentum correlation function in relativistic nuclear collisions
 - [2606.10356](../papers/2606.10356.md) (2026) [2] Light and Strange Baryons in Medium
 - [2606.07073](../papers/2606.07073.md) (2026) [2] Mechanical distribution of the pseudoscalar charmonium and bottomonium on the light-front
 - [2606.03042](../papers/2606.03042.md) (2026) [2] Chiral Quark Soliton Model And Nucleon Parton Distribution Functions
@@ -94,23 +114,3 @@ Open questions and active directions are visible in recent papers. The existence
 - [2409.05394](../papers/2409.05394.md) (2024) [2] Does nuclear medium affect the transverse momentum-dependent parton distributions of valence quark of pions?
 - [2409.05859](../papers/2409.05859.md) (2024) [1] Asymptotically conformal CFL quark matter within a nonlocal chiral quark model
 - [2409.03165](../papers/2409.03165.md) (2024) [2] Search for singly charmed dibaryons in baryon-baryon scattering
-- [2409.03373](../papers/2409.03373.md) (2024) [2] Doubly heavy tetraquark bound and resonant states
-- [2408.15493](../papers/2408.15493.md) (2024) [2] Investigating the $p$-$Ω$ Interaction and Correlation Functions
-- [2408.11578](../papers/2408.11578.md) (2024) [2] Strong decays of $P-$wave doubly charmed and bottom baryons
-- [2408.07334](../papers/2408.07334.md) (2024) [2] Pions valence quark distributions in asymmetric nuclear matter at finite temperature
-- [2408.07131](../papers/2408.07131.md) (2024) [2] Search for baryon junctions in e+A collisions at the Electron Ion Collider
-- [2407.21397](../papers/2407.21397.md) (2024) [2] Electromagnetic $|G_E/G_M|$ ratios of hyperons at large timelike $q^2$
-- [2407.13990](../papers/2407.13990.md) (2024) [1] Exploring the first-order phase transition in neutron stars using the parity doublet model and NJL-type quark model
-- [2407.14548](../papers/2407.14548.md) (2024) [1] Triply charm and bottom tetraquarks in a constituent quark model
-- [2407.10063](../papers/2407.10063.md) (2024) [2] Two-pion emission decays of negative parity singly heavy baryons
-- [2407.08893](../papers/2407.08893.md) (2024) [1] Polarized Dipole Scattering Amplitudes meet the Valence Quark Model
-- [2407.07232](../papers/2407.07232.md) (2024) [2] Triply-heavy/strange baryons with Cornell potential on a quantum computer
-- [2407.01064](../papers/2407.01064.md) (2024) [2] Magnetic Polarisability of Octet Baryons via Lattice QCD
-- [2407.01759](../papers/2407.01759.md) (2024) [1] A chiral quark model analysis of the $\bar KN$ interaction
-- [2406.19208](../papers/2406.19208.md) (2024) [1] Study of the $Ω_{ccc}Ω_{ccc}$ and $Ω_{bbb}Ω_{bbb}$ dibaryons in constituent quark model
-- [2406.17193](../papers/2406.17193.md) (2024) [2] Hybrid isentropic twin stars
-- [2406.13530](../papers/2406.13530.md) (2024) [1] Resonances in the quark model
-- [2406.07958](../papers/2406.07958.md) (2024) [2] Weak interaction axial form factors of the octet baryons in nuclear medium
-- [2406.07743](../papers/2406.07743.md) (2024) [2] Off-shell pion properties: electromagnetic form factors and light-front wave functions
-- [2406.00981](../papers/2406.00981.md) (2024) [2] Understanding the nature of the $Δ(1600)$ resonance
-- [2406.01697](../papers/2406.01697.md) (2024) [1] Exploring doubly-heavy tetraquarks in constituent-quark-model based meson-meson coupled-channels approach

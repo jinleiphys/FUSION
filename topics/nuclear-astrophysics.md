@@ -12,8 +12,14 @@ The main approaches combine experimental nuclear data with theoretical models to
 
 Open questions include the exact mechanism of core-collapse supernova explosions and the nature of the dense matter equation of state at high densities. Recent work investigates observable consequences of non-smooth structure in the speed of sound, such as first-order phase transitions or crossovers that could produce ultra-heavy neutron stars. The role of neutron star mergers as an r-process site, confirmed by GW170817, and the need for model-independent determinations of neutron-skin thickness remain active directions.
 
-**Papers:** 239 (showing first 100 of 239)
+**Papers:** 245 (showing first 100 of 245)
 
+- [2610.40907](../papers/2610.40907.md) (2026) [2] The Importance of Curium-250 to the $γ$-Ray Signature of $r$-Process Remnants
+- [2610.31514](../papers/2610.31514.md) (2026) [2] Can Coulomb breakup of $N=Z$ clustered nuclei constrain capture cross sections? Analyzing the $α(d,γ){}^{6}\mathrm{Li}$ ...
+- [2610.11630](../papers/2610.11630.md) (2026) [2] Physics-informed interpretable forms for dipole resonances and quantities relevant for astrophysics
+- [2609.27403](../papers/2609.27403.md) (2026) [2] Multi-Model Analysis of the Astrophysical $S(E)$ Factor for the $^{9}\mathrm{Be}(p,α)^{6}\mathrm{Li}$ Reaction and Its I...
+- [2609.07027](../papers/2609.07027.md) (2026) [2] Machine Learning Assisted Parametrisation and Prediction of Bare to Neutral $β^-$ Decay Rate Ratios of Fully Ionised Ato...
+- [2609.05145](../papers/2609.05145.md) (2026) [2] Signals for Nuclear Solid-Liquid Phase Transition in Clustering Nuclei
 - [2604.09935](../papers/2604.09935.md) (2026) [2] From credible shell model interactions to neutron-capture uncertainties
 - [2603.04789](../papers/2603.04789.md) (2026) [2] Bayesian Learning of (n,p) Reaction Cross Sections with Quantified Uncertainties
 - [2602.12503](../papers/2602.12503.md) (2026) [2] Chiral symmetry restoration and hyperon suppression in neutron stars
@@ -108,9 +114,3 @@ Open questions include the exact mechanism of core-collapse supernova explosions
 - [1812.04438](../papers/1812.04438.md) (2018) [1] Nuclear Astrophysics in the Multimessenger Era: A Partnership Made in Heaven
 - [1812.04582](../papers/1812.04582.md) (2018) [2] Impact of $^{16}$O($γ$,$α$)$^{12}$C measurements on the $^{12}$C($α,γ$)$^{16}$O astrophysical reaction rate
 - [1811.09175](../papers/1811.09175.md) (2018) [1] Asymptotic theory of charged particle transfer reactions at low energies and nuclear astrophysics
-- [1810.08996](../papers/1810.08996.md) (2018) [2] Weakly Bound Neutron-Rich Nuclei and Cosmic Phenomena
-- [1810.06812](../papers/1810.06812.md) (2018) [2] Extrapolation of scattering data to the negative-energy region. Application to the $p-^{16}$O system
-- [1809.09980](../papers/1809.09980.md) (2018) [2] Connection between asymptotic normalization coefficients and resonance widths of mirror states
-- [1809.02619](../papers/1809.02619.md) (2018) [2] Study of various few-body systems using Gaussian expansion method (GEM)
-- [1806.08955](../papers/1806.08955.md) (2018) [2] From Nuclei to the Cosmos: Tracing Heavy-Element Production with the Oldest Stars
-- [1805.10183](../papers/1805.10183.md) (2018) [2] Nuclear processes in Astrophysics: Recent progress

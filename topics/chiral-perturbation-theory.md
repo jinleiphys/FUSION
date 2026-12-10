@@ -12,8 +12,33 @@ The field is characterized by several methodological threads. A major focus is t
 
 Open questions and active directions are visible in several recent papers. The nature of the chiral phase transition at finite isospin density is explored, with a conjecture that the transition from hadron to quark matter is smooth. The thermal evolution of cold dense nuclear matter is being investigated, with results showing a rapid decrease of the chiral condensate at high baryon chemical potential, indicating a tendency toward chiral restoration. Furthermore, the development of hidden local symmetry models aims to incorporate vector mesons and describe the chiral phase transition, while new regularization schemes for chiral potentials, such as semilocal momentum space regularization, continue to refine the description of nuclear forces.
 
-**Papers:** 1328 (showing first 100 of 1328)
+**Papers:** 1354 (showing first 100 of 1354)
 
+- [2612.06786](../papers/2612.06786.md) (2026) [2] Finite-isospin QCD equation of state from a chiral model with asymptotic constraints
+- [2612.02882](../papers/2612.02882.md) (2026) [2] Exact chiral nuclear waffle phase in dense QCD
+- [2611.31719](../papers/2611.31719.md) (2026) [1] BPS baryonic tubes in chiral perturbation theory minimally coupled with electrodynamics and a novel crossover
+- [2611.30535](../papers/2611.30535.md) (2026) [2] Chiral crossover responses in a magnetic field: Finite-$μ_5$ matching in the NJL model
+- [2611.25062](../papers/2611.25062.md) (2026) [1] Naturalness scale inference in chiral perturbation theory and chiral logarithms
+- [2611.09297](../papers/2611.09297.md) (2026) [1] Collins-Soper kernel at large $b$ from Chiral Perturbation Theory
+- [2611.10166](../papers/2611.10166.md) (2026) [2] Pion and kaon electromagnetic form factors in a flavor-dressed contact interaction: the role of Nf-screening on dynamica...
+- [2610.39588](../papers/2610.39588.md) (2026) [2] Glashow-Weinberg relation in isospin-asymmetric nuclear matter
+- [2610.32947](../papers/2610.32947.md) (2026) [2] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at n...
+- [2610.27884](../papers/2610.27884.md) (2026) [1] Peripheral nucleon-nucleon scattering with explicit vector mesons in chiral perturbation theory
+- [2610.10016](../papers/2610.10016.md) (2026) [2] Two-pion exchange potential in $D^{(*)}D^{(*)}$ system
+- [2609.05006](../papers/2609.05006.md) (2026) [2] Accessing the Wess-Zumino-Witten term using Lattice QCD
+- [2608.30434](../papers/2608.30434.md) (2026) [2] Meson gravitational D-form factors and symmetry breaking in low-energy QCD
+- [2608.26608](../papers/2608.26608.md) (2026) [2] Fermi gas of domain-wall Skyrmions in QCD in a strong magnetic field
+- [2608.22845](../papers/2608.22845.md) (2026) [2] $Δ$ resonance contributions to QED radiative corrections in neutron and inverse beta decay
+- [2608.18995](../papers/2608.18995.md) (2026) [2] Symmetries of QCD and their relevance for low-energy nuclear physics
+- [2608.15263](../papers/2608.15263.md) (2026) [2] Spin-dependent polarizabilities of heavy vector mesons
+- [2608.14794](../papers/2608.14794.md) (2026) [2] Radiative corrections to neutron $β$ decay with explicit $Δ(1232)$ degrees of freedom
+- [2608.11144](../papers/2608.11144.md) (2026) [2] QCD Vacuum in an Inhomogeneous Magnetic Field
+- [2608.01272](../papers/2608.01272.md) (2026) [2] Properties of the $D_{s0}^*(2317)^\pm$ in hot and dense nuclear matter
+- [2607.25844](../papers/2607.25844.md) (2026) [1] Form factors of the $ρ$-meson in chiral perturbation theory
+- [2607.01443](../papers/2607.01443.md) (2026) [2] The theory of electric dipole moments: the view from below
+- [2606.30834](../papers/2606.30834.md) (2026) [1] Extraction of the nucleon axial form factor from Lattice QCD using NNLO chiral perturbation theory
+- [2606.25486](../papers/2606.25486.md) (2026) [2] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at l...
+- [2606.08329](../papers/2606.08329.md) (2026) [2] Lepton $g-2$ non-universality of hadronic contributions and a sub-GeV window to New Physics
 - [2604.27993](../papers/2604.27993.md) (2026) [2] Hadron properties at finite temperature
 - [2604.26715](../papers/2604.26715.md) (2026) [2] Thermodynamics of magnetized matter in hot and dense QCD
 - [2604.07113](../papers/2604.07113.md) (2026) [2] QED radiative corrections in inverse beta decay from virtual pions
@@ -21,7 +46,6 @@ Open questions and active directions are visible in several recent papers. The n
 - [2603.28842](../papers/2603.28842.md) (2026) [2] Dimer Effective Field Theory
 - [2603.11158](../papers/2603.11158.md) (2026) [2] Comprehensive Effective Field Theory Analysis for Baryon Number Violating Processes
 - [2603.08596](../papers/2603.08596.md) (2026) [2] Radiative corrections to the nucleon isovector $g_V$ and $g_A$
-- [2603.06547](../papers/2603.06547.md) (2026) [2] Chiral-Maxwell Cavity EFT: Photon Condensation and Quantum-Optics Limits
 - [2603.04116](../papers/2603.04116.md) (2026) [1] Topological observables and domain wall tension from finite temperature chiral perturbation theory
 - [2603.01819](../papers/2603.01819.md) (2026) [2] Recent developments and applications of the relativistic chiral nuclear force
 - [2602.23044](../papers/2602.23044.md) (2026) [2] Form factors of the $ρ$ meson from effective field theory and the lattice
@@ -46,7 +70,6 @@ Open questions and active directions are visible in several recent papers. The n
 - [2510.09476](../papers/2510.09476.md) (2025) [2] Emergence of the $π(1300)$ Resonance from Lattice QCD
 - [2509.20844](../papers/2509.20844.md) (2025) [2] Baryons as linked vortices in QCD matter with isospin asymmetry
 - [2509.03613](../papers/2509.03613.md) (2025) [2] Strong CP Violation and large-$N_c$ spin-flavor symmetry
-- [2509.00838](../papers/2509.00838.md) (2025) [2] $S$-wave kaon-nucleon interactions from lattice QCD at the physical point
 - [2508.02207](../papers/2508.02207.md) (2025) [2] Gravitational form factors of the nucleon from the chiral effective model
 - [2507.21220](../papers/2507.21220.md) (2025) [1] Gravitational form factors of the nucleon in the Skyrme model based on scale-invariant chiral perturbation theory
 - [2507.12544](../papers/2507.12544.md) (2025) [2] Parton distribution and fragmentation functions with massive gluons
@@ -91,26 +114,3 @@ Open questions and active directions are visible in several recent papers. The n
 - [2405.06557](../papers/2405.06557.md) (2024) [2] Steady electric currents in magnetized QCD and their use for the equation of state
 - [2403.06599](../papers/2403.06599.md) (2024) [2] Dark matter scattering off ${}^2$H and ${}^4$He nuclei within chiral effective field theory
 - [2402.14032](../papers/2402.14032.md) (2024) [2] Recent advances in chiral EFT based nuclear forces and their applications
-- [2402.00430](../papers/2402.00430.md) (2024) [2] Sound velocity peak induced by the chiral partner in dense two-color QCD
-- [2401.17756](../papers/2401.17756.md) (2024) [2] Electromagnetic form factors of the transition from the Delta to the nucleon
-- [2401.14188](../papers/2401.14188.md) (2024) [2] Interactions of the Pseudoscalar Meson Octet and the Baryon Decuplet in the Continuum and a Finite Volume
-- [2401.14293](../papers/2401.14293.md) (2024) [2] The three-pion $K$-matrix at NLO in ChPT
-- [2401.11638](../papers/2401.11638.md) (2024) [1] Chiral perturbation theory with vector mesons and the pion form factors
-- [2401.09440](../papers/2401.09440.md) (2023) [2] Proton and neutron electromagnetic radii and magnetic moments from lattice QCD
-- [2312.08266](../papers/2312.08266.md) (2023) [2] Spin relaxation rate for baryons in thermal pion gas
-- [2312.05193](../papers/2312.05193.md) (2023) [1] Gravitational $p \to Δ^+ $ transition form factors in chiral perturbation theory
-- [2312.01013](../papers/2312.01013.md) (2023) [2] $σ$ exchange in the one-boson exchange model involving the ground state octet baryons
-- [2311.07471](../papers/2311.07471.md) (2023) [2] Goldberger-Treiman relation and Wu-type experiment in the decuplet sector
-- [2311.03880](../papers/2311.03880.md) (2023) [2] Chiral Soliton Lattice turns into 3D crystal
-- [2310.17511](../papers/2310.17511.md) (2023) [2] Domain-wall Skyrmion phase in a rapidly rotating QCD matter
-- [2310.16133](../papers/2310.16133.md) (2023) [2] The renormalization of the shell-model GT operator starting from effective field theory for nuclear systems
-- [2310.07796](../papers/2310.07796.md) (2023) [1] Light quark mass dependence of nucleon electromagnetic form factors in dispersively modified chiral perturbation theory
-- [2309.02314](../papers/2309.02314.md) (2023) [2] The role of three-nucleon potentials within the shell model: past and present
-- [2308.16448](../papers/2308.16448.md) (2023) [2] Topological transition in a parallel electromagnetic field
-- [2308.09397](../papers/2308.09397.md) (2023) [2] $K^+ N$ elastic scatterings for estimation of in-medium quark condensate with strange quarks
-- [2307.08620](../papers/2307.08620.md) (2023) [2] Magnetic polarizability of a charged pion from four-point functions in lattice QCD
-- [2306.14472](../papers/2306.14472.md) (2023) [2] Pion condensation in dense QCD, the dilute Bose gas, and speedy Goldstone bosons
-- [2306.03138](../papers/2306.03138.md) (2023) [2] Effective field theory for radiative corrections to charged-current processes I: Vector coupling
-- [2306.00870](../papers/2306.00870.md) (2023) [2] Constraining Palatini gravity with GR-independent equations of state for neutron stars
-- [2305.09633](../papers/2305.09633.md) (2023) [1] Chiral perturbation theory of the hyperfine splitting in (muonic) hydrogen
-- [2305.07045](../papers/2305.07045.md) (2023) [2] On the role of isospin violation in the pion-nucleon $σ$-term

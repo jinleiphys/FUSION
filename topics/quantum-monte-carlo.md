@@ -14,8 +14,19 @@ The main methodological thread is the Green's function Monte Carlo algorithm, de
 
 Open questions center on the role of three-nucleon forces, particularly in neutron-rich systems and dense matter. Recent work investigates the hyperon puzzle in neutron stars, where three-body hyperon-nucleon interactions fundamentally soften the equation of state. The correlation between short-range three-neutron interactions and the nuclear symmetry energy remains an active direction, with chiral effective field theory providing a framework for reliable uncertainty estimates in astrophysical contexts.
 
-**Papers:** 274 (showing first 100 of 274)
+**Papers:** 285 (showing first 100 of 285)
 
+- [2612.03874](../papers/2612.03874.md) (2026) [2] Diagrammatic quasi-Monte Carlo study of a one-dimensional strongly interacting Fermi gas at finite temperatures
+- [2611.24825](../papers/2611.24825.md) (2026) [2] Three-nucleon potentials and their matrix elements for $δ_{\mathrm{NS}}$ in superallowed $β$ decays
+- [2611.18830](../papers/2611.18830.md) (2026) [2] Determination of $V_{ud}$ from superallowed $β$ decays using effective field theory
+- [2611.18843](../papers/2611.18843.md) (2026) [2] Ab initio calculations of ${\barδ_\text{NS}}$ and extraction of ${V_{ud}}$ using effective field theory
+- [2607.21929](../papers/2607.21929.md) (2026) [1] Phaseless auxiliary-field quantum Monte Carlo in the Hartree-Fock-Bogoliubov manifold
+- [2607.20917](../papers/2607.20917.md) (2026) [1] Gauge Auxiliary-Field Quantum Monte Carlo Method for Many-Fermion Systems
+- [2607.14214](../papers/2607.14214.md) (2026) [2] Exploring the shell structure of trapped superfluid gases
+- [2607.08830](../papers/2607.08830.md) (2026) [2] Stochastic Similarity Renormalization Group
+- [2607.06044](../papers/2607.06044.md) (2026) [1] Full Uncertainty Quantification of Sign-Problem-Free Quantum Monte Carlo Methods and Nuclear Lattice Effective Field The...
+- [2607.05525](../papers/2607.05525.md) (2026) [1] Full configuration interaction quantum Monte Carlo for accurate $\textit{ab initio}$ nuclear structure calculations: alg...
+- [2606.22341](../papers/2606.22341.md) (2026) [1] Full Configuration Interaction Quantum Monte Carlo for Accurate $\textit{Ab Initio}$ Nuclear Structure Calculations
 - [2606.14558](../papers/2606.14558.md) (2026) [2] Tomography of Atomic Nuclei
 - [2606.12998](../papers/2606.12998.md) (2026) [2] Efficient emulation of nuclear ground states with neural-network variational Monte Carlo and eigenvector continuation
 - [2606.11153](../papers/2606.11153.md) (2026) [1] Quantum Monte Carlo calculations of Zemach moments in $A\leq 9$ nuclei
@@ -105,14 +116,3 @@ Open questions center on the role of three-nucleon forces, particularly in neutr
 - [2007.15570](../papers/2007.15570.md) (2020) [1] A quantum Monte Carlo based approach to intranuclear cascades
 - [2007.11237](../papers/2007.11237.md) (2020) [2] Comment on "Quasielastic lepton scattering and back-to-back nucleons in the short-time approximation", by S. Pastore et ...
 - [2007.06589](../papers/2007.06589.md) (2020) [2] Satisfying the compressibility sum rule in neutron matter
-- [2007.04427](../papers/2007.04427.md) (2020) [2] The Equation of State of Nuclear Matter : from Finite Nuclei to Neutron Stars
-- [2006.01429](../papers/2006.01429.md) (2020) [2] From weak to strong: constrained extrapolation of perturbation series with applications to dilute Fermi systems
-- [2005.12124](../papers/2005.12124.md) (2020) [2] Low-Dimensional Fluctuations and Pseudogap in Gaudin-Yang Fermi Gases
-- [2004.07744](../papers/2004.07744.md) (2020) [2] Direct Astrophysical Tests of Chiral Effective Field Theory at Supranuclear Densities
-- [2004.05263](../papers/2004.05263.md) (2020) [2] Chiral Effective Field Theory Calculations of Weak Transitions in Light Nuclei
-- [2004.05014](../papers/2004.05014.md) (2020) [2] Emergence of a pseudogap in the BCS-BEC crossover
-- [2003.07710](../papers/2003.07710.md) (2020) [2] Ab initio study of $\boldsymbol{(ν_\ell,\ell^-)}$ and $\boldsymbol{(\overlineν_\ell,\ell^+)}$ inclusive scattering in $^...
-- [2001.01374](../papers/2001.01374.md) (2020) [1] Atomic nuclei from quantum Monte Carlo calculations with chiral EFT interactions
-- [1912.09411](../papers/1912.09411.md) (2019) [2] Nuclear and neutron-star matter from local chiral interactions
-- [1908.04288](../papers/1908.04288.md) (2019) [2] Clustering of Four-Component Unitary Fermions
-- [1908.00174](../papers/1908.00174.md) (2019) [2] The virial expansion of attractively interacting Fermi gases in 1D, 2D, and 3D, up to fifth order

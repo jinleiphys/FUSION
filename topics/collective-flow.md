@@ -12,8 +12,26 @@ The main approaches include relativistic hydrodynamics and microscopic transport
 
 Open questions and active directions include the role of bulk viscosity, which has been shown to enhance flow harmonics from \(v_2\) to \(v_5\) at intermediate transverse momenta in event-by-event viscous hydrodynamics. The interpretation of triangular flow as arising from event-by-event fluctuations in initial conditions, followed by collective flow, remains an active area. Additionally, the dynamics of heavy quarks (charm and bottom) in the QGP, including resonant interactions and parton coalescence, are being explored to probe the strongly interacting nature of the medium. The collapse of flow at beam energies around 10 A\(\cdot\)GeV, observed by NA49, is interpreted as potential evidence for a first-order phase transition at high baryon density, a direction that continues to motivate experimental and theoretical work.
 
-**Papers:** 346 (showing first 100 of 346)
+**Papers:** 362 (showing first 100 of 362)
 
+- [2611.40584](../papers/2611.40584.md) (2026) [2] Sound velocity in quarkyonic matter within the quark-meson coupling model
+- [2611.34562](../papers/2611.34562.md) (2026) [1] Equilibrium baseline for transverse-momentum correlations in Au+Au collisions at $\sqrt{s_{NN}} = 3$-$39$ GeV: Conservat...
+- [2611.30429](../papers/2611.30429.md) (2026) [2] Revealing Nuclear Shape through Identified-Hadron Flow Decorrelations
+- [2611.21219](../papers/2611.21219.md) (2026) [2] Heavy-quark gluon radiation in transversely flowing QCD matter: First-subeikonal corrections
+- [2611.09643](../papers/2611.09643.md) (2026) [1] On the collective flow puzzle in ultra-central heavy-ion collisions
+- [2611.08122](../papers/2611.08122.md) (2026) [2] Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis
+- [2611.05028](../papers/2611.05028.md) (2026) [2] Observation of Scaling of Higher-Order Flow in a Unitary Fermi Gas
+- [2611.05239](../papers/2611.05239.md) (2026) [2] Elliptic and triangular flow responses in O+O and Ne+Ne collisions from hydrodynamics and kinetic theory
+- [2610.36922](../papers/2610.36922.md) (2026) [2] Improved nonflow control for multiparticle correlators and system-size-dependent evolution from OO to Pb--Pb collisions ...
+- [2610.26621](../papers/2610.26621.md) (2026) [2] Fluctuations of $v_2$ versus fluctuations of $\varepsilon_2$: Beyond linear and cubic response
+- [2610.22477](../papers/2610.22477.md) (2026) [2] Exploring QCD Matter through Energy Correlators of Soft Hadrons
+- [2610.19632](../papers/2610.19632.md) (2026) [1] Collective-flow signatures of bubble nuclei in intermediate-energy projectile fragmentation reactions
+- [2609.15856](../papers/2609.15856.md) (2026) [2] Neutron Skin Effects on Particle Emission in Heavy-Ion Collisions: A Topic Review with Astrophysical and Nuclear Structu...
+- [2609.00897](../papers/2609.00897.md) (2026) [2] Femtoscopy as a New Probe of the Nuclear Equation of State
+- [2608.17828](../papers/2608.17828.md) (2026) [1] Symbolic Regression for Interpretable Emulation of Proton Collective Flow in Intermediate-Energy Heavy-Ion Collisions
+- [2608.17967](../papers/2608.17967.md) (2026) [2] The elliptic wind on jet wakes in high-energy heavy-ion collisions
+- [2607.18752](../papers/2607.18752.md) (2026) [1] Nonlinear collective flow reveals the breakdown of quadrupole--hexadecapole scaling in heavy ion collisions
+- [2607.04273](../papers/2607.04273.md) (2026) [1] Relativistic Hydrodynamics and Vorticity Dynamics in High-Energy Heavy-Ion Collisions: A Collective Flow Perspective
 - [2606.10258](../papers/2606.10258.md) (2026) [2] Nonflow Subtraction Beyond Two-Particle Correlations
 - [2606.00171](../papers/2606.00171.md) (2026) [2] Dependence of two-particle azimuthal correlations on the forward rapidity gap width in pPb collisions at $\sqrt{s_\mathr...
 - [2604.26785](../papers/2604.26785.md) (2026) [2] Effectiveness of nonflow suppression using multi-particle correlators
@@ -21,7 +39,6 @@ Open questions and active directions include the role of bulk viscosity, which h
 - [2604.05144](../papers/2604.05144.md) (2026) [2] Species-dependent viscous corrections at particlization: A novel relaxation time approximation approach
 - [2603.21633](../papers/2603.21633.md) (2026) [2] Bayesian extraction of TMC-free collectivity in p+p and p+Pb collisions at the LHC
 - [2603.07160](../papers/2603.07160.md) (2026) [1] Kinetic Freeze-Out Conditions and Net Baryon Density in Au+Au Collisions at $\sqrt{s_{NN}} = 7.7$--$39$ GeV within a Col...
-- [2602.18683](../papers/2602.18683.md) (2026) [2] Nucleon Size Independence of Hadronic Nucleus-Nucleus Cross Sections
 - [2602.13991](../papers/2602.13991.md) (2026) [2] Bayesian Analyses of Proton Multiple Flow Components in Intermediate Heavy Ion Collisions with Momentum-Dependent Intera...
 - [2601.13374](../papers/2601.13374.md) (2026) [1] Trace Anomaly of Cold Dense Matter Constrained by Collective Flow
 - [2512.00114](../papers/2512.00114.md) (2025) [1] Characterizing the Neutron Skin of $^{48}$Ca Through Collective Flow at the CERN Large Hadron Collider
@@ -36,7 +53,6 @@ Open questions and active directions include the role of bulk viscosity, which h
 - [2507.05208](../papers/2507.05208.md) (2025) [2] Extraction of ground-state nuclear deformations from ultra-relativistic heavy-ion collisions: Nuclear structure physics ...
 - [2506.05849](../papers/2506.05849.md) (2025) [2] Femtoscopic signatures of unique nuclear structures in relativistic collisions
 - [2506.04029](../papers/2506.04029.md) (2025) [2] Accessing proton number fluctuations in limited regions of phase space
-- [2504.15245](../papers/2504.15245.md) (2025) [2] Probing the octupole deformation of $^{238}$U in high-energy nuclear collisions
 - [2503.14815](../papers/2503.14815.md) (2025) [2] Study of event and particle selection effects on elliptic flow background at the isobar experiments based on AMPT model
 - [2503.12846](../papers/2503.12846.md) (2025) [2] Effect of transverse momentum conservation and flow on symmetric cumulants $sc_{2,3} \left \{ 4 \right \}$ and $sc_{2,3,...
 - [2502.08027](../papers/2502.08027.md) (2025) [2] Benchmarking nuclear matrix elements of $0νββ$ decay with high-energy nuclear collisions
@@ -98,19 +114,3 @@ Open questions and active directions include the role of bulk viscosity, which h
 - [2206.05332](../papers/2206.05332.md) (2022) [1] Impact of nuclear deformation on collective flow observables in relativistic U+U collisions
 - [2206.01943](../papers/2206.01943.md) (2022) [1] Ratios of collective flow observables in high-energy isobar collisions are insensitive to final state interactions
 - [2205.02409](../papers/2205.02409.md) (2022) [2] Evolution of global polarization in relativistic heavy-ion collisions within a perturbative approach
-- [2205.00120](../papers/2205.00120.md) (2022) [2] Implications of the isobar run results for chiral magnetic effect in heavy ion collisions
-- [2204.01038](../papers/2204.01038.md) (2022) [1] Multiparticle azimuthal cumulants from transverse momentum conservation and collective flow
-- [2202.08732](../papers/2202.08732.md) (2022) [2] In-medium hadronization of heavy quarks and its effect on charmed meson and baryon distributions in heavy-ion collisions
-- [2201.08486](../papers/2201.08486.md) (2022) [2] Critical point particle number fluctuations from molecular dynamics
-- [2111.08963](../papers/2111.08963.md) (2021) [1] Effects of hydrodynamic and initial longitudinal fluctuations on rapidity decorrelation of collective flow
-- [2111.02908](../papers/2111.02908.md) (2021) [2] Constraining the nucleon size with relativistic nuclear collisions
-- [2110.03590](../papers/2110.03590.md) (2021) [1] Jet Drift and Collective Flow in Heavy-Ion Collisions
-- [2109.07594](../papers/2109.07594.md) (2021) [1] Mean-field update in the JAM microscopic model: Mean-field effects on collective flow in high-energy heavy-ion collision...
-- [2104.09513](../papers/2104.09513.md) (2021) [1] Ab Initio Coupling of Jets to Collective Flow in the Opacity Expansion Approach
-- [2104.08179](../papers/2104.08179.md) (2021) [1] Collective flow in single-hit QCD kinetic theory
-- [2104.05551](../papers/2104.05551.md) (2021) [2] Interpreting the charge-dependent flow and constraining the chiral magnetic wave with event shape engineering
-- [2012.11454](../papers/2012.11454.md) (2020) [1] Collective flow at SIS energies within a hadronic transport approach: Influence of light nuclei formation and equation o...
-- [2012.04352](../papers/2012.04352.md) (2020) [2] On nuclear coalescence in small interacting systems
-- [2009.09586](../papers/2009.09586.md) (2020) [2] Collectivity in large and small systems formed in ultrarelativistic collisions
-- [2008.11540](../papers/2008.11540.md) (2020) [2] Application of artificial intelligence in the determination of impact parameter in heavy-ion collisions at intermediate ...
-- [2008.08623](../papers/2008.08623.md) (2020) [2] Charge Conservation and Higher Moments of Charge Fluctuations

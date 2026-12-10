@@ -14,8 +14,17 @@ The primary approach to this problem is *ab initio* nuclear structure theory, of
 
 Active directions focus on the limits of binding and the role of emergent phenomena. The neutron drip line in the calcium region is being explored using global mass models and statistical machine learning to assess the impact of recent discoveries of extremely neutron-rich isotopes. Evidence from *ab initio* lattice simulations suggests that nature is near a quantum phase transition, driven by quantum fluctuations, which may govern how protons and neutrons bind. A major open challenge is the multiscale physics of nuclei, where traditional shell structure melts near the driplines, requiring a unified non-perturbative framework that captures both short- and long-range correlations.
 
-**Papers:** 189 (showing first 100 of 189)
+**Papers:** 201 (showing first 100 of 201)
 
+- [2611.23355](../papers/2611.23355.md) (2026) [2] Isospin effects and symmetry energy in nuclear reactions
+- [2610.37811](../papers/2610.37811.md) (2026) [2] Nuclei on the Light Front and Electron Scattering
+- [2610.20072](../papers/2610.20072.md) (2026) [2] Constraining three-nucleon forces in nuclear lattice effective field theory
+- [2610.06483](../papers/2610.06483.md) (2026) [2] Nuclear structure functions and EMC effect in a relativistic deuteron
+- [2609.16892](../papers/2609.16892.md) (2026) [2] Double parton scattering off nuclei and the double-EMC effect
+- [2607.29634](../papers/2607.29634.md) (2026) [2] Explicitly on-shell currents in relativistic mean field models
+- [2607.15064](../papers/2607.15064.md) (2026) [2] Extracting nuclear charge radii from binding energies: a single-parameter empirical formula with structural corrections
+- [2607.05086](../papers/2607.05086.md) (2026) [1] High-precision ab initio calculations of nuclear binding energies: Tin isotopes from dripline to dripline
+- [2606.28287](../papers/2606.28287.md) (2026) [2] Bridging Ab Initio Symmetries and Global Nuclear Masses with Interpretable Neural Networks
 - [2606.12166](../papers/2606.12166.md) (2026) [1] Saturation of Nuclear Binding from Lattice Hamiltonians
 - [2603.28872](../papers/2603.28872.md) (2026) [2] Quark-Mass Dependence of Light-Nuclei Masses from Lattice QCD and Trace-Anomaly Contributions to Nuclear Bindings
 - [2602.23032](../papers/2602.23032.md) (2026) [1] Nuclear binding, correlations, and the $A$-dependence of the EMC effect
@@ -107,12 +116,3 @@ Active directions focus on the limits of binding and the role of emergent phenom
 - [1311.2291](../papers/1311.2291.md) (2013) [2] Nuclear Dependence in Weak Structure Functions and the Determination of Weak Mixing Angle
 - [1310.5879](../papers/1310.5879.md) (2013) [2] Modeling nuclear parton distribution functions
 - [1309.0820](../papers/1309.0820.md) (2013) [1] Nuclear binding energies from a BPS Skyrme model
-- [1306.6939](../papers/1306.6939.md) (2013) [2] Nuclear σ-terms and Scalar-Isoscalar WIMP-Nucleus Interactions from Lattice QCD
-- [1306.3829](../papers/1306.3829.md) (2013) [2] Nuclear medium effects in Drell-Yan process
-- [1304.6558](../papers/1304.6558.md) (2013) [2] Eta-nuclear bound states revisited
-- [1304.5593](../papers/1304.5593.md) (2013) [2] Variation in displacement energies due to isospin nonconserving forces
-- [1303.5928](../papers/1303.5928.md) (2013) [2] Determination of $sin^{2}θ_W$ using $ν(\barν)$-Nucleus scattering
-- [1302.5817](../papers/1302.5817.md) (2013) [1] Odd-even staggerings on nuclear binding energy described by the covariant density functional theory
-- [1212.2050](../papers/1212.2050.md) (2012) [2] Fluctuating parts of nuclear ground state correlation energies
-- [1210.2702](../papers/1210.2702.md) (2012) [2] Double binding energy differences: Mean-field or pairing effect?
-- [1209.3468](../papers/1209.3468.md) (2012) [2] Lattice Gauge Theory and the Origin of Mass

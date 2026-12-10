@@ -10,8 +10,9 @@ The main approaches rely on isospin and momentum dependent transport models, suc
 
 Open questions and active directions focus on constraining the symmetry energy at supra-saturation densities, which remains uncertain. Recent papers explore the influence of light nuclei on neutrino-driven supernova outflows and the role of the isovector scalar channel in asymmetric nuclear matter. The planned Facility for Rare Isotope Beams (FRIB) is highlighted as a future laboratory that will provide intense beams to access key nuclear regions, enabling further studies of the EOS of dense neutron-rich matter and its implications for neutron star structure and the origin of elements.
 
-**Papers:** 60
+**Papers:** 62
 
+- [2609.15856](../papers/2609.15856.md) (2026) [2] Neutron Skin Effects on Particle Emission in Heavy-Ion Collisions: A Topic Review with Astrophysical and Nuclear Structu...
 - [2311.03180](../papers/2311.03180.md) (2023) [2] Measurement of the energy of the 8.3-eV isomer of 229mTh with photoelectric effect
 - [2210.10924](../papers/2210.10924.md) (2022) [2] Nuclear Equation of State and Single-nucleon Potential from Gogny-like Energy Density Functionals Encapsulating Effects ...
 - [2108.13717](../papers/2108.13717.md) (2021) [2] Three-body optical potentials in $(d,p)$ reactions and their influence on indirect study of stellar nucleosynthesis
@@ -56,6 +57,7 @@ Open questions and active directions focus on constraining the symmetry energy a
 - [nucl-th/0107020](../papers/nucl-th_0107020.md) (0000) [1] nucl-th/0107020
 - [nucl-th/0112034](../papers/nucl-th_0112034.md) (0000) [2] nucl-th/0112034
 - [nucl-th/0212102](../papers/nucl-th_0212102.md) (0000) [2] nucl-th/0212102
+- [nucl-th/0301031](../papers/nucl-th_0301031.md) (0000) [1] nucl-th/0301031
 - [nucl-th/0301039](../papers/nucl-th_0301039.md) (0000) [1] nucl-th/0301039
 - [nucl-th/0308001](../papers/nucl-th_0308001.md) (0000) [2] nucl-th/0308001
 - [nucl-th/0312026](../papers/nucl-th_0312026.md) (0000) [1] nucl-th/0312026

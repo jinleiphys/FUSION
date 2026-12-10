@@ -14,8 +14,15 @@ The main approaches include transfer reactions, which are central to studying sh
 
 Active directions include the production of new exotic nuclei via multinucleon transfer, as explored in reactions like 58Ni+124Sn and 154Sm+160Gd. The isospin equilibration process in near-barrier reactions is being studied with quantum molecular dynamics models. Open questions involve the nature of neutron-proton pairing along the N=Z line and the extraction of scattering lengths from production reactions, such as pp to K+ p Lambda. The recent discovery of a two-neutron halo in 29F challenges traditional shell closures, highlighting the ongoing need to understand nuclear structure at the limits of stability.
 
-**Papers:** 244 (showing first 100 of 244)
+**Papers:** 251 (showing first 100 of 251)
 
+- [2612.02698](../papers/2612.02698.md) (2026) [3] Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed Neutron Emission
+- [2610.40037](../papers/2610.40037.md) (2026) [2] Sizeable mixing between the coexisting normal and intruder structures of $^{96}$Zr revealed through lifetime measurement...
+- [2609.02704](../papers/2609.02704.md) (2026) [3] Halo-EFT: an effective and efficient tool to study reactions with halo nuclei
+- [2609.00410](../papers/2609.00410.md) (2026) [3] What Are We Talking About When We Talk About Nuclear Reactions
+- [2608.28417](../papers/2608.28417.md) (2026) [2] Implications of relativistic corrections on high-momentum nucleon-transfer reactions
+- [2607.17238](../papers/2607.17238.md) (2026) [3] Chemonuclear Transmutation and Noble Metal Synthesis
+- [2607.00900](../papers/2607.00900.md) (2026) [3] Nuclear electromagnetic moments by spin-precession methods
 - [2606.02270](../papers/2606.02270.md) (2026) [2] The spectrum of $^{18}$O in terms of the multiconfigurational dynamical symmetry
 - [2605.16533](../papers/2605.16533.md) (2026) [3] One- and two-nucleon transfer in $^{\mathbf{116}}$Sn+$^{\mathbf{60}}$Ni: A coupled reaction channel analysis
 - [2604.13766](../papers/2604.13766.md) (2026) [2] Spectroscopy of $^{11}$Be from the $^{10}$Be($d,p$) reaction measured in inverse kinematics by the AT-TPC in SOLARIS
@@ -109,10 +116,3 @@ Active directions include the production of new exotic nuclei via multinucleon t
 - [1903.10580](../papers/1903.10580.md) (2019) [3] Elastic scattering, inelastic excitation, and 1n pick-up transfer cross sections for $^{10}$B+$^{120}$Sn at energies nea...
 - [1903.00335](../papers/1903.00335.md) (2019) [3] Revisiting fission-probability data using $\mathcal{R}$-matrix Monte-Carlo simulations : application to Pu fissile isoto...
 - [1902.06595](../papers/1902.06595.md) (2019) [3] States of the $^{12}$C Nucleus in the Toroidal Configuration
-- [1902.01616](../papers/1902.01616.md) (2019) [1] TDHF Theory and Its Extensions for the Multinucleon Transfer Reaction: a Mini Review
-- [1812.09152](../papers/1812.09152.md) (2018) [2] Neutron transfer reactions in halo effective field theory
-- [1812.05197](../papers/1812.05197.md) (2018) [2] Two-neutron transfer reactions and shape phase transitions in the microscopically-formulated interacting boson model
-- [1812.01761](../papers/1812.01761.md) (2018) [3] The 9Li(d,p) reaction, a specific probe of 10Li, paradigm of parity--inverted nuclei around N=6 closed shell
-- [1811.03111](../papers/1811.03111.md) (2018) [3] Recent developments for the optical model of nuclei
-- [1811.02118](../papers/1811.02118.md) (2018) [3] Dominance of tensor correlations in high-momentum nucleon pairs studied by (p,pd) reaction
-- [1811.01231](../papers/1811.01231.md) (2018) [3] Inclusive breakup reaction of a two-cluster projectile on a two-fragment target: A genuine four-body problem

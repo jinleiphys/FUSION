@@ -12,8 +12,11 @@ Key approaches include reaction network calculations that trace the rp process u
 
 Open questions include the precise role of shape isomers in waiting point nuclei and their effect on isotopic abundances, as explored in projected shell model work. The remaining mass uncertainties for proton-rich nuclei, particularly in the A=41-75 region, continue to limit the accuracy of X-ray burst model predictions. The impact of neutron superfluidity on deep crustal heating for realistic thermonuclear ash compositions, as addressed in recent crustal heating studies, remains an active area of investigation.
 
-**Papers:** 43
+**Papers:** 46
 
+- [2612.03223](../papers/2612.03223.md) (2026) [1] Shell-model study for weak interaction rates of $rp$-process waiting point nuclei
+- [2609.06638](../papers/2609.06638.md) (2026) [2] Reentrance of proton-neutron pairing in hot nuclear systems
+- [2607.11452](../papers/2607.11452.md) (2026) [2] Ab initio study of $β$-decay and pairing in $N=Z$ nuclei
 - [2512.14145](../papers/2512.14145.md) (2025) [1] Impact of experimental mass of $^{70}$Kr on the $^{68}$Se waiting-point in $rp$-process
 - [2505.03502](../papers/2505.03502.md) (2025) [1] Nuclear structure and weak rates of heavy waiting point nuclei under rp-process conditions
 - [2505.00143](../papers/2505.00143.md) (2025) [1] Enhanced Nuclear Binding Near the Proton Dripline Opens Possible Bypass of the $^{64}{\rm Ge}$ rp-process Waiting Point

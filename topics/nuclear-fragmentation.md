@@ -14,8 +14,9 @@ The field employs a range of theoretical approaches. Transport models, such as t
 
 Active directions include the characterization of the nuclear matter phase transition in finite systems, with recent work extracting critical exponents and a critical temperature of 8.3 MeV from event-by-event data. The role of isospin asymmetry is a key focus, predicting neutron distillation and new chemical instabilities in the liquid-gas transition. Future measurements, such as spectator tagging in electron-deuteron deep-inelastic scattering at a future Electron-Ion Collider, aim to extract free neutron structure functions and study nuclear modifications. The extension of fragmentation models to higher energies, including quark-gluon degrees of freedom at LHC energies, represents an emerging frontier.
 
-**Papers:** 58
+**Papers:** 59
 
+- [2607.24034](../papers/2607.24034.md) (2026) [2] Systematic Parameter Optimization of Quantum Molecular Dynamics Models Using Multi-Ion Fragmentation Data: Implications ...
 - [2602.13360](../papers/2602.13360.md) (2026) [1] Nuclear Fragmentation at Intermediate Energies in the DCM-QGSM-SMM Model
 - [2510.20014](../papers/2510.20014.md) (2025) [1] Nuclear Fragmentation at the Future Electron-Ion Collider
 - [2503.19395](../papers/2503.19395.md) (2025) [2] Quantum molecular dynamics model based on relativistic mean field theory for light nucleus fragmentation in hadron thera...

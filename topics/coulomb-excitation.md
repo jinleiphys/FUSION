@@ -12,8 +12,12 @@ The main approaches span from low to relativistic energies and include both pert
 
 Open questions and active directions include the role of anharmonicities and non-linearities in the multiphonon picture, as microscopic calculations show increases of 10 to 20 percent in excitation cross sections beyond the standard approach. The investigation of double giant resonances aims to determine how far the harmonic picture of boson-type excitations holds in finite fermion systems. Recent papers also explore the use of mutual Coulomb excitation as a tag for impact parameter in coherent vector meson photoproduction, and the development of quantum simulation algorithms for nuclear inelastic scattering, promising exponential speedups for simulating the dynamics of these complex scattering problems.
 
-**Papers:** 117 (showing first 100 of 117)
+**Papers:** 121 (showing first 100 of 121)
 
+- [2610.28202](../papers/2610.28202.md) (2026) [1] Reconciling anomalous quadrupole deformation in $^{200,202}$Hg with Coulomb excitation
+- [2609.19300](../papers/2609.19300.md) (2026) [2] Three-State Mixing as a Phenomenological Framework for Multiple Shape Coexistence
+- [2608.12118](../papers/2608.12118.md) (2026) [2] Quasi-real photons as a probe of exotic nuclei
+- [2607.09551](../papers/2607.09551.md) (2026) [2] Beyond Sphericity in a Semi-Magic Nucleus: Multiple-Shape Coexistence in $^{116}$Sn
 - [2604.10972](../papers/2604.10972.md) (2026) [2] Microscopic investigation of $E2$ matrix elements in atomic nuclei -- II
 - [2603.24022](../papers/2603.24022.md) (2026) [1] Precision Tests of Isospin Symmetry through Coulomb excitation of A = 62 Nuclei
 - [2603.24341](../papers/2603.24341.md) (2026) [2] The dipole strength distribution of $^8$He and decay characteristics
@@ -110,7 +114,3 @@ Open questions and active directions include the role of anharmonicities and non
 - [nucl-th/0512016](../papers/nucl-th_0512016.md) (0000) [2] nucl-th/0512016
 - [nucl-th/0604010](../papers/nucl-th_0604010.md) (0000) [2] nucl-th/0604010
 - [nucl-th/0605053](../papers/nucl-th_0605053.md) (0000) [1] nucl-th/0605053
-- [nucl-th/0610082](../papers/nucl-th_0610082.md) (0000) [2] nucl-th/0610082
-- [nucl-th/0703055](../papers/nucl-th_0703055.md) (0000) [1] nucl-th/0703055
-- [nucl-th/9505006](../papers/nucl-th_9505006.md) (0000) [1] nucl-th/9505006
-- [nucl-th/9601039](../papers/nucl-th_9601039.md) (0000) [2] nucl-th/9601039

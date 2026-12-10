@@ -10,8 +10,14 @@ The cornerstone of the theory is the energy density functional, implemented prim
 
 Open questions and active directions center on quantifying the limits of the nuclear landscape and the impact of mass uncertainties on r-process nucleosynthesis. Recent work uses Bayesian methodology to provide quantified predictions of proton and neutron drip lines. The challenge of reproducing charge radii, particularly the unexpected increases in neutron-rich potassium isotopes that challenge the magic character of N=32, drives further functional development. Emulator techniques, such as the reduced basis method, are emerging to accelerate many-body calculations, while the simultaneous description of finite nuclei and neutron star properties remains a key goal for functional optimization.
 
-**Papers:** 153 (showing first 100 of 153)
+**Papers:** 160 (showing first 100 of 160)
 
+- [2612.06686](../papers/2612.06686.md) (2026) [1] A Tour of Nuclear Density Functional Theory: Foundations and Frontiers
+- [2610.38390](../papers/2610.38390.md) (2026) [2] Glauber Description of Reaction Cross Sections with Bogoliubov Many-Body Wave Functions
+- [2610.13048](../papers/2610.13048.md) (2026) [2] Octupole correlations in the excited $0^+$ states and two-neutron transfers in actinide nuclei
+- [2609.03903](../papers/2609.03903.md) (2026) [1] Reduced-basis method for linear response within nuclear density functional theory
+- [2609.00836](../papers/2609.00836.md) (2026) [1] Neural-Network-Based Variational Method in Nuclear Density Functional Theory: Application to the Kohn--Sham method
+- [2607.10433](../papers/2607.10433.md) (2026) [2] Emulating Density Functional Theory Calculations via Empirical Interpolation
 - [2605.26088](../papers/2605.26088.md) (2026) [2] Multipole tomography of atomic nuclei with conserved symmetries
 - [2605.15623](../papers/2605.15623.md) (2026) [2] Microscopic derivation of the interacting boson model parameters with machine learning
 - [2605.11256](../papers/2605.11256.md) (2026) [1] Rigorous proof of the Strutinsky energy theorem and foundations of nuclear density functional theory
@@ -62,6 +68,7 @@ Open questions and active directions center on quantifying the limits of the nuc
 - [2112.03382](../papers/2112.03382.md) (2021) [2] Nuclear Charge Radii of the Nickel Isotopes $^{58-68,70}$Ni
 - [2111.15025](../papers/2111.15025.md) (2021) [2] Microscopic analysis of induced nuclear fission dynamics
 - [2111.12464](../papers/2111.12464.md) (2021) [2] Universal trend of charge radii of even-even Ca-Zn nuclei
+- [2111.04675](../papers/2111.04675.md) (2021) [2] Nuclear DFT analysis of electromagnetic moments in odd near doubly magic nuclei
 - [2110.00204](../papers/2110.00204.md) (2021) [2] Effects of Many-body Interactions in Hypernuclei with Korea-IBS-Daegu-SKKU Functionals
 - [2107.14436](../papers/2107.14436.md) (2021) [2] Toward ab initio charge symmetry breaking in nuclear energy density functionals
 - [2106.02279](../papers/2106.02279.md) (2021) [2] Charge radii of potassium isotopes in the RMF(BCS)* approach
@@ -105,10 +112,3 @@ Open questions and active directions center on quantifying the limits of the nuc
 - [1510.03251](../papers/1510.03251.md) (2015) [2] Isospin effects in N~Z nuclei in extended Density Functional Theory
 - [1510.03017](../papers/1510.03017.md) (2015) [2] Resonances and Reactions from Mean-Field Dynamics
 - [1509.02353](../papers/1509.02353.md) (2015) [2] Multipole modes in deformed nuclei within the finite amplitude method
-- [1508.06611](../papers/1508.06611.md) (2015) [2] Twist-averaged boundary conditions for nuclear pasta Hartree-Fock calculations
-- [1507.04686](../papers/1507.04686.md) (2015) [2] Theoretical study of triaxial shapes of neutron-rich Mo and Ru nuclei
-- [1507.00045](../papers/1507.00045.md) (2015) [2] Collective inertia of Nambu-Goldstone mode from linear response theory
-- [1506.05975](../papers/1506.05975.md) (2015) [2] Subtraction method in the second random--phase approximation: first applications with a Skyrme energy functional
-- [1503.05894](../papers/1503.05894.md) (2015) [1] Uncertainty Quantification and Propagation in Nuclear Density Functional Theory
-- [1501.06994](../papers/1501.06994.md) (2015) [1] Complex-energy approach to sum rules within nuclear density functional theory
-- [1501.03572](../papers/1501.03572.md) (2015) [1] Uncertainty Quantification for Nuclear Density Functional Theory and Information Content of New Measurements

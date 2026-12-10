@@ -12,12 +12,64 @@ The main approaches combine theoretical modeling with astrophysical constraints.
 
 Open questions and active directions focus on the observational signatures of quark matter in neutron stars. Recent work by Annala et al. provides model-independent evidence for quark matter cores in massive neutron stars by combining astrophysical observations with ab-initio calculations. The possibility of a first-order hadron-quark phase transition is being explored through its imprint on gravitational waves from neutron star mergers, where Bauswein et al. show that the dominant postmerger frequency f_peak can deviate significantly from empirical relations if a stable quark matter core forms. The existence of absolutely stable strange quark matter remains an open question, with perturbative calculations pointing to a narrow range of parameters where it may exist.
 
-**Papers:** 1653 (showing first 100 of 1653)
+**Papers:** 1709 (showing first 100 of 1709)
 
+- [2612.04749](../papers/2612.04749.md) (2026) [2] QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data
+- [2612.02769](../papers/2612.02769.md) (2026) [2] Assessing the impact of smoothing priors on nonparametric inference of the nuclear equation of state
+- [2611.23071](../papers/2611.23071.md) (2026) [2] Flavor-dependent quark-mass scaling and the fate of the strange-matter window in self-bound quark stars
+- [2611.21368](../papers/2611.21368.md) (2026) [2] Astrophysical Constraints for Bosonic Dark Matter in and Around Quark Stars
+- [2611.08163](../papers/2611.08163.md) (2026) [2] Chiral invariant mass and scale symmetry in dense matter from a dilaton compensated parity doublet model
+- [2611.28054](../papers/2611.28054.md) (2026) [2] Early Evolution of Strange Quark Stars Admixed with Fermionic Dark Matter
+- [2611.05362](../papers/2611.05362.md) (2026) [1] Deconfinement Confined to the Heaviest Neutron Stars: Strange Quark Matter from a Flavor-Dressed Contact Interaction
+- [2611.02446](../papers/2611.02446.md) (2026) [1] Signatures of quark matter from neutron star mass-radius curve
+- [2610.36953](../papers/2610.36953.md) (2026) [2] Quasiparticle Modeling of Strange Quark Stars with In-Medium QCD Effects at Finite Temperature and Strong Magnetic Field...
+- [2610.37360](../papers/2610.37360.md) (2026) [1] Impact of Neutrino Trapping on the Equation of State and Structure of Hybrid Stars with 2SC Quark Matter
+- [2610.29243](../papers/2610.29243.md) (2026) [2] Hybrid Stars with a Crossover Equation of State
+- [2610.30233](../papers/2610.30233.md) (2026) [1] General-purpose equations of state for hadron-quark matter: first application to accretion-induced phase transitions in ...
+- [2610.28408](../papers/2610.28408.md) (2026) [1] Hybrid Stars with Different Amount of Quark Matter
+- [2610.16829](../papers/2610.16829.md) (2026) [2] Conserved-charge diffusion in hot and dense QCD matter
+- [2610.17230](../papers/2610.17230.md) (2026) [1] Universal relations for hybrid stars and their quark cores: a systematic scan of the quark-matter parameter space
+- [2610.17423](../papers/2610.17423.md) (2026) [2] Internal Nucleon Properties and the Equation of State of Ultra-Dense Matter
+- [2610.12422](../papers/2610.12422.md) (2026) [1] A Density Functional for Quark Matter with Screened Confinement Interactions
+- [2610.09480](../papers/2610.09480.md) (2026) [1] Axion effects on hybrid stars: earlier hadron-quark phase transition and larger quark-matter cores
+- [2610.07241](../papers/2610.07241.md) (2026) [2] Radial Modes of Hot Neutrino-Trapped Hybrid Stars
+- [2610.03148](../papers/2610.03148.md) (2026) [2] Twins in the Shadow: Phase Transitions in Proto-Neutron Stars
+- [2610.01117](../papers/2610.01117.md) (2026) [2] Microscopic Insights into the Quarkyonic Hadron--Quark Crossover: Lessons from Ultracold Fermi Gases
+- [2610.01701](../papers/2610.01701.md) (2026) [2] Thermodynamic signatures do not uniquely identify deconfinement in neutron stars
+- [2610.00699](../papers/2610.00699.md) (2026) [2] Coexistence of strange quark stars and neutron stars: metastability and nucleation in proto-neutron stars
+- [2609.34544](../papers/2609.34544.md) (2026) [1] Probing hydrodynamics in graphene and quark matter via Seebeck coefficient
+- [2609.29761](../papers/2609.29761.md) (2026) [2] Multi-messenger and multi-band signal from first-order phase transitions in proto-neutron stars
+- [2609.28408](../papers/2609.28408.md) (2026) [2] Strange Quark Stars and Spontaneous Scalarization
+- [2609.28710](../papers/2609.28710.md) (2026) [2] Stability of hybrid stars via catastrophe theory
+- [2609.14768](../papers/2609.14768.md) (2026) [2] Stability and Structural Properties of Hot Quark Stars within Perturbative QCD
+- [2609.09530](../papers/2609.09530.md) (2026) [2] MUSES workflows for pQCD constraints on dense matter with finite quark masses
+- [2609.07835](../papers/2609.07835.md) (2026) [2] Quantum-Geometric Meissner Effect in Magnetized Color Superconductors
+- [2609.03964](../papers/2609.03964.md) (2026) [2] Ultra-compact twin stars with hybrid equations of state from bosonic dark matter
+- [2609.01022](../papers/2609.01022.md) (2026) [2] Superfluidity and Vortex Dynamics in Neutron Stars
+- [2609.00157](../papers/2609.00157.md) (2026) [1] Magnetic field-induced enhancement and quenching of Urca emission in quark matter
+- [2608.28879](../papers/2608.28879.md) (2026) [1] Strongly coupled quark matter in neutron stars and their mergers
+- [2608.27677](../papers/2608.27677.md) (2026) [2] A doubly critical point in the color-superconducting regime of the RG-consistent NJL model
+- [2608.23147](../papers/2608.23147.md) (2026) [2] Open Quantum Systems Approaches for Heavy-Ion Collisions
+- [2608.18038](../papers/2608.18038.md) (2026) [2] Confining density functional approach to the QCD phase diagram at low temperatures and thermal twin stars
+- [2608.12632](../papers/2608.12632.md) (2026) [2] How Neutron Star Radii Encode the Dense-Matter Equation of State and Hadron-Quark Transition
+- [2608.12653](../papers/2608.12653.md) (2026) [2] Massive cold hybrid stars in a modified Polyakov-Nambu-Jona-Lasinio model
+- [2608.09195](../papers/2608.09195.md) (2026) [2] Hadron-quark phase transitions along proto-neutron-star evolution
+- [2608.06024](../papers/2608.06024.md) (2026) [1] Quark matter at finite temperature and proto-quark stars with the axion effects in SU(3) Nambu-Jona-Lasinio model
+- [2607.10396](../papers/2607.10396.md) (2026) [2] Strongly interacting matter with criticality induced by modified excluded volume in core-collapse supernova simulations
+- [2607.09120](../papers/2607.09120.md) (2026) [2] Influence of chemical potential to explain the maximum mass and tidal love number of strange stars
+- [2607.07668](../papers/2607.07668.md) (2026) [2] Subsolar-mass binary mergers of strange stars and neutron stars: gravitational waves and ejecta
+- [2607.04929](../papers/2607.04929.md) (2026) [1] Revisiting the Wess-Zumino-Witten Term in Nuclear and Quark Matter under Magnetic Fields and Rotation
+- [2606.31389](../papers/2606.31389.md) (2026) [2] Cooling of Hybrid Stars with a 2SC+$<dd>$ Phase
+- [2606.30521](../papers/2606.30521.md) (2026) [2] Nonequilibrium Andreev transport at the QGP-2SC interface
+- [2606.28934](../papers/2606.28934.md) (2026) [2] Effects of Mirror Dark Matter on Neutron-Star Structure and Tidal Deformability
+- [2606.28111](../papers/2606.28111.md) (2026) [1] Dense and Cold Magnetized Quark Matter: A Review of Magnetic-Field-Independent Regularization and the Medium Separation ...
+- [2606.27465](../papers/2606.27465.md) (2026) [2] Modelling Dissipative Dynamics of r-mode Instability in Hybrid Stars
+- [2606.23772](../papers/2606.23772.md) (2026) [2] Scalar diquarks in the QCD vacuum
+- [2606.21435](../papers/2606.21435.md) (2026) [2] Is the coexistence of strange quark stars and hadronic stars favored by astrophysical data? A Bayesian analysis
+- [2606.17875](../papers/2606.17875.md) (2026) [2] Hybrid Stars with Post-Merger Rotation Profiles
 - [2605.23433](../papers/2605.23433.md) (2026) [2] Quasiradial oscillations of rotating hybrid neutron stars
 - [2606.02593](../papers/2606.02593.md) (2026) [2] Hybrid stars among mass gap objects are excluded by twin stars at $1.4\,M_\odot$
 - [2605.19657](../papers/2605.19657.md) (2026) [1] The stability of color-flavor-locked quark matter and massive CFL quark stars
-- [2605.08584](../papers/2605.08584.md) (2026) [2] Non-Parametric Equation of State Reveals Non-Conformal Behavior Beyond Neutron Star Densities
 - [2605.05005](../papers/2605.05005.md) (2026) [2] Characterizing the quark-hadron mixed phase in compact star cores : sensitivity to nuclear saturation and quark-model pa...
 - [2605.05042](../papers/2605.05042.md) (2026) [2] Can a hybrid star with constant sound speed parametrization explain the new NICER mass-radius measurements ?
 - [2605.01618](../papers/2605.01618.md) (2026) [2] Equation of State of Dense Matter: Pauli Degeneracy, Pairing Correlations, and Implications for Neutron Stars
@@ -29,8 +81,10 @@ Open questions and active directions focus on the observational signatures of qu
 - [2604.08841](../papers/2604.08841.md) (2026) [2] Crossover Equation of State Constrained by Astronomical Observations and pQCD
 - [2604.06308](../papers/2604.06308.md) (2026) [2] Anisotropic hybrid stars: Interplay of superconductivity and magnetic field leading to gravitational waves
 - [2603.26886](../papers/2603.26886.md) (2026) [2] Dynamical tidal response of neutron stars as a probe of dense-matter properties
+- [2603.26924](../papers/2603.26924.md) (2026) [2] Density screening effects in the NJL model: Chiral condensate, speed of sound, and the Critical End Point
 - [2603.25578](../papers/2603.25578.md) (2026) [2] Particle Physics and Gravitational Waves as complementary windows on the Universe
 - [2603.19085](../papers/2603.19085.md) (2026) [2] Isentropic hybrid stars in the Nambu-Jona-Lasinio model: effects of neutrino trapping
+- [2603.15429](../papers/2603.15429.md) (2026) [2] Effects of equilibrium coexisting phases in the first-order chiral transition within the Linear sigma model with quarks
 - [2603.06789](../papers/2603.06789.md) (2026) [2] Enhanced Neutrino Cooling from Parity-Doubled Nucleons in Neutron Star Cooling Simulations
 - [2602.22641](../papers/2602.22641.md) (2026) [2] Universality in spacetime $ω$ modes of quarkyonic stars
 - [2602.22969](../papers/2602.22969.md) (2026) [2] The Delta-isobar masquerade: intrahadronic phase transitions and their quark-mimicking signatures in neutron stars
@@ -60,57 +114,3 @@ Open questions and active directions focus on the observational signatures of qu
 - [2510.24396](../papers/2510.24396.md) (2025) [2] Probing the nonstrange quark star equation of state with compact stars and gravitational waves
 - [2510.23750](../papers/2510.23750.md) (2025) [2] Study of Neutron Star Properties under the Two-Flavor Quark NJL Model
 - [2510.15149](../papers/2510.15149.md) (2025) [2] Universal Relations for Elastic Hybrid Stars and Quark Stars
-- [2510.11946](../papers/2510.11946.md) (2025) [1] Universality of the chiral soliton lattice and its interaction with quark matter
-- [2510.08115](../papers/2510.08115.md) (2025) [1] Probing Strange Dark Matter through $f$-mode Oscillations of Neutron Stars with Hyperons and Quark Matter
-- [2510.08215](../papers/2510.08215.md) (2025) [2] Recent advances in perturbative QCD at high density
-- [2510.06463](../papers/2510.06463.md) (2025) [2] Classification of $g$-modes for neutron stars with a strong transition: Novel universal relation including slow stable t...
-- [2510.04661](../papers/2510.04661.md) (2025) [2] Overview of the latest developments in understanding the initial state and thermalization
-- [2510.04207](../papers/2510.04207.md) (2025) [2] Quantum computing for heavy-ion physics: near-term status and future prospects
-- [2510.02053](../papers/2510.02053.md) (2025) [2] The sharpness of the quark-hadron transition and the properties of hybrid stars
-- [2509.22932](../papers/2509.22932.md) (2025) [2] Theory of Quarkonia as Probes for Deconfinement
-- [2509.19848](../papers/2509.19848.md) (2025) [2] Abnormal dense and dilute nuclear systems
-- [2509.04831](../papers/2509.04831.md) (2025) [2] Influence of Dark Matter on Hybrid and Twin Stars
-- [2509.04240](../papers/2509.04240.md) (2025) [1] Neutrino absorption in two-flavor color-superconducting quark matter
-- [2509.02955](../papers/2509.02955.md) (2025) [1] Two-flavor chirally imbalanced quark matter beyond large $N_c$
-- [2509.03008](../papers/2509.03008.md) (2025) [2] Origin of nucleon mass in the light of PSR J0614-3329 with quark-hadron crossover
-- [2509.03517](../papers/2509.03517.md) (2025) [2] Color-superconducting quarkyonic matter
-- [2509.02118](../papers/2509.02118.md) (2025) [2] Theory Summary
-- [2509.02325](../papers/2509.02325.md) (2025) [2] Role of density profile of sub-GeV dark matter in the properties of dark matter admixed quark stars with Bayesian analys...
-- [2509.02554](../papers/2509.02554.md) (2025) [1] Bayesian inference favors quark matter in neutron star interiors
-- [2508.21735](../papers/2508.21735.md) (2025) [2] Removing cutoff artifacts in the NJL model by a Renormalization Group consistent treatment
-- [2508.19728](../papers/2508.19728.md) (2025) [2] Renormalization group analysis of color superconductivity revisited
-- [2508.19222](../papers/2508.19222.md) (2025) [2] Classification of color superconductivity by one-gluon exchange helicity amplitudes and renormalization group equations
-- [2508.10698](../papers/2508.10698.md) (2025) [2] Investigating the Impact of Higher-Order Phase Transitions in Binary Neutron-Star Mergers
-- [2508.02652](../papers/2508.02652.md) (2025) [2] PSR J0614-3329: A NICER case for Strange Quark Stars
-- [2508.00243](../papers/2508.00243.md) (2025) [2] Implication of neutron star observations to the origin of nucleon mass
-- [2507.10497](../papers/2507.10497.md) (2025) [2] Generalized Beth-Uhlenbeck approach to the thermodynamics of quark-hadron matter
-- [2507.10756](../papers/2507.10756.md) (2025) [2] Phenomenological Scaling Relations for SQM Stars with a Massive s-Quark in Gravitationally Strong Magnetic Fields under ...
-- [2507.10617](../papers/2507.10617.md) (2025) [2] Oscillations of hypothetical strange stars as an efficient source ultra-high-energy particles
-- [2507.08130](../papers/2507.08130.md) (2025) [1] Chiral and deconfinement transitions in spin-polarized quark matter
-- [2507.06577](../papers/2507.06577.md) (2025) [2] Ferromagnetic instabilities in quarkyonic matter
-- [2507.06676](../papers/2507.06676.md) (2025) [2] Two-flavor color superconductivity in a general Nambu-Jona-Lasinio model with color and charge neutrality
-- [2507.03664](../papers/2507.03664.md) (2025) [2] Equation-of-State Independent Relations in Rapidly Rotating Hybrid Stars
-- [2507.02697](../papers/2507.02697.md) (2025) [1] The $θ$-term effects on isospin asymmetric hot and dense quark matter
-- [2507.00494](../papers/2507.00494.md) (2025) [1] Susceptibilities of rotating quark matter in Fourier-Bessel basis
-- [2507.00776](../papers/2507.00776.md) (2025) [2] Hybrid Quark Stars with Quark-Quark Phase Transitions
-- [2507.00794](../papers/2507.00794.md) (2025) [1] Burgers equation for the bulk viscous pressure of quark matter
-- [2506.24069](../papers/2506.24069.md) (2025) [2] Recurring region for neutron-star observables
-- [2506.22079](../papers/2506.22079.md) (2025) [2] Nucleon-Quark Diquark-exchange Interaction
-- [2506.17569](../papers/2506.17569.md) (2025) [1] Three-dimensional equation of state extension of quark matter in Fermi-liquid theory
-- [2506.13677](../papers/2506.13677.md) (2025) [2] Bayesian Quantification of Observability and Equation of State of Twin Stars
-- [2506.09725](../papers/2506.09725.md) (2025) [2] Schwinger-Keldysh approach to tunneling transport at a hadron-quark interface
-- [2506.08144](../papers/2506.08144.md) (2025) [1] Bulk Viscosity of Two-Flavor Color Superconducting Quark Matter in Neutron Star Mergers
-- [2506.06465](../papers/2506.06465.md) (2025) [2] Perturbative QCD reveals the softening of matter in the cores of massive neutron stars
-- [2506.00139](../papers/2506.00139.md) (2025) [1] Role of thermal fluctuations in nucleation of three-flavor quark matter
-- [2505.21970](../papers/2505.21970.md) (2025) [2] Constraints on the strength of first-order phase transition and its relation to nucleon mass
-- [2505.10329](../papers/2505.10329.md) (2025) [1] Confronting recent light compact star observations with color-flavor locked quark matter
-- [2505.05241](../papers/2505.05241.md) (2025) [2] Insights into Neutron Star Matter: EoS Models and Observations
-- [2505.03588](../papers/2505.03588.md) (2025) [1] Shear viscosity and electrical conductivity of rotating quark matter in Nambu--Jona-Lasinio Model
-- [2505.00194](../papers/2505.00194.md) (2025) [2] Bayesian Inference of Hybrid Star Properties from Future High-Precision Measurements of Their Radii
-- [2504.21083](../papers/2504.21083.md) (2025) [1] Neutrino-antineutrino synchrotron emission from magnetized dense quark matter
-- [2504.07659](../papers/2504.07659.md) (2025) [2] Tidal heating in binary inspiral of strange quark stars
-- [2504.06859](../papers/2504.06859.md) (2025) [2] Kaon-meson coupling from SU(3) flavour symmetry and application to antikaon condensed dense matter in neutron star
-- [2504.06952](../papers/2504.06952.md) (2025) [2] Holographic hybrid stars with slow phase transitions
-- [2504.06181](../papers/2504.06181.md) (2025) [2] Interface modes in inspiralling neutron stars: A gravitational-wave probe of first-order phase transitions
-- [2504.03834](../papers/2504.03834.md) (2025) [2] Color superconductivity under neutron-star conditions at next-to-leading order
-- [2504.02945](../papers/2504.02945.md) (2025) [2] Is the central compact object in HESS J1731-347 a hybrid star with a quark core? An analysis with the constant speed of ...

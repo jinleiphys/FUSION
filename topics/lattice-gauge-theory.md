@@ -10,8 +10,13 @@ The main approaches include classical statistical real time simulations of highl
 
 Active directions include the search for a QCD critical point in the phase diagram, the calculation of the jet quenching parameter from lattice gauge theory, and the study of deconfinement in dense two color QCD which reveals distinct regimes including Bose Einstein condensation of diquarks. The classical transport of heavy quarks and jets through the Glasma using colored particle in cell methods coupled to real time lattice fields is another frontier, alongside efforts to map the full QCD phase diagram through combined lattice, model, and universality arguments.
 
-**Papers:** 154 (showing first 100 of 154)
+**Papers:** 160 (showing first 100 of 160)
 
+- [2612.04479](../papers/2612.04479.md) (2026) [1] $3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic
+- [2610.28993](../papers/2610.28993.md) (2026) [2] Digital Quantum Simulation of Dynamics in Interacting Fields
+- [2610.24091](../papers/2610.24091.md) (2026) [1] Trapped-ion quantum simulation of (1+1)D SU(2) lattice gauge theory via loop-string-hadron formulation
+- [2609.12182](../papers/2609.12182.md) (2026) [2] Radiative corrections to weak interaction processes
+- [2608.06515](../papers/2608.06515.md) (2026) [2] Quantum Computers will constrain the Equation of State of Neutron Stars
 - [2605.15076](../papers/2605.15076.md) (2026) [1] Deforming the Trail: Baseline Quantum Circuitry for $\text{SU(2)}_k$ Lattice Gauge Theory
 - [2604.06716](../papers/2604.06716.md) (2026) [1] Quantum simulation of baryon scattering in SU(2) lattice gauge theory
 - [2603.24698](../papers/2603.24698.md) (2026) [1] String-breaking statics and dynamics in a (1+1)D SU(2) lattice gauge theory
@@ -107,8 +112,3 @@ Active directions include the search for a QCD critical point in the phase diagr
 - [1312.7492](../papers/1312.7492.md) (2013) [2] Thermodynamics of SU(3) Gauge Theory from Gradient Flow
 - [1311.3005](../papers/1311.3005.md) (2013) [2] Universal attractor in a highly occupied non-Abelian plasma
 - [1303.0318](../papers/1303.0318.md) (2013) [2] Estimating $\hat{q}$ in Quenched Lattice SU(2) Gauge Theory
-- [1302.6645](../papers/1302.6645.md) (2013) [2] Chiral Symmetry Restoration from a Boundary
-- [1210.3352](../papers/1210.3352.md) (2012) [1] Calculating the Jet Transport Coefficient $\hat{q}$ in Lattice Gauge Theory
-- [1209.3468](../papers/1209.3468.md) (2012) [1] Lattice Gauge Theory and the Origin of Mass
-- [1207.1450](../papers/1207.1450.md) (2012) [2] Turbulent thermalization of weakly coupled non-abelian plasmas
-- [1203.1204](../papers/1203.1204.md) (2012) [1] Twenty-first Century Lattice Gauge Theory: Results from the QCD Lagrangian

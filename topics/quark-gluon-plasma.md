@@ -12,105 +12,105 @@ The primary approach to studying QGP is through relativistic heavy-ion collision
 
 Open questions and active directions include the precise role of electromagnetic fields, with the event-by-event generation paper noting strong fields and their implications for the Chiral Magnetic Effect, a topic reviewed in a dedicated status report. The phase structure of QCD remains a central puzzle, with the paper on decoding the phase structure using statistical hadronization pointing to quark-hadron duality. Finally, Bayesian parameter estimation, as applied in the paper on simultaneous characterization, represents a modern direction for quantitatively constraining both the initial state and the QGP medium properties from experimental data.
 
-**Papers:** 2805 (showing first 100 of 2805)
+**Papers:** 2917 (showing first 100 of 2917)
 
-- [2606.16377](../papers/2606.16377.md) (2026) [2] Static linear response of hot and dense QCD matter to electromagnetic fields: Leading hard and soft QCD corrections
-- [2606.17133](../papers/2606.17133.md) (2026) [2] Short-Range Correlations Between Partons in a Proton
-- [2606.14166](../papers/2606.14166.md) (2026) [2] Thermal dileptons to probe the baryon-rich QCD matter in the forward region of LHC energy heavy-ion collisions
-- [2606.14799](../papers/2606.14799.md) (2026) [2] Experimental exploration of the QCD phase diagram
-- [2606.10689](../papers/2606.10689.md) (2026) [2] Chiral Plasma under Strong Magnetic Fields: A Holographic Analysis of Transport Phenomena
-- [2606.09760](../papers/2606.09760.md) (2026) [2] Einstein-de Haas effect and induced rotation in an evolving magnetized QCD matter
-- [2606.10258](../papers/2606.10258.md) (2026) [2] Nonflow Subtraction Beyond Two-Particle Correlations
-- [2606.06283](../papers/2606.06283.md) (2026) [2] Diffusion of multiple conserved charges from entropy production
-- [2606.03058](../papers/2606.03058.md) (2026) [1] Chemical Equilibration and Thermalization of Quark-Gluon Plasma in a Parton Cascade Model with 2-to-3 Quark Interactions
-- [2606.03552](../papers/2606.03552.md) (2026) [2] $D^0$-$D_s^+$ Elliptic-Flow Splitting under Event-Shape Engineering: A Probe of Sequential Charm Hadronization
-- [2606.02446](../papers/2606.02446.md) (2026) [2] Cumulant dynamics in finite-memory diffusion
-- [2606.00597](../papers/2606.00597.md) (2026) [2] Investigation of the onset of deconfinement with the NA61/SHINE experiment
-- [2606.00171](../papers/2606.00171.md) (2026) [2] Dependence of two-particle azimuthal correlations on the forward rapidity gap width in pPb collisions at $\sqrt{s_\mathr...
-- [2605.29383](../papers/2605.29383.md) (2026) [2] Bayesian constraints on the transport coefficients $η/s$ and $ζ/s$ from spin polarization in relativisitic heavy-ion col...
-- [2605.30180](../papers/2605.30180.md) (2026) [2] The polarization of thermal dileptons emitted in high-energy heavy-ion collisions
-- [2605.26280](../papers/2605.26280.md) (2026) [2] CNN-Based Online Trigger for QGP Event Selection
-- [2605.19985](../papers/2605.19985.md) (2026) [2] Lindblad-driven quarkonium production in heavy-ion collisions
-- [2605.19058](../papers/2605.19058.md) (2026) [2] Looking at the Entropy in a Proton through a QGP Lens
-- [2605.17511](../papers/2605.17511.md) (2026) [2] A flow-matching generative model for event-by-event jet-induced hydro response in high-energy heavy-ion collisions
-- [2605.12554](../papers/2605.12554.md) (2026) [2] Spin dynamics and polarization in relativistic systems: recent developments
-- [2605.07578](../papers/2605.07578.md) (2026) [2] Light-Ion Collisions: Bridging Small and Large QCD Systems
-- [2605.04393](../papers/2605.04393.md) (2026) [2] Medium Characterization with Hard Probes: From Cherenkov Light in QED to Jet Drift in QCD
-- [2604.24535](../papers/2604.24535.md) (2026) [1] Non-perturbative heavy quark diffusion coefficients in arbitrarily magnetized quark-gluon plasma
-- [2604.25059](../papers/2604.25059.md) (2026) [1] Chapman-Enskog calculation of the shear viscosity of quark-gluon plasma including all $2\leftrightarrow 2$ scatterings a...
-- [2604.23689](../papers/2604.23689.md) (2026) [2] Three regimes/phases of QCD at high T, their symmetries and N_c scaling
-- [2604.21872](../papers/2604.21872.md) (2026) [2] Quark and gluon production in the presence of the time-varying chiral magnetic current
-- [2604.21895](../papers/2604.21895.md) (2026) [2] Heavy Quark Transport is Non-Gaussian Beyond Leading Log
-- [2604.20493](../papers/2604.20493.md) (2026) [2] Investigation of Nonlinear Collective Dynamics in Relativistic Heavy-Ion Collisions Using A Multi-Phase Transport Model
-- [2604.19288](../papers/2604.19288.md) (2026) [2] Geometric bias and centrality dependence of jet quenching in high-energy nuclear collisions
-- [2604.18010](../papers/2604.18010.md) (2026) [2] Jet Quenching in the Smallest Hadronic Collision Systems
-- [2604.15926](../papers/2604.15926.md) (2026) [2] Exact expectation values in a boost-invariant fluid of Dirac fermions with finite spin density
-- [2604.07982](../papers/2604.07982.md) (2026) [2] Memory effect on the heavy quark dynamics in hot QCD matter
-- [2604.08136](../papers/2604.08136.md) (2026) [2] The neutron skin effect in Pb+Pb collisions at 2.76A TeV at the LHC
-- [2604.05858](../papers/2604.05858.md) (2026) [1] Thermodynamic and Transport Properties of Quark-Gluon Plasma at Finite Chemical Potential with a DNN framework
-- [2604.04533](../papers/2604.04533.md) (2026) [2] Dissipative spin hydrodynamics in Bjorken flow and thermal dilepton production
-- [2604.04222](../papers/2604.04222.md) (2026) [2] Causality, the Kovtun-Son-Starinets bound, and a novel sum rule for spectral densities
-- [2604.00618](../papers/2604.00618.md) (2026) [2] Absorption of 1$P$-wave heavy charmonium $χ_{c1}(1P)$ in nuclei
-- [2603.29772](../papers/2603.29772.md) (2026) [2] Revisiting QCD-induced little inflation with chiral density wave state and its implications on pulsar timing array gravi...
-- [2603.28389](../papers/2603.28389.md) (2026) [2] Heavy-Flavor Fragmentation from HF-NRevo: Status, Prospects, and Intrinsic Charm
-- [2603.27846](../papers/2603.27846.md) (2026) [2] Full energy fraction and angular dependence of medium-induced splittings in the large-$N_c$ limit
-- [2603.23498](../papers/2603.23498.md) (2026) [1] Hall Viscosity in the Quark-Gluon Plasma
-- [2603.23596](../papers/2603.23596.md) (2026) [2] A Breath of Fresh Air for Molière: Detecting Molière Scattering using Jet Substructure Observables in Oxygen Collisions
-- [2603.19581](../papers/2603.19581.md) (2026) [2] Global $Λ$ hyperon polarization in low-energy heavy ion collisions -- a scenario without vorticity
-- [2603.17985](../papers/2603.17985.md) (2026) [2] Asymptotics of superfluid Bjorken flow
-- [2603.15891](../papers/2603.15891.md) (2026) [2] Scaled transverse-momentum spectra as a probe of collective dynamics in heavy-ion collisions
-- [2603.13203](../papers/2603.13203.md) (2026) [2] $π$, K, and p production in high-multiplicity pp collisions at $\sqrt{s} = 13$ TeV
-- [2603.11097](../papers/2603.11097.md) (2026) [2] Searching for New Particles Hidden under Known Resonances: A Heavy-Ion Diagnostic
-- [2603.09647](../papers/2603.09647.md) (2026) [2] Extracting the speed of sound of QCD from transverse momentum fluctuations
-- [2603.09732](../papers/2603.09732.md) (2026) [2] Event-by-Event Multiplicity Fluctuations in Heavy-Ion Collisions Using Modified HIJING Monte Carlo Generator
-- [2603.08776](../papers/2603.08776.md) (2026) [1] Sensitivity of Jet Observables to Molière Scattering Off Quasiparticles in Quark-Gluon Plasma
-- [2603.05798](../papers/2603.05798.md) (2026) [2] Study of Collective Phenomena in Heavy-Ion Collisions Using CMS Open Data
-- [2603.04263](../papers/2603.04263.md) (2026) [2] Quantum Kinetic Theory for Quantum Chromodynamics
-- [2603.04674](../papers/2603.04674.md) (2026) [1] Coupled charm and charmonium transport in a strongly coupled quark-gluon plasma
-- [2603.05545](../papers/2603.05545.md) (2026) [1] VarP-GP: cost-efficient Bayesian emulation of quark-gluon plasma modeling with variable statistical precision
-- [2603.02927](../papers/2603.02927.md) (2026) [2] Unshadowing the constituent quark number scaling of harmonic flow in heavy-ion collisions
-- [2603.00238](../papers/2603.00238.md) (2026) [2] An EFT approach to Color decoherence in jet quenching
-- [2602.22383](../papers/2602.22383.md) (2026) [2] Impact of Geometric Inflation on Nucleon Size Sensitivity in Relativistic Heavy-Ion Collisions
-- [2602.16450](../papers/2602.16450.md) (2026) [2] All-path-length and sub-eikonal corrections to momentum broadening in the opacity expansion approach
-- [2602.15928](../papers/2602.15928.md) (2026) [2] A compendium of cold-nuclear matter baseline predictions in light-ion collisions
-- [2602.13618](../papers/2602.13618.md) (2026) [1] Probing Rotational Dynamics of Quark Gluon Plasma via Global Vorticity
-- [2602.13044](../papers/2602.13044.md) (2026) [1] Rotating Synchrotron Radiation (RoSyRa): photon emission from magnetized and rotating quark-gluon plasma
-- [2602.11713](../papers/2602.11713.md) (2026) [2] QCD matter at a finite magnetic field and nonzero chemical potential
-- [2602.10395](../papers/2602.10395.md) (2026) [2] Improved linear Boltzmann transport model for hadron and jet suppression in ultra-relativistic heavy-ion collisions
-- [2602.08155](../papers/2602.08155.md) (2026) [2] Shear viscosity of a massless quark-gluon gas in chemical equilibrium including all $2\leftrightarrow 2$ cross sections
-- [2602.06697](../papers/2602.06697.md) (2026) [2] Physics of strong electromagnetic fields in relativistic heavy-ion collisions
-- [2602.02687](../papers/2602.02687.md) (2026) [2] Anisotropic time evolution of sound modes in Bjorken expanding holographic plasma
-- [2601.22882](../papers/2601.22882.md) (2026) [2] Heavy quark polarization anisotropy as a novel probe of fireball geometry
-- [2602.07004](../papers/2602.07004.md) (2026) [1] Asymptotic Freedom and Vacuum Polarization Determine the Astrophysical End State of Relativistic Gravitational Collapse:...
-- [2601.20505](../papers/2601.20505.md) (2026) [2] Bjorken Initial Energy Density and Viscous Longitudinal Hydrodynamic Evolution in Xe-Xe Collisions
-- [2601.15023](../papers/2601.15023.md) (2026) [2] Carroll hydrodynamics with spin
-- [2601.07570](../papers/2601.07570.md) (2026) [2] EPOS4 Model Predictions for Global Observables in Pb-Pb Collisions at $\sqrt{s_{NN}}$ = 5.36 TeV
-- [2512.22715](../papers/2512.22715.md) (2025) [2] Kinematic and dynamical origins of mean-$p_T$ fluctuations in heavy-ion collisions
-- [2512.22384](../papers/2512.22384.md) (2025) [2] Nonequilibrium QCD in heavy-ion collisions: Kinetic theory and jet modifications during the initial stages
-- [2512.18728](../papers/2512.18728.md) (2025) [2] Dissociation-driven quarkonium spin alignment in Pb--Pb collisions at $\sqrt{s_{\rm NN}} = 5.02$ TeV
-- [2512.17230](../papers/2512.17230.md) (2025) [2] Dynamical equation for quark spin polarization in the rotating medium
-- [2512.17651](../papers/2512.17651.md) (2025) [1] Towards a fluid-dynamic description of an entire heavy-ion collision: from the colliding nuclei to the quark-gluon plasm...
-- [2512.17832](../papers/2512.17832.md) (2025) [2] From Lead to Helium: Discovery Potential for Jet Quenching in the Smallest Collision Systems
-- [2512.14053](../papers/2512.14053.md) (2025) [2] Substructure grooming of inclusive and photon-tagged jets in heavy-ion collisions
-- [2512.14375](../papers/2512.14375.md) (2025) [1] Signatures of local acceleration of quark-gluon plasma in the dilepton production
-- [2512.13792](../papers/2512.13792.md) (2025) [2] Magnetoviscosity of relativistic plasma
-- [2512.12715](../papers/2512.12715.md) (2025) [2] Emergence of thermal recoil jets in high-energy heavy-ion collisions
-- [2512.11536](../papers/2512.11536.md) (2025) [1] Data-Driven Analysis for the Bottomonium Potential in the Quark-Gluon Plasma
-- [2512.11539](../papers/2512.11539.md) (2025) [2] Lindblad-driven recombination of the X(3872) tetraquark
-- [2512.11951](../papers/2512.11951.md) (2025) [2] Directional dead-cone effect in QCD matter
-- [2512.11952](../papers/2512.11952.md) (2025) [2] Renormalization Group Evolution for In-medium Energy Correlators
-- [2512.10265](../papers/2512.10265.md) (2025) [1] Dynamical correlations across momentum scales in the Quark-Gluon Plasma
-- [2512.09973](../papers/2512.09973.md) (2025) [2] Phase transitions at high and low densities for a rotating QCD matter from holography
-- [2512.10026](../papers/2512.10026.md) (2025) [2] Living on the edge: radius effects in the angular substructure of heavy-ion jets
-- [2512.08843](../papers/2512.08843.md) (2025) [2] The QCD phase diagram
-- [2512.07169](../papers/2512.07169.md) (2025) [2] Bayesian Inference of Heavy-Quark Dissipation and Jet Transport Parameters from D-Meson observables in heavy-ion collisi...
-- [2512.06339](../papers/2512.06339.md) (2025) [1] The influence of heavy quark potential on quarkonium production in quark-gluon plasma
-- [2512.05874](../papers/2512.05874.md) (2025) [2] Topical issue on the intersection of low-energy nuclear structure and high-energy nuclear collisions
-- [2512.01592](../papers/2512.01592.md) (2025) [2] Nuclear modification of heavy flavor decayed dielectrons in relativistic heavy-ion collisions
-- [2511.17737](../papers/2511.17737.md) (2025) [2] Collinear spin correlations of final-state radiation in dense QCD matter
-- [2511.14891](../papers/2511.14891.md) (2025) [2] First order transition region of an equation of state for QCD with a critical point
-- [2511.13163](../papers/2511.13163.md) (2025) [2] A deep learning approach for predicting multiple observables in Au+Au collisions at RHIC
-- [2511.11094](../papers/2511.11094.md) (2025) [2] New constraints on equation of state of hot QCD matter
-- [2511.08773](../papers/2511.08773.md) (2025) [2] Electromagnetic Radiation from Baryon-Rich Matter in Heavy-Ion Collisions
-- [2511.04605](../papers/2511.04605.md) (2025) [1] The size of the quark-gluon plasma in ultracentral collisions: impact of initial density fluctuations on the average tra...
-- [2511.03588](../papers/2511.03588.md) (2025) [2] Impact of QCD Energy Evolution on Observables in Heavy-Ion Collisions
+- [2612.05251](../papers/2612.05251.md) (2026) [2] Evolution and Equilibration of Heavy Quarks in QGP Beyond the Non-Relativistic Limit
+- [2612.05846](../papers/2612.05846.md) (2026) [2] Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching
+- [2612.04565](../papers/2612.04565.md) (2026) [2] Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments
+- [2612.01980](../papers/2612.01980.md) (2026) [2] Minijet imprints on QGP electromagnetic emission
+- [2612.02109](../papers/2612.02109.md) (2026) [1] Quarkonium in the Quark-Gluon Plasma
+- [2612.02671](../papers/2612.02671.md) (2026) [2] Exploring the QCD phase diagram: diffusion effects on conserved charge fluctuations in the Beam Energy Scan
+- [2611.40419](../papers/2611.40419.md) (2026) [2] Quarkonium and Heavy-Flavor Transport
+- [2611.39303](../papers/2611.39303.md) (2026) [1] The imaginary heavy quark--antiquark potential in the quark--gluon plasma revisited
+- [2611.39481](../papers/2611.39481.md) (2026) [1] Quarkonium spin alignment in sheared quark-gluon plasma
+- [2611.38454](../papers/2611.38454.md) (2026) [1] Chronoscoping Anisotropic Flow in the Quark-Gluon Plasma with Dileptons
+- [2611.36780](../papers/2611.36780.md) (2026) [2] Heavy-quark dynamics in QGP using effective field theory
+- [2611.37043](../papers/2611.37043.md) (2026) [2] Cold QCD in nuclear media: theory
+- [2611.37065](../papers/2611.37065.md) (2026) [2] Hard Probes of QGP over the Decades
+- [2611.36569](../papers/2611.36569.md) (2026) [2] A Breath of Fresh Air for Molière: Elastic Scatterings in OO Collisions
+- [2611.36574](../papers/2611.36574.md) (2026) [2] Unraveling Jet-Medium Interactions with Energy Correlators in Relativistic Oxygen Collisions
+- [2611.27332](../papers/2611.27332.md) (2026) [2] Thermal photon production in massless boost-invariant gases: hydrodynamization without thermalization
+- [2611.27971](../papers/2611.27971.md) (2026) [2] Soft--hard Bayesian inference in heavy-ion collisions
+- [2611.26791](../papers/2611.26791.md) (2026) [2] A relativistic von Kármán relation for assessing applicability of hydrodynamics
+- [2611.24303](../papers/2611.24303.md) (2026) [2] Effects of charm-strange resonances on charmed meson production by recombination in relativistic heavy ion collisions
+- [2611.22986](../papers/2611.22986.md) (2026) [2] Strangeness-to-entropy ratio across the QCD crossover
+- [2611.23506](../papers/2611.23506.md) (2026) [2] The production of lepton pairs in heavy-ion collisions at SPS and RHIC energies
+- [2611.21161](../papers/2611.21161.md) (2026) [2] Suppression, flow, and chemical components of heavy flavor hadrons in relativistic heavy-ion collisions within an improv...
+- [2611.21601](../papers/2611.21601.md) (2026) [2] Open Heavy Flavor in Nuclear Collisions: From Lattice QCD to Observables
+- [2611.19460](../papers/2611.19460.md) (2026) [2] Fluctuation modes in the initial state of heavy-ion collisions: from 2D to 3D hybrid simulations
+- [2611.16511](../papers/2611.16511.md) (2026) [2] Recurrent Fourier Neural Operator for Event-by-Event Relativistic Hydrodynamics
+- [2611.16904](../papers/2611.16904.md) (2026) [2] Why magnetic-field effects are difficult to observe in relativistic heavy-ion collisions
+- [2611.13891](../papers/2611.13891.md) (2026) [2] Triangular and fourth-order flow of D mesons in Pb-Pb collisions with event-by-event fluctuations
+- [2611.13899](../papers/2611.13899.md) (2026) [2] M-SHIVA 1.0: A Relativistic Resistive MHD Code for Heavy-Ion Collisions, with Applications to Momentum Anisotropy and Jo...
+- [2611.12404](../papers/2611.12404.md) (2026) [2] From oxygen to lead: testing a common QGP description with high-$p_\perp$ probes
+- [2611.11347](../papers/2611.11347.md) (2026) [2] Elliptic flow of $ϕ$ and $Ω$ via quark recombination mechanism in relativistic heavy-ion collisions
+- [2611.11422](../papers/2611.11422.md) (2026) [2] How to isolate charm production mechanisms using charm-anticharm rapidity and azimuthal angle differences
+- [2611.05028](../papers/2611.05028.md) (2026) [2] Observation of Scaling of Higher-Order Flow in a Unitary Fermi Gas
+- [2611.00194](../papers/2611.00194.md) (2026) [2] Heavy quarkonium dynamics beyond the binding energy over temperature expansion
+- [2610.40220](../papers/2610.40220.md) (2026) [1] Complex potential and the thermal width of quarkonium in quark-gluon plasma
+- [2610.41066](../papers/2610.41066.md) (2026) [2] Deconfinement in weak electric and magnetic fields
+- [2610.38363](../papers/2610.38363.md) (2026) [1] Tracing Electromagnetic Response through Charge Splitting of Directed Flow in the Quark-Gluon Plasma
+- [2610.38424](../papers/2610.38424.md) (2026) [2] Disentangling the neutron skin of $^{48}$Ca from nuclear radius effects through $^{48}$Ca+$^{48}$Ca and $^{48}$Ti+$^{48}...
+- [2610.36846](../papers/2610.36846.md) (2026) [2] Extracting the QCD speed of sound in the presence of quantum fluctuations
+- [2610.37829](../papers/2610.37829.md) (2026) [2] Testing thermal equilibrium in heavy-ion collisions with electric-charge fluctuations
+- [2610.34072](../papers/2610.34072.md) (2026) [2] Inferring Nuclear Radial Parameters from Initial-State Information in Heavy-Ion Collisions Using Deep Neural Networks
+- [2610.34612](../papers/2610.34612.md) (2026) [2] Lévy-stable pion emission sources in Au+Au collisions at $\sqrt{s_{\rm NN}}=200$ GeV from the vHLLE+SMASH hybrid model
+- [2610.26086](../papers/2610.26086.md) (2026) [1] Heavy-quark thermalization in the quark-gluon plasma via a fractional Langevin equation
+- [2610.27182](../papers/2610.27182.md) (2026) [2] Jets as differential probes of hot QCD matter
+- [2610.18749](../papers/2610.18749.md) (2026) [1] Virtual photon bremsstrahlung in a magnetized quark-gluon-plasma
+- [2610.13046](../papers/2610.13046.md) (2026) [2] Dijet hadrochemistry: tomography of jet-induced medium excitation and diffusion wake
+- [2610.13352](../papers/2610.13352.md) (2026) [2] Levy-shaped femtoscopic sources from an exact solution of relativistic hydrodynamics
+- [2610.14386](../papers/2610.14386.md) (2026) [2] Deconfinement and the Charge Susceptibility Matrix of QCD
+- [2610.10284](../papers/2610.10284.md) (2026) [2] An effective macroscopic description of early-stage chemical equilibration in high-energy heavy-ion collisions
+- [2610.05042](../papers/2610.05042.md) (2026) [2] Rapidity-dependent charge dynamics in high-energy nuclear collisions from dynamical core-corona initialization
+- [2610.02313](../papers/2610.02313.md) (2026) [1] How Quantum Is Bottomonium in the Quark-Gluon Plasma?
+- [2609.39939](../papers/2609.39939.md) (2026) [2] Electromagnetic probes of concurrent minijet-hydrodynamics evolution
+- [2609.34544](../papers/2609.34544.md) (2026) [2] Probing hydrodynamics in graphene and quark matter via Seebeck coefficient
+- [2609.20705](../papers/2609.20705.md) (2026) [2] Adiabatic hydrodynamization with transverse spatial gradients in boost-invariant plasmas
+- [2609.21134](../papers/2609.21134.md) (2026) [2] Jet transport coefficients associated with fermionic two-point correlators in a weakly-coupled plasma
+- [2609.16292](../papers/2609.16292.md) (2026) [2] Comprehensive study of $Υ$($n$S) production in Oxygen+Oxygen collisions at LHC
+- [2609.12638](../papers/2609.12638.md) (2026) [2] Anisotropic chromo-field fluctuations and spin alignment of quarkonia
+- [2609.11604](../papers/2609.11604.md) (2026) [2] Collinear fragmentation of pseudoscalar quarkonia from NLO NRQCD
+- [2609.10679](../papers/2609.10679.md) (2026) [2] Computationally Efficient Description of Medium Response to Jets in Heavy Ion Collisions
+- [2609.09047](../papers/2609.09047.md) (2026) [2] Bottomonium suppression with a machine-learning-informed Debye mass
+- [2609.05815](../papers/2609.05815.md) (2026) [2] Theoretical Review on Bulk Properties and Light/Strange Hadron Production in Heavy-Ion Collisions
+- [2609.05609](../papers/2609.05609.md) (2026) [2] The Colors of Jet Quenching
+- [2609.05614](../papers/2609.05614.md) (2026) [2] Energy-energy correlators and color decoherence from a generating functional
+- [2608.30891](../papers/2608.30891.md) (2026) [2] Production of the $ϕ$ and $Ω$ via recombination of jet parton showers in relativistic heavy ion collisions
+- [2608.28879](../papers/2608.28879.md) (2026) [2] Strongly coupled quark matter in neutron stars and their mergers
+- [2608.27687](../papers/2608.27687.md) (2026) [2] Constraining Light and Strange Flavor Equilibration in Relativistic Heavy-Ion Collisions
+- [2608.25984](../papers/2608.25984.md) (2026) [2] Color Coherence and the Soft Structure of QCD Jets in Vacuum and the QGP
+- [2608.24828](../papers/2608.24828.md) (2026) [2] STAR Highlights II: Study of Small Systems and the Search for New, Exotic Physics
+- [2608.22596](../papers/2608.22596.md) (2026) [1] Charmonia at Finite Momentum and Spatial Correlators in Quark-Gluon Plasma
+- [2608.21344](../papers/2608.21344.md) (2026) [2] Bottomonium transport in the sQGP at RHIC and the LHC
+- [2608.19313](../papers/2608.19313.md) (2026) [1] Heavy quark transport in quark-gluon plasma beyond the non-relativistic limit
+- [2608.17372](../papers/2608.17372.md) (2026) [2] From the universal Lindblad equation to Boltzmann equations: in-QGP quarkonium dynamics
+- [2608.17967](../papers/2608.17967.md) (2026) [2] The elliptic wind on jet wakes in high-energy heavy-ion collisions
+- [2608.17160](../papers/2608.17160.md) (2026) [2] The high-energy behavior of tree-level scattering in finite-temperature QCD: estimates of theoretical systematic uncerta...
+- [2608.15347](../papers/2608.15347.md) (2026) [1] General Lindblad equation for quarkonium evolution in a quark-gluon plasma
+- [2608.13364](../papers/2608.13364.md) (2026) [2] Magnetization and Magnetic Field-Induced Correction: Implications for QGP Thermal Photon Production in Magnetohydrodynam...
+- [2608.13393](../papers/2608.13393.md) (2026) [2] Non-perturbative quark production and transport in the evolving glasma: the WAGASHI event generator
+- [2608.12098](../papers/2608.12098.md) (2026) [2] Photon emission from rotating plasmas: a generalized McLerran-Toimela formula and the onset of superradiance
+- [2608.08894](../papers/2608.08894.md) (2026) [1] Improved Regge Kinematics and All-Path-Length Corrections to Momentum Broadening in the Quark-Gluon Plasma
+- [2608.06731](../papers/2608.06731.md) (2026) [1] Laboratory-frame $T$-matrix and heavy quark drag in the quark-gluon plasma
+- [2608.06754](../papers/2608.06754.md) (2026) [1] Quantum simulation of bottomonium dynamics in the quark-gluon plasma via the Lindblad equation
+- [2607.29297](../papers/2607.29297.md) (2026) [2] Weak Bose-Einstein condensation in a rigidly rotating magnetized charged Bose gas
+- [2607.27822](../papers/2607.27822.md) (2026) [2] CLVisc Agent for autonomous relativistic hydrodynamics studies
+- [2607.26851](../papers/2607.26851.md) (2026) [2] Imaging non-hydrodynamic modes with jet wakes
+- [2607.25727](../papers/2607.25727.md) (2026) [2] Path-length dependence of parton energy loss across collision systems: a Bayesian analysis of charged-particle RAA, cons...
+- [2607.26143](../papers/2607.26143.md) (2026) [2] An Equilibrating Parton Shower for Jet Quenching and Medium Response
+- [2607.24950](../papers/2607.24950.md) (2026) [2] Beyond leading-logarithm photon production from two-loop diagrams in a hot QCD medium
+- [2607.25017](../papers/2607.25017.md) (2026) [2] Few-gluon interactions and multipole radiation in high energy nuclear collisions
+- [2607.21146](../papers/2607.21146.md) (2026) [2] Impact of Baryon anti-Baryon annihilation on hyperon ($Λ$, $\barΛ$) production and apparent strangeness enhancement in $...
+- [2607.21729](../papers/2607.21729.md) (2026) [1] Lattice study of spin interactions between heavy quarks in the quark-gluon plasma
+- [2608.24505](../papers/2608.24505.md) (2026) [1] Testing the QGP Star Hypothesis: The oMEGACat BH-2 System as a Candidate Color-Superconducting Quark-Gluon Plasma Star
+- [2607.18752](../papers/2607.18752.md) (2026) [2] Nonlinear collective flow reveals the breakdown of quadrupole--hexadecapole scaling in heavy ion collisions
+- [2607.16365](../papers/2607.16365.md) (2026) [2] Lorentz-Covariant Spectral Bounds from Thermal Quantum Field Theory
+- [2607.13482](../papers/2607.13482.md) (2026) [2] Lorentz-Covariant Spectral Bounds from Thermal Quantum Field Theory: Retarded Green's Functions, Kubo Relations, and Hol...
+- [2607.13758](../papers/2607.13758.md) (2026) [2] Evidence for sequential $Υ$(nS) suppression in light ion collisions
+- [2607.12041](../papers/2607.12041.md) (2026) [2] Using $γ$+jets to quantify medium-induced jet broadening in heavy-ion collisions
+- [2607.08707](../papers/2607.08707.md) (2026) [2] Heavy quark coalescence probability in the presence of a potential
+- [2607.07140](../papers/2607.07140.md) (2026) [2] Hadronic and partonic composition of QCD matter across the crossover
+- [2607.07796](../papers/2607.07796.md) (2026) [1] Azimuthal momentum isotropization in the Quark-Gluon Plasma thermalization
+- [2607.04273](../papers/2607.04273.md) (2026) [2] Relativistic Hydrodynamics and Vorticity Dynamics in High-Energy Heavy-Ion Collisions: A Collective Flow Perspective
+- [2607.03716](../papers/2607.03716.md) (2026) [1] Relativistic Vorticity in the Quark-Gluon Plasma: Generation Symmetries, Explosive Dilution, and Azimuthal Spin Alignmen...

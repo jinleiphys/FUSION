@@ -12,8 +12,12 @@ The main theoretical approaches include effective field theory (Halo EFT), which
 
 Open questions and active directions include the precise determination of the astrophysical S\(_{17}\)(0) factor for the \(^7\)Be(p,\(\gamma\))\(^8\)B reaction, where different experimental and theoretical analyses show slight systematic deviations. The role of higher-order effects in electromagnetic dissociation and the sensitivity to final-state interactions between the nucleon and core remain under investigation. Recent work also extends Coulomb dissociation to neutron-rich nuclei relevant to the r-process, such as \(^{34}\)Na, and explores universal features of electromagnetic strength functions in single-particle halo nuclei.
 
-**Papers:** 91
+**Papers:** 95
 
+- [2611.41236](../papers/2611.41236.md) (2026) [2] New Insights into Indirect Studies of the $α(d,γ){}^{6}\mathrm{Li}$ Radiative Capture
+- [2610.38324](../papers/2610.38324.md) (2026) [2] Quantum Correlations Between Two Giant Dipole Resonances in Ultra-Peripheral Collisions
+- [2608.12118](../papers/2608.12118.md) (2026) [2] Quasi-real photons as a probe of exotic nuclei
+- [2606.21547](../papers/2606.21547.md) (2026) [2] A short-range effective theory for single-neutron halo nuclei with a deformed core
 - [2407.16775](../papers/2407.16775.md) (2024) [2] Investigating the rate of $^{10}$Be(n,$γ$)$^{11}$Be radiative capture reaction within the FRDWBA framework
 - [2407.03044](../papers/2407.03044.md) (2024) [2] Two-cluster approach to the properties of one- and two-neutron-halo nuclei
 - [2402.06755](../papers/2402.06755.md) (2024) [1] Radiative neutron capture rate of $^{11}$B$(n,γ)^{12}$B reaction from the Coulomb dissociation of $^{12}$B

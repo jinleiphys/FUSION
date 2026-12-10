@@ -10,105 +10,105 @@ The main approaches include chiral EFT, which incorporates pion fields and is re
 
 Open questions and active directions include the extension of these EFTs to many-body systems and higher orders, as seen in improved chiral nucleon-nucleon potentials up to next-to-next-to-next-to-leading order. The application of chiral EFT interactions to constrain the speed of sound inside neutron stars and the equation of state at supranuclear densities is a vibrant area. Furthermore, the universal low-energy properties of few-body systems with large scattering length, including the existence of Efimov states, continue to be explored, alongside the development of relativistic fluid dynamics from an EFT framework for heavy-ion collisions.
 
-**Papers:** 2497 (showing first 100 of 2497)
+**Papers:** 2611 (showing first 100 of 2611)
 
-- [2606.17148](../papers/2606.17148.md) (2026) [1] Quantum Resources and Wigner Symmetry in Nucleon-Nucleon Scattering from Effective Field Theory
-- [2606.12998](../papers/2606.12998.md) (2026) [2] Efficient emulation of nuclear ground states with neural-network variational Monte Carlo and eigenvector continuation
-- [2606.12175](../papers/2606.12175.md) (2026) [1] Factorizing quarkonium LDMEs and TMDSTFs using effective field theory
-- [2606.11153](../papers/2606.11153.md) (2026) [2] Quantum Monte Carlo calculations of Zemach moments in $A\leq 9$ nuclei
-- [2606.09288](../papers/2606.09288.md) (2026) [2] Global Ab initio Neutrino Mass Limits from Neutrinoless Double-Beta Decay
-- [2606.08522](../papers/2606.08522.md) (2026) [2] Post-Merger Gravitational-Wave Uncertainties of Binary Neutron Stars under Multi-Messenger EOS Constraints
-- [2606.07302](../papers/2606.07302.md) (2026) [2] Probing exotic multi-proton emitters: A Gamow shell model study of proton-rich fluorine and neon isotopes beyond the dri...
-- [2606.06378](../papers/2606.06378.md) (2026) [2] On the Possibility of a Strong First-Order Phase Transition in Neutron Stars
-- [2606.00854](../papers/2606.00854.md) (2026) [2] Three- and four-boson systems expanded around the unitarity limit: Application to $^4$He
-- [2605.31578](../papers/2605.31578.md) (2026) [1] Deeply bound dibaryon $d^*(2380)$ from meson-exchange saturation $ΔΔ$ effective field theory
-- [2605.30441](../papers/2605.30441.md) (2026) [1] Factorizing quarkonium production matrix elements using effective field theory
-- [2605.26658](../papers/2605.26658.md) (2026) [2] Isospin-breaking effects on the threshold cusp structures in $ΛN$-$ΣN$ scattering
-- [2605.21218](../papers/2605.21218.md) (2026) [2] The quenching of the axial-vector coupling constant $g_A$ in $β$-decay: joint effects from chiral two-body currents and ...
-- [2605.21377](../papers/2605.21377.md) (2026) [2] Causal UV completions of relativistic hydrodynamics
-- [2605.19927](../papers/2605.19927.md) (2026) [2] A new analysis of the "hep" S-factor and the "hen" cross section
-- [2605.18560](../papers/2605.18560.md) (2026) [1] Astrophysics equation of state inference with Bayesian chiral effective field theory uncertainties
-- [2605.19062](../papers/2605.19062.md) (2026) [2] Coulomb Corrections to Three-Nucleon Moments
-- [2605.16822](../papers/2605.16822.md) (2026) [2] 2N and 3N Tensor Force in the $N=34$ Shell Evolution: An Ab Initio Perspective
-- [2605.14092](../papers/2605.14092.md) (2026) [2] Matching collinear factorization with color-glass condensate for inclusive and exclusive deep inelastic scattering
-- [2605.07951](../papers/2605.07951.md) (2026) [2] Quasiparticle properties of a single $Λ$ impurity in symmetric nuclear matter with a regulated $NΛ$ interaction
-- [2605.04020](../papers/2605.04020.md) (2026) [2] Late-Time Relaxation from Landau Singularities
-- [2604.27730](../papers/2604.27730.md) (2026) [2] Non-Gaussian hydrodynamic fluctuations in an expanding relativistic fluid
-- [2604.25221](../papers/2604.25221.md) (2026) [2] Coulomb Effects and Wigner-SU(4) Symmetry in He-3 Charge and Magnetic Properties
-- [2604.22727](../papers/2604.22727.md) (2026) [2] Ab initio short-range nuclear matrix elements for neutrinoless double-beta decay
-- [2604.20681](../papers/2604.20681.md) (2026) [1] Cutoff-independent predictions from nuclear lattice effective field theory
-- [2604.20725](../papers/2604.20725.md) (2026) [2] Interaction between nuclear clusters and superfluid phonons in the neutron-star inner crust
-- [2605.00866](../papers/2605.00866.md) (2026) [2] Nuclear geometry driven symmetry plane correlations in OO and Ne--Ne collisions at the Large Hadron Collider
-- [2604.17813](../papers/2604.17813.md) (2026) [2] Compositeness of near-threshold eigenstates with Coulomb plus short-range interactions
-- [2604.14985](../papers/2604.14985.md) (2026) [1] Perturbative calculations of light nuclei up to N$^3$LO in chiral effective field theory
-- [2604.13430](../papers/2604.13430.md) (2026) [2] Quantum computing for effective nuclear lattice model
-- [2604.12603](../papers/2604.12603.md) (2026) [2] Open-flavor threshold effects on quarkonium spectrum in the BOEFT
-- [2604.12089](../papers/2604.12089.md) (2026) [2] Dynamics of density fluctuations in atomic nuclei
-- [2604.09154](../papers/2604.09154.md) (2026) [1] From binding and saturation to criticality in nuclear matter with lattice effective field theory
-- [2604.02098](../papers/2604.02098.md) (2026) [1] Chiral-scale effective field theory for dense and thermal systems
-- [2604.00791](../papers/2604.00791.md) (2026) [2] Off-shell Chiral Dynamics in the $Λ(1405)$ Resonance and $K^-p$ Femtoscopic Correlations
-- [2603.29581](../papers/2603.29581.md) (2026) [2] Imprint of the adjoint meson spectrum in the decay patterns of hidden-bottom tetraquarks
-- [2603.28842](../papers/2603.28842.md) (2026) [1] Dimer Effective Field Theory
-- [2603.25081](../papers/2603.25081.md) (2026) [2] Extracting Resonance Width from Lattice Quantum Monte Carlo Simulations Using Analytical Continuation Method
-- [2603.25465](../papers/2603.25465.md) (2026) [1] Bayesian analysis of proton-proton fusion in chiral effective field theory
-- [2603.23592](../papers/2603.23592.md) (2026) [2] Radiative corrections to two-neutrino double-beta decay
-- [2603.19892](../papers/2603.19892.md) (2026) [2] Renormalization group evolution and power counting in nuclear matter
-- [2603.10304](../papers/2603.10304.md) (2026) [2] Effective theory of surface oscillations in self-bound superfluid droplets
-- [2603.11158](../papers/2603.11158.md) (2026) [1] Comprehensive Effective Field Theory Analysis for Baryon Number Violating Processes
-- [2603.06978](../papers/2603.06978.md) (2026) [2] Ab initio study of the halo structure in $^{11}$Be
-- [2603.06128](../papers/2603.06128.md) (2026) [2] Inverse-mapped density-dependent relativistic mean-field inference of the neutron-star equation of state with multi-mess...
-- [2603.01561](../papers/2603.01561.md) (2026) [1] Auxiliary counterterms and their role in effective field theory
-- [2603.01819](../papers/2603.01819.md) (2026) [2] Recent developments and applications of the relativistic chiral nuclear force
-- [2602.23794](../papers/2602.23794.md) (2026) [1] $S$ factor of $^{13}$C($α$,$n$)$^{16}$O at low energies in cluster effective field theory
-- [2602.23044](../papers/2602.23044.md) (2026) [1] Form factors of the $ρ$ meson from effective field theory and the lattice
-- [2602.22355](../papers/2602.22355.md) (2026) [2] Flavorful Lepton Number Violation at the EIC
-- [2602.20373](../papers/2602.20373.md) (2026) [2] Resolving the structure of bound states using lattice quantum field theories
-- [2602.19125](../papers/2602.19125.md) (2026) [2] Nuclear Pasta and Crustal Quasi-Periodic Oscillations in Neutron Star
-- [2602.16786](../papers/2602.16786.md) (2026) [2] From $χ$EFT to Multi-Region Modeling: Neutron star structure with a polytropic extension of $χ$EFT and MUSES Calculation...
-- [2602.15453](../papers/2602.15453.md) (2026) [1] Perturbative calculations of nucleon-deuteron elastic scattering in chiral effective field theory
-- [2602.14541](../papers/2602.14541.md) (2026) [2] The initial data of effective field theories of relativistic viscous fluids and gravity
-- [2602.14916](../papers/2602.14916.md) (2026) [2] Inclusive hadroproduction of $χ_{c1}(3872)$, $X_b$ and pentaquarks
-- [2602.12263](../papers/2602.12263.md) (2026) [2] Systematic Operator Construction for Non-relativistic Effective Field Theories: Hilbert Series versus Young Tensor
-- [2602.09916](../papers/2602.09916.md) (2026) [2] Liquid-gas phase transition of nuclear matter
-- [2602.04281](../papers/2602.04281.md) (2026) [1] Hyperon single-particle potentials in nuclear matter based on baryon-baryon interactions derived within chiral effective...
-- [2602.00341](../papers/2602.00341.md) (2026) [2] The Role of Ab Initio Beta-Decay Calculations in Light Nuclei for Probes of Physics Beyond the Standard Model
-- [2601.20942](../papers/2601.20942.md) (2026) [2] Chiral interactions and superfluidity in the calcium isotopic chain
-- [2601.19033](../papers/2601.19033.md) (2026) [2] Partial-wave decomposition of isospin-projected subleading three-nucleon contact interactions
-- [2601.14922](../papers/2601.14922.md) (2026) [2] $H$ dibaryon and its cousins from SU(6)-constrained baryon-baryon interaction
-- [2601.13567](../papers/2601.13567.md) (2026) [1] Non-perturbative flavor asymmetry in the nucleon and deuteron: The light-front Hamiltonian effective field theory approa...
-- [2601.11180](../papers/2601.11180.md) (2026) [2] Fine-tunings in radiative $α$-particle capture on $^{12}$C at astrophysical energies
-- [2601.08199](../papers/2601.08199.md) (2026) [2] Chiral three-nucleon forces for the new local position-space two-nucleon potential in $\textit{ab initio}$ many-body cal...
-- [2601.07722](../papers/2601.07722.md) (2026) [2] Multi-Physics Bayesian Analysis of Neutron Star Crust Using Relativistic Mean-Field Model
-- [2601.05999](../papers/2601.05999.md) (2026) [1] Constraining Hamiltonians from chiral effective field theory with neutron-star data
-- [2601.03602](../papers/2601.03602.md) (2026) [2] $ np \leftrightarrow dγ$ reactions calculated up to $E_γ=20$ MeV
-- [2601.03763](../papers/2601.03763.md) (2026) [2] Gorkov algebraic diagrammatic construction for infinite nuclear matter
-- [2601.01801](../papers/2601.01801.md) (2026) [2] Searching for the Tetraneutron Resonance on the Lattice
-- [2601.00605](../papers/2601.00605.md) (2026) [1] Effective field theory for dissipative photons from higher-form symmetries
-- [2512.24721](../papers/2512.24721.md) (2025) [1] $S$-wave $KN$ scattering in a renormalizable chiral effective field theory
-- [2512.24079](../papers/2512.24079.md) (2025) [2] Initial spin fluctuations as a probe of cluster spin structure in $^{16}\mathrm{O}$ and $^{20}\mathrm{Ne}$ nuclei
-- [2512.22600](../papers/2512.22600.md) (2025) [2] Bound States of $Ω$ Baryons in Light Nuclei
-- [2512.21942](../papers/2512.21942.md) (2025) [2] Multi-reference Trial State for Lattice Quantum Monte Carlo Simulations
-- [2512.19593](../papers/2512.19593.md) (2025) [1] Neutron star crust and outer core equation of state from chiral effective field theory with quantified uncertainties
-- [2512.18849](../papers/2512.18849.md) (2025) [2] Multi-neutron correlations in light nuclei via ab-initio lattice simulations
-- [2512.17311](../papers/2512.17311.md) (2025) [2] From closed shells to open shells: Coupled-cluster calculations of atomic nuclei
-- [2512.17410](../papers/2512.17410.md) (2025) [2] Kinetic-Theory Bounds on the Equation of State of Dense QCD Matter
-- [2512.18044](../papers/2512.18044.md) (2025) [2] Constrained Gaussian-process bridge prior for neutron-star equation-of-state inference
-- [2512.14117](../papers/2512.14117.md) (2025) [2] Scrutiny of the new class of three-nucleon forces
-- [2512.12823](../papers/2512.12823.md) (2025) [2] Perturbative EFT calculation of the deuteron longitudinal response function
-- [2512.10709](../papers/2512.10709.md) (2025) [2] Disperon QED
-- [2512.09503](../papers/2512.09503.md) (2025) [2] Renormalizing Two-Neutron Halo Nuclei Without Neutron-Core Interaction
-- [2512.03157](../papers/2512.03157.md) (2025) [1] Effective Field Theory Perspective On King Non-linearity
-- [2511.22590](../papers/2511.22590.md) (2025) [2] Short-range production of three bottom mesons
-- [2511.21069](../papers/2511.21069.md) (2025) [2] Simultaneous Inference of Effective Range Parameters and EFT Truncation Uncertainty in $^{3}$He-$α$ Scattering
-- [2511.21117](../papers/2511.21117.md) (2025) [2] Deuteron yields near the QCD phase transition
-- [2511.19173](../papers/2511.19173.md) (2025) [2] Scalarful double beta decay
-- [2511.18129](../papers/2511.18129.md) (2025) [2] Nuclear structure study with two- and three-nucleon contact interactions derived within low-energy EFT
-- [2511.15646](../papers/2511.15646.md) (2025) [2] Relativistic mean-field model with density- and isospin-density-dependent couplings
-- [2511.12522](../papers/2511.12522.md) (2025) [2] Simplification of chiral nuclear forces near the unitarity limit
-- [2511.10420](../papers/2511.10420.md) (2025) [2] Emulation of Proton-Deuteron Scattering via the Reduced Basis Method and Active Learning: Detailed Description
-- [2511.06382](../papers/2511.06382.md) (2025) [1] Analysis of elastic $α$-$^{12}$C scattering with global optimization in the cluster effective field theory
-- [2511.05446](../papers/2511.05446.md) (2025) [1] The $Zα^2$ correction to superallowed beta decays in effective field theory and implications for $|V_{ud}|$
-- [2511.05481](../papers/2511.05481.md) (2025) [2] Radiative corrections to superallowed beta decays at $\mathcal O(α^2 Z)$
-- [2511.04353](../papers/2511.04353.md) (2025) [1] Chiral-scale effective field theory for dense and thermal systems
-- [2511.04737](../papers/2511.04737.md) (2025) [2] Effective Field Theories for Neutron Stars Physics
-- [2511.03786](../papers/2511.03786.md) (2025) [2] Light new physics and the $τ$ lepton dipole moments
+- [2612.03502](../papers/2612.03502.md) (2026) [2] \textit{Ab Initio} Systematics of Nuclear Radiative Corrections to Superallowed Beta Decays: Implications for $V_{ud}$
+- [2612.03932](../papers/2612.03932.md) (2026) [2] Two-meson exchange hyperon-nucleon potential with explicit SU(3) symmetry breaking I: Football and triangle diagrams
+- [2612.04528](../papers/2612.04528.md) (2026) [1] Neutrinoless double beta decay: an Effective Field Theory perspective
+- [2612.01775](../papers/2612.01775.md) (2026) [2] Coupled-channel four-nucleon scattering and the $0^+_2$ resonance of 4He from trapped spectra
+- [2612.02109](../papers/2612.02109.md) (2026) [2] Quarkonium in the Quark-Gluon Plasma
+- [2612.02397](../papers/2612.02397.md) (2026) [2] $O(α^2)$ ultrasoft-photon corrections to neutron and nuclear beta decays
+- [2611.36780](../papers/2611.36780.md) (2026) [1] Heavy-quark dynamics in QGP using effective field theory
+- [2611.36909](../papers/2611.36909.md) (2026) [2] Factorization of diffractive photoproduction
+- [2611.35154](../papers/2611.35154.md) (2026) [2] Delayed collapse of massive proto-neutron stars to a black hole as a signature of non-nucleonic degrees of freedom
+- [2611.33292](../papers/2611.33292.md) (2026) [2] Harder, Better, Faster, Stronger: The $Δ(1232)$ Resonance in Supernova QCD Axion Emission
+- [2611.31401](../papers/2611.31401.md) (2026) [2] Nuclear deep-inelastic scattering as a BSM probe via SMEFT
+- [2611.29141](../papers/2611.29141.md) (2026) [1] Antinucleon--nucleon interaction at next-to-next-to-leading order in covariant chiral effective field theory
+- [2611.26357](../papers/2611.26357.md) (2026) [2] The antibaryon-baryon interaction based on chiral EFT with a focus on $\bar pp$ and $\barΛΛ$ reactions
+- [2611.24345](../papers/2611.24345.md) (2026) [2] Density functional theory of renormalization group in nuclear matter
+- [2611.24572](../papers/2611.24572.md) (2026) [1] Radii of Sn Isotopes near the Proton Dripline from Nuclear Lattice Effective Field Theory
+- [2611.24825](../papers/2611.24825.md) (2026) [2] Three-nucleon potentials and their matrix elements for $δ_{\mathrm{NS}}$ in superallowed $β$ decays
+- [2611.22960](../papers/2611.22960.md) (2026) [1] A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I: Medium-mass nuclei and nu...
+- [2611.22974](../papers/2611.22974.md) (2026) [1] A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles II: Hidden unitary transform...
+- [2611.23043](../papers/2611.23043.md) (2026) [2] Precision Muon Physics
+- [2611.17920](../papers/2611.17920.md) (2026) [2] What constrains the neutron-star crust? Present data, future measurements, and EOS doppelgängers
+- [2611.18830](../papers/2611.18830.md) (2026) [1] Determination of $V_{ud}$ from superallowed $β$ decays using effective field theory
+- [2611.18843](../papers/2611.18843.md) (2026) [1] Ab initio calculations of ${\barδ_\text{NS}}$ and extraction of ${V_{ud}}$ using effective field theory
+- [2611.15388](../papers/2611.15388.md) (2026) [2] A unified mean-field description of dense hadron matter constrained from $χ$EFT and lattice QCD
+- [2611.14243](../papers/2611.14243.md) (2026) [2] Relativistic tidal response and mode excitation in neutron-star binaries
+- [2611.11472](../papers/2611.11472.md) (2026) [2] Short-range dynamics of $X(3872)$ and $T_{cc}(3875)^+$ in a coupled-channel framework
+- [2611.11596](../papers/2611.11596.md) (2026) [1] Symmetry-preserving higher-derivative formulation of non-relativistic baryon chiral effective field theory
+- [2611.09246](../papers/2611.09246.md) (2026) [2] Quasi-hydrodynamics beyond the conventional paradigm
+- [2611.07864](../papers/2611.07864.md) (2026) [2] Quark-mass dependence of two-nucleon scattering
+- [2611.05498](../papers/2611.05498.md) (2026) [2] Goldstone theory of gluon saturation in high energy QCD: From color glass to color superfluid condensate
+- [2611.14553](../papers/2611.14553.md) (2026) [2] Joint Bayesian Inference of Dense Matter and f(Q) Gravity with Nuclear and Neutron Star Constraints
+- [2611.03628](../papers/2611.03628.md) (2026) [2] Active-subspace learning reveals dominant parameter directions in nuclear observables
+- [2610.39135](../papers/2610.39135.md) (2026) [2] Muon-to-positron conversion from light Majorana neutrino exchange: nuclear responses and pion-pole-improved multipoles
+- [2610.40724](../papers/2610.40724.md) (2026) [2] Nuclear-geometry-tagging events in high-energy Ne--Ne collisions
+- [2610.41082](../papers/2610.41082.md) (2026) [2] Two-Fluid Radial Stability of Dark-Matter-Admixed Compact Objects: Dark Compact Planets, Dark White Dwarfs, Dark Neutron...
+- [2610.34276](../papers/2610.34276.md) (2026) [2] Nucleon polarizabilities revisited: insights from the Bernabéu-Ericson-Ferro Fontan-Tarrach sum rule
+- [2610.32331](../papers/2610.32331.md) (2026) [2] Bayesian analysis of the Coulomb breakup of C19
+- [2610.32947](../papers/2610.32947.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at n...
+- [2610.29077](../papers/2610.29077.md) (2026) [1] Reformulation of the pionless effective field theory for practical few- and many-body applications
+- [2610.28742](../papers/2610.28742.md) (2026) [2] Radiative corrections to double-$β$ decay and their impact on experimental analyses
+- [2610.20072](../papers/2610.20072.md) (2026) [1] Constraining three-nucleon forces in nuclear lattice effective field theory
+- [2610.18062](../papers/2610.18062.md) (2026) [2] Covariant approach to allowed beta decay
+- [2610.13449](../papers/2610.13449.md) (2026) [2] Constrained coupled-cluster computations yield negative-parity rotational bands
+- [2610.13868](../papers/2610.13868.md) (2026) [2] Impact of ab initio E1 strength on neutron capture rates along the nickel isotopic chain
+- [2610.08340](../papers/2610.08340.md) (2026) [2] Compositeness of near-threshold exotic hadrons in systems with Coulomb and short-range interactions
+- [2610.07400](../papers/2610.07400.md) (2026) [1] Born-Oppenheimer Effective Field Theory as a unified framework for all the XYZ exotics
+- [2609.39881](../papers/2609.39881.md) (2026) [1] Radiative proton capture on ${}^{12}\mathrm{C}$ in cluster effective field theory
+- [2609.30112](../papers/2609.30112.md) (2026) [2] Extending multi-messenger constraints on neutron star matter through the inclusion of direct Urca cooling
+- [2609.28162](../papers/2609.28162.md) (2026) [2] The compressible liquid drop model with curvature included algebraically for the pasta phases in neutron stars
+- [2609.24764](../papers/2609.24764.md) (2026) [2] Impact of nuclear shell model uncertainties on silicon and germanium WIMP-nucleus limits
+- [2609.24940](../papers/2609.24940.md) (2026) [2] Ruling out nucleonic direct Urca cooling in low-mass neutron stars using nuclear data
+- [2609.20799](../papers/2609.20799.md) (2026) [2] Parametric Neural Quantum States for Nuclear Physics
+- [2609.16953](../papers/2609.16953.md) (2026) [2] Quark fracture function at small $x$ from the Color Glass Condensate
+- [2609.10172](../papers/2609.10172.md) (2026) [2] BRST quantization for the restoration of broken symmetries: a pedagogical example
+- [2609.08437](../papers/2609.08437.md) (2026) [2] Analyzing momentum distributions in light nuclei with the operator product expansion
+- [2609.07190](../papers/2609.07190.md) (2026) [2] Chiral Doubling, Renormalization Group Fixed Points, and Dense Matter Equations of State
+- [2609.06624](../papers/2609.06624.md) (2026) [1] Effective Field Theory of Protonium
+- [2609.04615](../papers/2609.04615.md) (2026) [2] Percent-Level Prediction of the Deuteron Magnetic Polarizability
+- [2609.02704](../papers/2609.02704.md) (2026) [2] Halo-EFT: an effective and efficient tool to study reactions with halo nuclei
+- [2609.00173](../papers/2609.00173.md) (2026) [2] Equation of state and neutron star properties with new mass-radius constraints from PSR~J1614--2230, PSR~J2124--3358, an...
+- [2608.27319](../papers/2608.27319.md) (2026) [2] Chiral soliton lattice in inhomogeneous magnetic fields
+- [2608.27781](../papers/2608.27781.md) (2026) [1] Nuclear lattice effective field theory as a testing ground for $α$-cluster structures in ${}^{24}\mathrm{Mg}$
+- [2608.25252](../papers/2608.25252.md) (2026) [2] Joint cluster-EFT analysis of $^{16}$N $β$-delayed $α$ spectra and $α$-$^{12}$C scattering
+- [2608.26255](../papers/2608.26255.md) (2026) [2] First-Principles Nuclear Modeling for Light Dark Matter Experiments at the Intensity Frontier
+- [2608.23699](../papers/2608.23699.md) (2026) [1] Deuterium Production in an Effective Field Theory Constructed from On-Shell Amplitudes
+- [2608.22369](../papers/2608.22369.md) (2026) [1] Long-range scalar interactions in the effective field theory approach to $0νββ$
+- [2608.21145](../papers/2608.21145.md) (2026) [2] Unraveling QCD dynamics with heavy quark energy correlators
+- [2608.20468](../papers/2608.20468.md) (2026) [2] Muon Capture on the Proton with Heavy-Light Currents
+- [2608.18538](../papers/2608.18538.md) (2026) [2] Reaction Cross Sections and $α$-Cluster Geometry in $^{12}$C and Be Isotopes
+- [2608.18995](../papers/2608.18995.md) (2026) [2] Symmetries of QCD and their relevance for low-energy nuclear physics
+- [2608.17372](../papers/2608.17372.md) (2026) [2] From the universal Lindblad equation to Boltzmann equations: in-QGP quarkonium dynamics
+- [2608.17813](../papers/2608.17813.md) (2026) [2] Data-Driven Statistical Ensembles of Chiral Nuclear Interactions
+- [2608.14794](../papers/2608.14794.md) (2026) [2] Radiative corrections to neutron $β$ decay with explicit $Δ(1232)$ degrees of freedom
+- [2608.13542](../papers/2608.13542.md) (2026) [1] Effective field theory of quasi-hydrodynamics from kinetic theory
+- [2608.03748](../papers/2608.03748.md) (2026) [2] Constructing Effective Interactions via Projection-Based Inversion
+- [2608.04105](../papers/2608.04105.md) (2026) [2] Quarkoniumlike states above open-flavor thresholds in Born-Oppenheimer EFT
+- [2608.01131](../papers/2608.01131.md) (2026) [2] Deformation effects on reaction observables of beryllium nuclei from ab initio densities
+- [2607.26781](../papers/2607.26781.md) (2026) [2] Recent Progress in Ab-Initio Nuclear Theory for Precision Physics Searches in Muonic Atoms and Superallowed $β$ Decays
+- [2607.25464](../papers/2607.25464.md) (2026) [2] Ab initio lattice calculation of nuclear magnetic dipole moments with systematic error quantifications
+- [2607.25844](../papers/2607.25844.md) (2026) [2] Form factors of the $ρ$-meson in chiral perturbation theory
+- [2607.24684](../papers/2607.24684.md) (2026) [2] Two-neutrino double-weak decays of $^{126}$Xe and $^{134}$Xe from different many-body methods
+- [2607.21563](../papers/2607.21563.md) (2026) [2] Fault-tolerant quantum algorithms for simulating atomic nuclei
+- [2607.17472](../papers/2607.17472.md) (2026) [2] Trace anomaly and isospin splitting in inverse-mapped relativistic mean-field theory
+- [2607.15984](../papers/2607.15984.md) (2026) [2] The anomalous long lifetime of $^{14}$C revealed by ab initio nuclear lattice EFT
+- [2607.15050](../papers/2607.15050.md) (2026) [2] Radiative corrections in neutral-current (anti)neutrino elastic scattering at $\text{GeV}$ energies I: Nucleon targets
+- [2607.11452](../papers/2607.11452.md) (2026) [2] Ab initio study of $β$-decay and pairing in $N=Z$ nuclei
+- [2607.11733](../papers/2607.11733.md) (2026) [2] Ab initio calculations of two-neutrino and neutrinoless double-$\boldsymbolβ$ decay of $^{48}$Ca and related Gamow-Telle...
+- [2607.09223](../papers/2607.09223.md) (2026) [2] Medium-mass nuclei with neural quantum states
+- [2607.09897](../papers/2607.09897.md) (2026) [2] Absence of a shell closure in $^{140}$Sn
+- [2607.07788](../papers/2607.07788.md) (2026) [2] Factorization of elastic, single, and double diffractive $pp$ scattering
+- [2607.06044](../papers/2607.06044.md) (2026) [1] Full Uncertainty Quantification of Sign-Problem-Free Quantum Monte Carlo Methods and Nuclear Lattice Effective Field The...
+- [2607.06715](../papers/2607.06715.md) (2026) [1] Kaon-deuteron correlation function from an effective field theory approach
+- [2607.04836](../papers/2607.04836.md) (2026) [1] $S$ matrices of elastic $n$-$^{16}$O scattering at low energies in cluster effective field theory
+- [2607.05514](../papers/2607.05514.md) (2026) [1] Deuterium-Proton Fusion in an Effective Field Theory Constructed from On-Shell Amplitudes
+- [2607.05525](../papers/2607.05525.md) (2026) [2] Full configuration interaction quantum Monte Carlo for accurate $\textit{ab initio}$ nuclear structure calculations: alg...
+- [2607.04408](../papers/2607.04408.md) (2026) [2] Theory of Spinful Relativistic Superfluids
+- [2607.02086](../papers/2607.02086.md) (2026) [2] $Λ$ hyperons in core-collapse supernovae: Equilibration and neutrino opacities
+- [2607.00681](../papers/2607.00681.md) (2026) [1] Elastic deuteron-deuteron scattering in the ${}^5S_2$ channel within Nuclear Lattice Effective Field Theory
+- [2606.32037](../papers/2606.32037.md) (2026) [2] Finite-range EFT for the $E1$ strength distribution of ${}^6$He
+- [2607.00119](../papers/2607.00119.md) (2026) [2] High-order perturbative calculations of nuclear ground states: Automated evaluation of many-body diagrams
+- [2606.27823](../papers/2606.27823.md) (2026) [2] Universality in strongly interacting bosonic clusters

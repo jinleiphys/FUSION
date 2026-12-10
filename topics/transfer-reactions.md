@@ -16,8 +16,12 @@ The theoretical description of transfer reactions employs a range of approaches.
 
 Active directions include improving predictive power for multinucleon transfer cross sections, particularly for producing unknown neutron-rich nuclei, as explored with the improved quantum molecular dynamics model. Open questions involve the role of non-local interactions in transfer to continuum states, the post-prior equivalence problem with complex potentials, and the need for extensions beyond TDHF to include cluster transfers. The synthesis of superheavy elements via transfer reactions, including with radioactive ion beams, remains a frontier.
 
-**Papers:** 214 (showing first 100 of 214)
+**Papers:** 219 (showing first 100 of 219)
 
+- [2611.11779](../papers/2611.11779.md) (2026) [2] Collective Signatures of Pionic Correlations at High Momentum Transfer
+- [2610.38828](../papers/2610.38828.md) (2026) [2] Ab Initio Calculations of $^6$He + $p$ Reactions
+- [2609.12739](../papers/2609.12739.md) (2026) [2] Microscopic description of spin distributions in multinucleon tranfer reactions
+- [2608.28417](../papers/2608.28417.md) (2026) [1] Implications of relativistic corrections on high-momentum nucleon-transfer reactions
 - [2606.08177](../papers/2606.08177.md) (2026) [2] A Dynamical Model of Light Halo Nuclei
 - [2604.27605](../papers/2604.27605.md) (2026) [2] Probing Near-Threshold $s$-Wave Components in Heavy Nuclei via Coulomb-Assisted Neutron Transfer
 - [2604.21845](../papers/2604.21845.md) (2026) [1] Multi-Nucleon Transfer Reactions and the Creation and the Evolution of the Compound Nucleus
@@ -114,7 +118,3 @@ Active directions include improving predictive power for multinucleon transfer c
 - [1810.04025](../papers/1810.04025.md) (2018) [1] Analysis of multinucleon transfer reactions involving spherical and statically deformed nuclei using a Langevin-type app...
 - [1810.02663](../papers/1810.02663.md) (2018) [1] Advantages of the multinucleon transfer reactions based on 238U target for producing neutron-rich isotopes around N = 12...
 - [1809.11139](../papers/1809.11139.md) (2018) [2] Binding-energy independence of reduced single particle strengths derived from $(p,d)$ reactions
-- [1810.00053](../papers/1810.00053.md) (2018) [2] High-resolution (p,t) reaction measurements as spectroscopic tests of {\it ab-initio} theory in the mid $pf$-shell
-- [1809.08373](../papers/1809.08373.md) (2018) [1] Production of new neutron-rich heavy nuclei with $Z=56-80$ in the multinucleon transfer reactions of $^{136}$Xe+$^{198}$...
-- [1809.04980](../papers/1809.04980.md) (2018) [1] Investigation of spatial manifestation of $α$ clusters in $^{16}$O via $α$-transfer reactions
-- [1809.01775](../papers/1809.01775.md) (2018) [1] Production cross sections for exotic nuclei with multinucleon transfer reactions

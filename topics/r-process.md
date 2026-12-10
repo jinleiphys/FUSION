@@ -12,8 +12,31 @@ The main approaches involve constraining nuclear properties and astrophysical co
 
 Active directions include resolving the large variation in predicted neutron drip line positions and r-process paths across different density functional theories, as highlighted by the positioning study. The impact of individual nuclear properties, such as masses and neutron capture rates, remains a key uncertainty, while fission fragment distributions from microscopic energy density functional theory are being developed for r-process applications. The search for the definitive astrophysical site continues, with neutrino-driven winds from supernovae and dynamically ejected matter from neutron star mergers both under investigation, and constraints from SN1987A on neutrino spectra still being evaluated.
 
-**Papers:** 375 (showing first 100 of 375)
+**Papers:** 403 (showing first 100 of 403)
 
+- [2612.02698](../papers/2612.02698.md) (2026) [2] Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed Neutron Emission
+- [2611.41152](../papers/2611.41152.md) (2026) [2] Structural response of $^{64}$Ge and $^{130}$Cd to superstrong magnetic fields: A covariant density functional study
+- [2611.36702](../papers/2611.36702.md) (2026) [2] Kilonova Signatures of Nuclear Mass Model and Composition Variations
+- [2611.30370](../papers/2611.30370.md) (2026) [2] Non-Equilibrium Steady States in Nucleosynthesis
+- [2611.07022](../papers/2611.07022.md) (2026) [2] General-relativistic neutrino-radiation hydrodynamics of crust ejection in magnetar giant flares
+- [2610.40907](../papers/2610.40907.md) (2026) [1] The Importance of Curium-250 to the $γ$-Ray Signature of $r$-Process Remnants
+- [2610.23395](../papers/2610.23395.md) (2026) [1] Impact of neutron captures on the r-process: I. Propagation of statistical model uncertainties
+- [2610.19555](../papers/2610.19555.md) (2026) [1] R-process nuclei in the rare-earth region above N=126 in Relativistic Hartree-Bogoliubov theory: A preponderance of shap...
+- [2610.13868](../papers/2610.13868.md) (2026) [2] Impact of ab initio E1 strength on neutron capture rates along the nickel isotopic chain
+- [2609.31465](../papers/2609.31465.md) (2026) [1] Neutron Economy and Freeze-out Dynamics in the Late-Time Cold r-Process
+- [2609.29771](../papers/2609.29771.md) (2026) [2] Quantum Phase Transitions in Nuclei and the Origin of Rhodium
+- [2609.30408](../papers/2609.30408.md) (2026) [1] Machine Learning $β$-decay Half-lives and Their Application to $r$-Process Observables
+- [2609.25664](../papers/2609.25664.md) (2026) [2] Skyrme-quark-meson-coupling energy density functional predictions to nuclear ground state properties
+- [2609.25162](../papers/2609.25162.md) (2026) [2] Universal $Z^{2/3}/\sqrt{Q_α}$ Scaling Law in Alpha Decay from Nuclei to Neutron-Star Mergers
+- [2609.12539](../papers/2609.12539.md) (2026) [2] Spin-polarization of the neutron ocean in magnetar crusts
+- [2609.00303](../papers/2609.00303.md) (2026) [1] A Data-Driven Model for $r$-Process Production Patterns
+- [2608.25440](../papers/2608.25440.md) (2026) [1] Impact of Nuclear Level Density on $r$-Process Rare-Earth Peak Nucleosynthesis
+- [2608.05476](../papers/2608.05476.md) (2026) [1] TITAN mass measurements of neutron-rich Cs, Ba and r-process lanthanide abundances
+- [2607.21730](../papers/2607.21730.md) (2026) [2] Deformation, halo, and bubble structure: A paradigm shift of exotic phenomena in light to medium mass nuclei
+- [2607.10894](../papers/2607.10894.md) (2026) [2] Precision masses of neutron-rich platinum and gold nuclei reveal enhanced $N=126$ shell strength below doubly-magic $^{2...
+- [2607.09158](../papers/2607.09158.md) (2026) [2] Monte Carlo rate uncertainty of the $^{8}$Li(n,$γ$)$^{9}$Li reaction within $R$-matrix framework
+- [2606.28287](../papers/2606.28287.md) (2026) [2] Bridging Ab Initio Symmetries and Global Nuclear Masses with Interpretable Neural Networks
+- [2606.18373](../papers/2606.18373.md) (2026) [1] Universality and variability of the heavy r-process element abundance pattern from a nonequilibrium approach
 - [2606.10118](../papers/2606.10118.md) (2026) [2] Internal constitution of the outer crust of non-accreted neutron stars and magnetars
 - [2605.26308](../papers/2605.26308.md) (2026) [2] Nuclear Physics of Binary Neutron Star Mergers
 - [2605.17213](../papers/2605.17213.md) (2026) [1] Identifying observable MeV lines from the decays of weak and main $r$-process isotopes in mergers
@@ -91,26 +114,3 @@ Active directions include resolving the large variation in predicted neutron dri
 - [2304.01850](../papers/2304.01850.md) (2023) [2] Nucleosynthesis and observation of the heaviest elements
 - [2303.06366](../papers/2303.06366.md) (2023) [1] The study of r-process nucleosynthesis in binary neutron star mergers: Nucleonic weak interactions and nuclear uncertain...
 - [2301.11814](../papers/2301.11814.md) (2023) [2] Neutrinos from dense environments : Flavor mechanisms, theoretical approaches, observations, and new directions
-- [2212.09221](../papers/2212.09221.md) (2022) [2] Temperature dependence of cluster decay
-- [2212.03983](../papers/2212.03983.md) (2022) [2] Alpha decay of thermally excited nuclei
-- [2212.02156](../papers/2212.02156.md) (2022) [2] Progress in Nuclear Astrophysics: a multi-disciplinary field with still many open questions
-- [2211.03687](../papers/2211.03687.md) (2022) [2] Counting States: A Combinatorial Analysis of SQM Fragmentation
-- [2210.12136](../papers/2210.12136.md) (2022) [2] Nuclear data activities for medium mass and heavy nuclei at Los Alamos
-- [2208.09455](../papers/2208.09455.md) (2022) [2] Continuum random-phase approximation for (n,γ) reactions on neutron-rich nuclei: collective effects and resonances
-- [2208.06373](../papers/2208.06373.md) (2022) [1] The Influence of Beta Decay Rates on r-Process Observables
-- [2208.04783](../papers/2208.04783.md) (2022) [1] Nuclear mass predictions with machine learning reaching the accuracy required by $r$-process studies
-- [2208.02074](../papers/2208.02074.md) (2022) [2] Origin of Plutonium-244 in the Early Solar System
-- [2207.10680](../papers/2207.10680.md) (2022) [2] The Fast Flavor Instability in Hypermassive Neutron Star Disk Outflows
-- [2207.07421](../papers/2207.07421.md) (2022) [2] Impact of systematic nuclear uncertainties on composition and decay heat of dynamical and disk ejecta in compact binary ...
-- [2206.15022](../papers/2206.15022.md) (2022) [1] Radiative neutron capture reaction rates for r-process nucleosynthesis
-- [2204.03005](../papers/2204.03005.md) (2022) [2] Long-term 3D-MHD Simulations of Black Hole Accretion Disks formed in Neutron Star Mergers
-- [2203.04480](../papers/2203.04480.md) (2022) [2] The impact of isospin dependence of pairing on fission barriers in the fission cycling regions
-- [2203.01975](../papers/2203.01975.md) (2022) [2] Nudged elastic band approach to nuclear fission pathways
-- [2202.09437](../papers/2202.09437.md) (2022) [1] The need for a local nuclear physics feature in the neutron-rich rare-earths to explain solar $r$-process abundances
-- [2112.13772](../papers/2112.13772.md) (2021) [2] Low-energy enhancement in the magnetic dipole $γ$-ray strength functions of heavy nuclei
-- [2112.09607](../papers/2112.09607.md) (2021) [1] Proposed Lunar Measurements of $r$-Process Radioisotopes to Distinguish Origin of Deep-sea 244Pu
-- [2111.14841](../papers/2111.14841.md) (2021) [1] Beyond-mean-field calculations of allowed and first-forbidden $β^-$ decays of $r$-process waiting-point nuclei
-- [2111.11536](../papers/2111.11536.md) (2021) [2] Decision Theory for the Mass Measurements at the Facility for Rare Isotope Beams
-- [2111.08250](../papers/2111.08250.md) (2021) [1] Neutrino flavor evolution in dense environments and the r-process
-- [2110.02447](../papers/2110.02447.md) (2021) [2] Thermonuclear 17O(n,gamma)18O reaction rate and its astrophysical implications
-- [2110.00713](../papers/2110.00713.md) (2021) [1] Enhanced symmetry energy bears universality of the r-process

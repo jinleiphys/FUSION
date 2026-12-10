@@ -14,8 +14,9 @@ The main approaches to probing the charge distribution include isotope shift spe
 
 Open questions include the role of two-photon exchange and dispersive corrections in electron-nucleus scattering, which can significantly modify cross sections beyond the Born approximation. The hadronic vacuum polarization correction in muonic atoms shows irregularities correlating with non-monotonic nuclear charge behavior, requiring further study. The host-dependence of the 229Th nuclear clock frequency, driven by the isomer shift from the charge distribution difference between nuclear states, remains an active direction. Additionally, the influence of external pressure on finite-nuclear-size corrections in confined ions presents a new frontier for understanding charge distribution under extreme conditions.
 
-**Papers:** 11
+**Papers:** 12
 
+- [2610.36286](../papers/2610.36286.md) (2026) [2] Subpercent accuracy in molecular electric quadrupole coupling: nuclear-size and relativistic effects in RaF
 - [2606.13073](../papers/2606.13073.md) (2026) [2] The leading nuclear-structure electrostatic correction in arbitrary $β$ decays
 - [2603.22901](../papers/2603.22901.md) (2026) [2] Finite-nuclear-size effect for hydrogenlike ions under high external pressure
 - [2510.27427](../papers/2510.27427.md) (2025) [2] Model-independent determination of nuclear charge radii from Li-like ions

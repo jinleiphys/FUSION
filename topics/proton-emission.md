@@ -12,8 +12,15 @@ The main approaches to studying proton emission include experimental measurement
 
 Open questions and active directions include the mechanism of two-proton radioactivity, which has been observed from ground states and excited states, with recent work distinguishing between simultaneous and sequential emission in nuclei like 23Al and 22Mg. The role of nuclear pairing correlations in two-proton decay is being explored using time-dependent three-body models. Additionally, the existence of near-threshold proton-emitting resonances, such as in 11B, highlights the impact of continuum coupling on nuclear structure. The formation probability of the emitted proton remains a key quantity for determining deformation properties of mother nuclei.
 
-**Papers:** 99
+**Papers:** 106 (showing first 100 of 106)
 
+- [2611.34355](../papers/2611.34355.md) (2026) [2] Direct mass measurements of the high-spin isomers in self-conjugate $^{94}$Ag
+- [2611.25899](../papers/2611.25899.md) (2026) [2] Light-particle emission in nucleon-induced fission of $^{235,238}$U at energies from 10 MeV to 1 GeV
+- [2611.18015](../papers/2611.18015.md) (2026) [2] Resolving the isospin-mixing anomaly in $^{26}$Si from $^{26}$P $β$-decay
+- [2611.07213](../papers/2611.07213.md) (2026) [2] Partial-wave decomposition of the $p$--$^{5}_Λ\mathrm{He}$ correlation function: a femtoscopic route to the $^{6}_Λ\math...
+- [2609.21646](../papers/2609.21646.md) (2026) [2] Systematic Study of Proton, Two-Proton, Alpha, and Cluster Radioactivity Half-Lives based on the Deformed Gamow-like Mod...
+- [2608.19601](../papers/2608.19601.md) (2026) [1] Proton emission half-lives and shape coexistence for $71 \leq Z \leq 83$ odd-$Z$ nuclei
+- [2608.12767](../papers/2608.12767.md) (2026) [1] Relativistic dynamical effects in proton emission: the Wentzel-Kramers-Brillouin method for 1+1 dimensional Dirac equati...
 - [2603.09777](../papers/2603.09777.md) (2026) [2] Overview of recent UPC measurements
 - [2512.15879](../papers/2512.15879.md) (2025) [1] Two-proton emission as source of spin-entangled proton pairs
 - [2512.01663](../papers/2512.01663.md) (2025) [1] Nanosecond-Scale Proton Emission from Triaxially Deformed Lu-148 Predicted with High Accuracy Qp Value via Novel Bayesia...
@@ -107,9 +114,3 @@ Open questions and active directions include the mechanism of two-proton radioac
 - [nucl-th/0407112](../papers/nucl-th_0407112.md) (0000) [2] nucl-th/0407112
 - [nucl-th/0410053](../papers/nucl-th_0410053.md) (0000) [2] nucl-th/0410053
 - [nucl-th/0504050](../papers/nucl-th_0504050.md) (0000) [2] nucl-th/0504050
-- [nucl-th/0601070](../papers/nucl-th_0601070.md) (0000) [1] nucl-th/0601070
-- [nucl-th/0608071](../papers/nucl-th_0608071.md) (0000) [1] nucl-th/0608071
-- [nucl-th/9412034](../papers/nucl-th_9412034.md) (0000) [2] nucl-th/9412034
-- [nucl-th/9701002](../papers/nucl-th_9701002.md) (0000) [2] nucl-th/9701002
-- [nucl-th/9704005](../papers/nucl-th_9704005.md) (0000) [1] nucl-th/9704005
-- [nucl-th/9708044](../papers/nucl-th_9708044.md) (0000) [2] nucl-th/9708044

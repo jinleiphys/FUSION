@@ -14,8 +14,20 @@ The main theoretical approaches include self-consistent mean-field methods and t
 
 Active open questions include the precise microscopic mechanism driving shape coexistence, with Type II shell evolution recently identified as a quantitative cause in \(^{96}\)Zr. The role of exotic deformations, such as tetrahedral (\(Y_{32}\)) and triangular (\(Y_{33}\)) shapes, is being explored in symmetry-unrestricted calculations for N=Z nuclei like \(^{68}\)Se and \(^{80}\)Zr. Furthermore, the ordering of calculated bands in neutron-deficient Kr isotopes remains a challenge for current models, indicating that constraints on the single-particle spectrum from collective excitations are needed to refine effective interactions and better predict coexistence in regions like the neutron-rich N=50 island of inversion.
 
-**Papers:** 212 (showing first 100 of 212)
+**Papers:** 224 (showing first 100 of 224)
 
+- [2611.03095](../papers/2611.03095.md) (2026) [2] Shape coexisting intruder states in even Sn isotopes and their influence on the $B_{4/2}<1$ anomaly
+- [2610.29799](../papers/2610.29799.md) (2026) [1] B$_{4/2}$ anomaly related to the shape coexistence in $^{94}$Zr
+- [2610.19555](../papers/2610.19555.md) (2026) [1] R-process nuclei in the rare-earth region above N=126 in Relativistic Hartree-Bogoliubov theory: A preponderance of shap...
+- [2609.29830](../papers/2609.29830.md) (2026) [2] Sensitivity of quasifission dynamics to the nuclear symmetry energy in $^{48}$Ca+$^{249}$Cf
+- [2609.19300](../papers/2609.19300.md) (2026) [1] Three-State Mixing as a Phenomenological Framework for Multiple Shape Coexistence
+- [2608.28259](../papers/2608.28259.md) (2026) [1] Lifetime measurements in neutron-rich odd-A yttrium isotopes ($^{93-99}$Y): Investigation of shape coexistence and the i...
+- [2608.19601](../papers/2608.19601.md) (2026) [1] Proton emission half-lives and shape coexistence for $71 \leq Z \leq 83$ odd-$Z$ nuclei
+- [2608.06281](../papers/2608.06281.md) (2026) [2] Benchmarking electromagnetic observables in angular-momentum projected Hartree-Fock
+- [2607.20021](../papers/2607.20021.md) (2026) [2] Stability of intruder-driven quadrupole and hexadecapole deformation effects in Xenon, Barium, Cerium and Neodymium isot...
+- [2607.09447](../papers/2607.09447.md) (2026) [2] Electron-capture rates in the medium-mass nuclei $^{48}$Ti, $^{56}$Ni, $^{60}$Zn, and $^{64}$Ge within deformed quasipar...
+- [2607.09551](../papers/2607.09551.md) (2026) [1] Beyond Sphericity in a Semi-Magic Nucleus: Multiple-Shape Coexistence in $^{116}$Sn
+- [2606.27631](../papers/2606.27631.md) (2026) [2] Oblate-prolate shape mixing and E0 transition in 28Si
 - [2606.07092](../papers/2606.07092.md) (2026) [1] Impact of Shape Coexistence on Nuclear Stability
 - [2606.01253](../papers/2606.01253.md) (2026) [2] Shape evolution of krypton isotopes calculated with axially deformed relativistic Hartree-Bogoliubov approach
 - [2605.14813](../papers/2605.14813.md) (2026) [2] Skyrme SV density-functional analysis of the $2νββ$ decay in $^{76}$Ge
@@ -104,15 +116,3 @@ Active open questions include the precise microscopic mechanism driving shape co
 - [2101.08400](../papers/2101.08400.md) (2021) [2] Giant dipole resonance in Sm isotopes within TDHF method
 - [2011.05581](../papers/2011.05581.md) (2020) [1] The subtle connection between shape coexistence and quantum phase transition. The Zr case
 - [2011.02504](../papers/2011.02504.md) (2020) [2] Structural Properties and $α$-Decay Chains of Transfermium Nuclei (101$\leq$Z$\leq$110)
-- [2008.04857](../papers/2008.04857.md) (2020) [1] Shape Coexistence at Zero Spin in 64Ni Driven by the Monopole Tensor Interaction
-- [2007.12629](../papers/2007.12629.md) (2020) [1] Two-neutron transfer reactions as a tool to study the interplay between shape coexistence and quantum phase transitions
-- [2005.11210](../papers/2005.11210.md) (2020) [2] Convergence of electric quadrupole rotational invariants from the nuclear shell model
-- [2004.13790](../papers/2004.13790.md) (2020) [2] Description of the low-lying collective states of $^{96}$Zr based on the quadrupole-collective Bohr Hamiltonian
-- [2004.10835](../papers/2004.10835.md) (2020) [2] Structure of Krypton Isotopes using the Generalised Bohr Hamiltonian Method
-- [2001.09035](../papers/2001.09035.md) (2020) [1] Shape coexistence in the neutron-deficient $^{188}$Hg investigated via lifetime measurements
-- [2001.00500](../papers/2001.00500.md) (2020) [2] Coordinate-space solver for finite-temperature Hartree-Fock-Bogoliubov calculation using the shifted Krylov method
-- [1912.05978](../papers/1912.05978.md) (2019) [2] $^{78}$Ni revealed as a doubly magic stronghold against nuclear deformation
-- [1911.06782](../papers/1911.06782.md) (2019) [2] Lifetimes and moments measurements to investigate the structure of midheavy nuclei
-- [1909.08305](../papers/1909.08305.md) (2019) [1] Interplay between shape-phase transitions and shape coexistence in the Zr isotopes
-- [1909.07188](../papers/1909.07188.md) (2019) [1] Nuclear shape coexistence from the perspective of an algebraic many-nucleon version of the Bohr-Mottelson unified model
-- [1909.00824](../papers/1909.00824.md) (2019) [1] The quest of shape coexistence in Zr isotopes

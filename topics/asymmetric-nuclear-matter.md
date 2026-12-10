@@ -12,8 +12,17 @@ The main approaches combine phenomenological models with experimental constraint
 
 Active directions include probing the symmetry energy at supra-saturation densities through reaction dynamics with exotic beams, as reviewed in the paper on reaction dynamics with exotic beams. The role of proton-neutron short-range correlations, evidenced by high-momentum-transfer reactions on Carbon, is an open question for the high-momentum behavior of ANM. The phase diagram of neutron-proton condensates in inhomogeneous Larkin-Ovchinnikov-Fulde-Ferrell phases and the liquid-gas phase transition in warm, asymmetric matter with two conserved charges remain active areas of theoretical investigation.
 
-**Papers:** 452 (showing first 100 of 452)
+**Papers:** 462 (showing first 100 of 462)
 
+- [2611.23355](../papers/2611.23355.md) (2026) [2] Isospin effects and symmetry energy in nuclear reactions
+- [2611.00851](../papers/2611.00851.md) (2026) [2] Study of pion condensate in nuclear matter based on a Parity Doublet Model
+- [2610.39588](../papers/2610.39588.md) (2026) [1] Glashow-Weinberg relation in isospin-asymmetric nuclear matter
+- [2610.31122](../papers/2610.31122.md) (2026) [2] Parton distribution functions of the proton in a hot isospin-asymmetric nuclear medium and finite nuclei
+- [2610.07849](../papers/2610.07849.md) (2026) [2] Influence of nuclear matter properties on heavy-ion sub-barrier fusion reactions
+- [2610.06934](../papers/2610.06934.md) (2026) [2] Radii and Scaling Relations of Dark-Matter-Admixed Neutron Stars
+- [2608.26343](../papers/2608.26343.md) (2026) [1] Single-particle potentials in asymmetric nuclear matter within the LOCV framework
+- [2608.00389](../papers/2608.00389.md) (2026) [2] Constraining tensor force terms with the charge radii difference of mirror-pair nuclei
+- [2606.29588](../papers/2606.29588.md) (2026) [2] Nuclear equation-of-state at high density and multi-messenger astronomy: contribution of heavy-ion collisions
 - [2606.08250](../papers/2606.08250.md) (2026) [2] On the effect of higher order symmetry energy corrections in Skyrme models for neutron star matter
 - [2604.25449](../papers/2604.25449.md) (2026) [2] A study of $J/ψ$ mass shift and bound states: Impact of $D D$ and $DD^*$ meson loops
 - [2602.19465](../papers/2602.19465.md) (2026) [2] Microscopic Optical Potential from Brueckner-Hartree-Fock Theory
@@ -105,12 +114,3 @@ Active directions include probing the symmetry energy at supra-saturation densit
 - [1906.07783](../papers/1906.07783.md) (2019) [1] Critical parameters of liquid-gas phase transition in thermal symmetric and asymmetric nuclear matter
 - [1906.02098](../papers/1906.02098.md) (2019) [1] Superfluid Phase Transitions and Effects of Thermal Pairing Fluctuations in Asymmetric Nuclear Matter
 - [1905.12049](../papers/1905.12049.md) (2019) [1] Linear response theory in asymmetric nuclear matter for Skyrme functionals including spin-orbit and tensor terms II: Cha...
-- [1903.10430](../papers/1903.10430.md) (2019) [2] Relativistic self-energy decomposition of nuclear symmetry energy and equation of state of neutron matter within QCD sum...
-- [1901.10391](../papers/1901.10391.md) (2019) [1] Examination of an isospin-dependent single-nucleon momentum distribution for the isospin-asymmetric nuclear matter in he...
-- [1901.06259](../papers/1901.06259.md) (2019) [2] Charmonia decay widths in magnetized matter using a model for composite hadrons
-- [1901.04868](../papers/1901.04868.md) (2019) [2] Quantum Monte Carlo Methods in Nuclear Physics: Recent Advances
-- [1812.07397](../papers/1812.07397.md) (2018) [2] Charmonium decay widths in magnetized matter
-- [1812.03011](../papers/1812.03011.md) (2018) [2] Kaons and antikaons in strong magnetic fields
-- [1811.12570](../papers/1811.12570.md) (2018) [2] Light vector mesons ($ω$, $ρ$ and $ϕ$) in strong magnetic fields: A QCD sum rule approach
-- [1810.07854](../papers/1810.07854.md) (2018) [1] Effect of energy conservation on in-medium $\mbox{NN}\to \mbox{N}Δ$ cross section in isospin-asymmetric nuclear matter
-- [1810.07640](../papers/1810.07640.md) (2018) [2] Non-congruent phase transitions in strongly interacting matter within the Quantum van der Waals model

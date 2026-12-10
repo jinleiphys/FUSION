@@ -14,8 +14,13 @@ The main approaches include relativistic mean-field theories and beyond-mean-fie
 
 Open questions include the role of color charge correlations in the proton, where QCD light front formalisms reveal analogies to electromagnetic charge densities and remove infrared divergences in gluon exchange. In heavy-ion collisions, the chiral Hall effect and axial charge fluctuations from the Glasma state suggest nontrivial rapidity-dependent charge distributions, while dilepton photoproduction is proposed as a probe of initial electromagnetic field fluctuations. Volume corrections and resonance decays in Monte Carlo hadron resonance gas models remain active areas for understanding net-charge cumulants in central collisions.
 
-**Papers:** 113 (showing first 100 of 113)
+**Papers:** 119 (showing first 100 of 119)
 
+- [2612.02671](../papers/2612.02671.md) (2026) [2] Exploring the QCD phase diagram: diffusion effects on conserved charge fluctuations in the Beam Energy Scan
+- [2610.27843](../papers/2610.27843.md) (2026) [2] Flavor decomposition of electromagnetic multipole moments in $[q_1q_2][\bar q_3 \bar c]$ tetraquarks: Light-quark analog...
+- [2610.04886](../papers/2610.04886.md) (2026) [2] Nuclear mass table in deformed relativistic Hartree-Bogoliubov theory in continuum, III: nuclei with $8 \leq Z \leq 120$
+- [2610.03910](../papers/2610.03910.md) (2026) [2] Emulation of coupled-channels scattering for strongly deformed nuclei
+- [2607.11156](../papers/2607.11156.md) (2026) [2] Microscopic Study of Charge Properties in Halo Nuclei
 - [2603.13819](../papers/2603.13819.md) (2026) [2] Electromagnetic structure of Bc and heavy quarkonia in the light-front quark model
 - [2602.07501](../papers/2602.07501.md) (2026) [2] Comprehensive Table of Calculated Huff Factors
 - [2509.03778](../papers/2509.03778.md) (2025) [2] Mechanism of the quasi-elastic scattering based on the dinuclear system concept
@@ -111,8 +116,3 @@ Open questions include the role of color charge correlations in the proton, wher
 - [1003.0903](../papers/1003.0903.md) (2010) [2] The Role of Mesons in the Electromagnetic Form Factors of the Nucleon
 - [0903.3304](../papers/0903.3304.md) (2009) [2] Interaction between Interpenetrating Charge Clouds and Collision of High-Energy Particles
 - [0810.0925](../papers/0810.0925.md) (2008) [2] Charge distribution and radii in clusters from nuclear pasta models
-- [0807.2173](../papers/0807.2173.md) (2008) [2] Symmetry interaction and many-body correlations
-- [nucl-th/0002046](../papers/nucl-th_0002046.md) (0000) [2] nucl-th/0002046
-- [nucl-th/0005023](../papers/nucl-th_0005023.md) (0000) [2] nucl-th/0005023
-- [nucl-th/0108065](../papers/nucl-th_0108065.md) (0000) [1] nucl-th/0108065
-- [nucl-th/0404007](../papers/nucl-th_0404007.md) (0000) [2] nucl-th/0404007

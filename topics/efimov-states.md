@@ -14,8 +14,9 @@ The primary theoretical approach is effective field theory, which captures the u
 
 Open questions center on the existence and properties of Efimov states in specific nuclear systems. The paper "Implications of a matter-radius measurement for the structure of Carbon-22" uses experimental data to constrain the separation energies of 22C, finding that for it to have an rms matter radius within 1-sigma of the measured value, the two-neutron separation energy must be very small, which in turn constrains the possibility of an excited Efimov state. The role of range corrections, as investigated in "Range corrections for two-neutron halo nuclei," introduces uncertainty from unknown effective ranges, estimated by the inverse pion mass. Finally, the extension to larger clusters, as in "Weakly Bound Cluster States of Efimov Character," and the interplay of isospin degrees of freedom, as in "Universal physics of three bosons with isospin," represent active frontiers for understanding the universality of Efimov physics beyond the three-body system.
 
-**Papers:** 63
+**Papers:** 64
 
+- [2610.21155](../papers/2610.21155.md) (2026) [1] Localized states of the non-Hermitian Schr{ö}dinger equation with a complex $1/r^{2}$ potential: from Efimov states to b...
 - [2604.04435](../papers/2604.04435.md) (2026) [2] Neural-network quantum states for solving few-body problems: application to Efimov physics
 - [2506.12531](../papers/2506.12531.md) (2025) [2] Exact Renormalization Relation and Binding Energies for Three Identical Bosons
 - [2506.07721](../papers/2506.07721.md) (2025) [2] Universal Efimov spectra and fermionic doublets in highly mass-imbalanced cold-atom mixtures with van der Waals and dipo...

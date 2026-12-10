@@ -12,8 +12,12 @@ The field employs diverse experimental and theoretical approaches. Electron-indu
 
 Active directions include the exploration of unbound nuclei beyond the neutron drip-line, as demonstrated by the first observation of 11O and the investigation of 25O and 26O by Caesar et al. The quenching of single-particle strength as a function of proton-to-neutron asymmetry remains a central open question, reviewed by Aumann et al. Furthermore, the treatment of final-state interactions and the interplay between short-range and tensor correlations in exclusive reactions, as well as the extension of knockout models to neutrino-induced processes, represent vibrant areas of ongoing research.
 
-**Papers:** 113 (showing first 100 of 113)
+**Papers:** 117 (showing first 100 of 117)
 
+- [2611.37027](../papers/2611.37027.md) (2026) [1] Uncertainty quantification for proton-induced nucleon knockout reactions
+- [2609.06216](../papers/2609.06216.md) (2026) [1] Nucleon Correlations in Unstable Nuclei via Knockout Reactions
+- [2608.16549](../papers/2608.16549.md) (2026) [1] Probing the Size of Neutron and Proton Single-Particle Orbitals from Nucleon Knockout Reactions
+- [2608.06524](../papers/2608.06524.md) (2026) [2] Momentum Distributions and Spatial Signatures of Proton Halos in the sd Shell
 - [2604.00880](../papers/2604.00880.md) (2026) [2] Predicting reaction observables for the two-neutron halo candidates $^{31}$F and $^{39}$Na
 - [2603.17797](../papers/2603.17797.md) (2026) [2] Spectroscopic factors as a probe of nuclear shape in $^{44}$S via one-neutron knockout reaction
 - [2602.12690](../papers/2602.12690.md) (2026) [1] Dynamical Origin of Spectroscopic Quenching in Knockout Reactions
@@ -110,7 +114,3 @@ Active directions include the exploration of unbound nuclei beyond the neutron d
 - [nucl-th/0311079](../papers/nucl-th_0311079.md) (0000) [2] nucl-th/0311079
 - [nucl-th/0502074](../papers/nucl-th_0502074.md) (0000) [2] nucl-th/0502074
 - [nucl-th/0504048](../papers/nucl-th_0504048.md) (0000) [1] nucl-th/0504048
-- [nucl-th/0508002](../papers/nucl-th_0508002.md) (0000) [1] nucl-th/0508002
-- [nucl-th/0509103](../papers/nucl-th_0509103.md) (0000) [2] nucl-th/0509103
-- [nucl-th/0601019](../papers/nucl-th_0601019.md) (0000) [2] nucl-th/0601019
-- [nucl-th/0602048](../papers/nucl-th_0602048.md) (0000) [1] nucl-th/0602048

@@ -12,8 +12,18 @@ A central approach is lattice QCD, which computes energy levels from first princ
 
 Active directions include resolving the nature of resonances like the N*(1440) Roper resonance, where Hamiltonian effective field theory explores three structural hypotheses. The coexistence of prolate and triaxial shapes in Zr isotopes, identified as a quantum phase transition driven by type II shell evolution, remains an open question. Further challenges include determining the short-distance electroweak matrix elements in the two-nucleon sector directly from QCD and understanding the role of meson-baryon components in negative parity pion-nucleon scattering.
 
-**Papers:** 381 (showing first 100 of 381)
+**Papers:** 397 (showing first 100 of 397)
 
+- [2611.03095](../papers/2611.03095.md) (2026) [2] Shape coexisting intruder states in even Sn isotopes and their influence on the $B_{4/2}<1$ anomaly
+- [2610.13048](../papers/2610.13048.md) (2026) [2] Octupole correlations in the excited $0^+$ states and two-neutron transfers in actinide nuclei
+- [2609.34298](../papers/2609.34298.md) (2026) [2] Nuclear scattering phase shifts with factorized geometric-time RODEO on a quantum processor
+- [2609.28763](../papers/2609.28763.md) (2026) [1] Microscopic study of low-lying energy levels and electromagnetic properties in even-even $^{168-178}$Yb nuclei
+- [2608.08181](../papers/2608.08181.md) (2026) [2] Hamiltonian spectra in quantum computers through the generalized eigenvalue method
+- [2607.27921](../papers/2607.27921.md) (2026) [2] Configuration crossing, shape evolution, and odd-proton polarization in yttrium isotopes
+- [2607.22346](../papers/2607.22346.md) (2026) [2] Resonances at finite temperature from the lattice
+- [2607.10894](../papers/2607.10894.md) (2026) [2] Precision masses of neutron-rich platinum and gold nuclei reveal enhanced $N=126$ shell strength below doubly-magic $^{2...
+- [2606.30174](../papers/2606.30174.md) (2026) [2] Interplay of quadrupole and octupole degrees of freedom in the Gd isotopes
+- [2606.29283](../papers/2606.29283.md) (2026) [2] Quartet Structure Above \(^{100}\)Sn and \(^{132}\)Sn Doubly Magic Isotopes
 - [2605.28437](../papers/2605.28437.md) (2026) [2] Learning shape resonances from the stabilization method
 - [2605.28447](../papers/2605.28447.md) (2026) [2] The origin of excited states of the $Λ$ baryon at the SU(3) point from Lattice QCD
 - [2603.28872](../papers/2603.28872.md) (2026) [2] Quark-Mass Dependence of Light-Nuclei Masses from Lattice QCD and Trace-Anomaly Contributions to Nuclear Bindings
@@ -33,6 +43,7 @@ Active directions include resolving the nature of resonances like the N*(1440) R
 - [2508.06067](../papers/2508.06067.md) (2025) [2] Examining potential energy surface through Chebyshev shape parametrization
 - [2508.00102](../papers/2508.00102.md) (2025) [2] Exploring Shell Evolution and N = 40 Magicity in Light-Mass Nuclei with Relativistc Mean Field Approach
 - [2507.21498](../papers/2507.21498.md) (2025) [2] Heavy flavored hydrogen molecule systems
+- [2507.20275](../papers/2507.20275.md) (2025) [2] Vibrational Modes in Strongly Deformed Nuclei
 - [2507.14506](../papers/2507.14506.md) (2025) [2] Shell model description of the $N=82$ isotonic chain with a new effective interaction
 - [2507.00758](../papers/2507.00758.md) (2025) [2] Collectivity of rotational motion in $^{220}$Rn and $^{226}$Ra
 - [2506.15974](../papers/2506.15974.md) (2025) [2] Bound Deuteron-Antideuteron System (Deuteronium): Leading Radiative and Internal-Structure Corrections to Bound-State En...
@@ -103,14 +114,3 @@ Active directions include resolving the nature of resonances like the N*(1440) R
 - [2206.15184](../papers/2206.15184.md) (2022) [2] Effect of configuration mixing on quadrupole and octupole collective states of transitional nuclei
 - [2206.05715](../papers/2206.05715.md) (2022) [2] Open Bottom Mesons and Upsilon States in Hot Magnetized Strange Hadronic Matter
 - [2206.02753](../papers/2206.02753.md) (2022) [2] Relation to a property of the angular momentum zero space of states of four fermions in an angular momentum $j = 9/2$ sh...
-- [2204.04807](../papers/2204.04807.md) (2022) [2] Spurious poles in a finite volume
-- [2203.01972](../papers/2203.01972.md) (2022) [2] Analyzing rotational bands in odd-mass nuclei using Effective Field Theory and Bayesian methods
-- [2202.07938](../papers/2202.07938.md) (2022) [2] Magnetic field induced hair structure in charmonium gluon-dissociation
-- [2202.03871](../papers/2202.03871.md) (2022) [2] Bubble nuclei with shape coexistence in even-even isotopes of Hf to Hg
-- [2201.05398](../papers/2201.05398.md) (2022) [2] Chiral phase transition of a dense, magnetized and rotating quark matter
-- [2112.09454](../papers/2112.09454.md) (2021) [2] Zr Isotopes as a region of intertwined quantum phase transitions
-- [2111.09598](../papers/2111.09598.md) (2021) [2] Search for the $α$ + core structure in the ground state bands of $22 \leq Z \leq 42$ even-even nuclei
-- [2111.01147](../papers/2111.01147.md) (2021) [2] $\bar{b}\bar{c}\,q_1q_2$four-quark states from Lattice QCD
-- [2110.07747](../papers/2110.07747.md) (2021) [2] Demonstration of the Rodeo Algorithm on a Quantum Computer
-- [2110.01784](../papers/2110.01784.md) (2021) [2] Systematic study of hadronic excitation energy using Schottky anomaly
-- [2110.00204](../papers/2110.00204.md) (2021) [2] Effects of Many-body Interactions in Hypernuclei with Korea-IBS-Daegu-SKKU Functionals

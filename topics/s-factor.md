@@ -12,8 +12,13 @@ The main theoretical approaches include Halo Effective Field Theory (EFT) and ab
 
 Open questions and active directions include improving the precision of the zero-energy S-factor and its energy dependence, particularly for the 7Be(p,gamma)8B reaction which determines the 8B neutrino flux. Recent papers emphasize Bayesian methods to infer multi-dimensional parameter posteriors from capture data, as demonstrated for 3He+4He capture. The role of core excitation in Halo EFT and the need to reconcile results from different theoretical frameworks, such as the 1% agreement between NLO Halo EFT and other models, remain active areas of investigation.
 
-**Papers:** 200 (showing first 100 of 200)
+**Papers:** 205 (showing first 100 of 205)
 
+- [2609.04480](../papers/2609.04480.md) (2026) [2] Astrophysical $S$-factors in primordial nucleosynthesis
+- [2608.24318](../papers/2608.24318.md) (2026) [2] Self-Consistent Determination of the Transition Temperature Between the $^{14}\mathrm{C}(n,γ)^{15}\mathrm{C}$ and $^{14}...
+- [2607.11195](../papers/2607.11195.md) (2026) [2] Comparative folding-model study of low-energy elastic scattering and fusion of the $^{12}$C+$^{12}$C and $^{16}$O+$^{16}...
+- [2607.04836](../papers/2607.04836.md) (2026) [2] $S$ matrices of elastic $n$-$^{16}$O scattering at low energies in cluster effective field theory
+- [2607.00487](../papers/2607.00487.md) (2026) [1] Astrophysical S-factor Calculation for p-p Fusion Reaction
 - [2605.19927](../papers/2605.19927.md) (2026) [1] A new analysis of the "hep" S-factor and the "hen" cross section
 - [2603.28383](../papers/2603.28383.md) (2026) [2] Study of radiative proton capture by the 7Be nucleus with the use of ab initio approaches
 - [2603.25465](../papers/2603.25465.md) (2026) [2] Bayesian analysis of proton-proton fusion in chiral effective field theory
@@ -109,8 +114,3 @@ Open questions and active directions include improving the precision of the zero
 - [1612.08959](../papers/1612.08959.md) (2016) [2] Radiative 3He-alpha reaction in Halo Effective Field Theory
 - [1612.05401](../papers/1612.05401.md) (2016) [2] Determination of S-factors with the LIT method
 - [1610.09122](../papers/1610.09122.md) (2016) [1] Calculation of the astrophysical S-factor S_12 with the Lorentz integral transform
-- [1610.03269](../papers/1610.03269.md) (2016) [2] Separate chemical freeze-outs of strange and non-strange hadrons and problem of residual chemical non-equilibrium of str...
-- [1606.08637](../papers/1606.08637.md) (2016) [2] The fusion dynamics for a positive Q-value system: $^{27}$Al+$^{45}$Sc using SEDF and role of spin-orbit interaction pot...
-- [1603.04946](../papers/1603.04946.md) (2016) [2] Mean-field study of $^{12}$C+$^{12}$C fusion
-- [1603.01593](../papers/1603.01593.md) (2016) [2] Uncertainty quantification for proton-proton fusion in chiral effective field theory
-- [1601.06660](../papers/1601.06660.md) (2016) [2] Gamow shell model description of radiative capture reactions $^6$Li$(p,γ)$$^7$Be and $^6$Li$(n,γ)$$^7$Li

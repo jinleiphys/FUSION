@@ -12,8 +12,18 @@ The main theoretical approaches focus on calculating the nuclear matrix elements
 
 Open questions center on the accurate determination of nuclear matrix elements and the proper treatment of short-range correlations. The contributions from chiral two-body currents are significant and must be included in all calculations, while momentum dependent induced nucleon currents such as weak-magnetism reduce light neutrino matrix elements by about 30 percent. A master formula from effective field theory now provides an end-to-end framework connecting the lepton-number-violating scale to the nuclear scale, but the finite part of the short-range coupling remains to be determined, either by matching to lattice QCD or by relating it via chiral symmetry to isospin-breaking observables.
 
-**Papers:** 435 (showing first 100 of 435)
+**Papers:** 447 (showing first 100 of 447)
 
+- [2612.04528](../papers/2612.04528.md) (2026) [1] Neutrinoless double beta decay: an Effective Field Theory perspective
+- [2610.32947](../papers/2610.32947.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at n...
+- [2609.05640](../papers/2609.05640.md) (2026) [2] Measurement of the $^{99}$Tc $β$ spectrum with Silicon Drift Detectors
+- [2608.22369](../papers/2608.22369.md) (2026) [2] Long-range scalar interactions in the effective field theory approach to $0νββ$
+- [2607.24684](../papers/2607.24684.md) (2026) [2] Two-neutrino double-weak decays of $^{126}$Xe and $^{134}$Xe from different many-body methods
+- [2606.31107](../papers/2606.31107.md) (2026) [1] Direct Calculation of the Two-Neutrino Double-Beta Decay Rate Including the Full Lepton-Energy Dependence
+- [2606.28224](../papers/2606.28224.md) (2026) [1] Efficient calculation of two-neutrino double-beta-decay nuclear matrix elements
+- [2606.25486](../papers/2606.25486.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at l...
+- [2606.26097](../papers/2606.26097.md) (2026) [2] Positron-Emitting and Electron-Capturing Double-Beta Processes in the Standard Model and Beyond
+- [2606.17132](../papers/2606.17132.md) (2026) [2] Are neutrinos Majorana? Fixed-target and high-energy astrophysical searches decide
 - [2606.09288](../papers/2606.09288.md) (2026) [1] Global Ab initio Neutrino Mass Limits from Neutrinoless Double-Beta Decay
 - [2605.21657](../papers/2605.21657.md) (2026) [1] Uncertainty Quantification of the $^{76}$Ge Neutrinoless Double-Beta Decay Nuclear Matrix Element
 - [2605.14813](../papers/2605.14813.md) (2026) [2] Skyrme SV density-functional analysis of the $2νββ$ decay in $^{76}$Ge
@@ -47,6 +57,7 @@ Open questions center on the accurate determination of nuclear matrix elements a
 - [2411.09634](../papers/2411.09634.md) (2024) [2] The lowest-radiation environments in the Solar System: new opportunities for underground rare-event searches
 - [2411.05405](../papers/2411.05405.md) (2024) [1] Radiative and exchange corrections for two-neutrino double-beta decay
 - [2411.04895](../papers/2411.04895.md) (2024) [2] Effective field theories for collective excitations of atomic nuclei
+- [2410.12180](../papers/2410.12180.md) (2024) [2] Testable leptogenesis and $0νββ$ decay in extended seesaw model
 - [2410.11517](../papers/2410.11517.md) (2024) [2] Constraints on neutrino-Majoron couplings using SN1987A data
 - [2408.02169](../papers/2408.02169.md) (2024) [1] Correlation of neutrinoless double-beta decay nuclear matrix elements with nucleon-nucleon phase shifts
 - [2408.01488](../papers/2408.01488.md) (2024) [1] Restricting Sterile Neutrinos by Neutrinoless Double Beta Decay
@@ -103,14 +114,3 @@ Open questions center on the accurate determination of nuclear matrix elements a
 - [2111.14133](../papers/2111.14133.md) (2021) [2] A Pfaffian formulation for matrix elements of three-body operators in multiple quasi-particle configurations
 - [2111.11360](../papers/2111.11360.md) (2021) [2] Partial muon capture rates in $A=3$ and $A=6$ nuclei with chiral effective field theory
 - [2111.05078](../papers/2111.05078.md) (2021) [2] High-precision $Q$-value measurement and nuclear matrix elements for the double-$β$ decay of $^{98}$Mo
-- [2111.01053](../papers/2111.01053.md) (2021) [1] Complementarity between neutrinoless double beta decay and collider searches for heavy neutrinos in composite-fermion mo...
-- [2110.10642](../papers/2110.10642.md) (2021) [2] Study of one-proton transfer reaction for the $^{18}$O + $^{48}$Ti system at 275 MeV
-- [2110.09141](../papers/2110.09141.md) (2021) [1] Long-range neutrinoless double beta decay mechanisms
-- [2108.11805](../papers/2108.11805.md) (2021) [1] Neutrinoless double-beta decay from an effective field theory for heavy nuclei
-- [2108.09364](../papers/2108.09364.md) (2021) [1] The Physics of Neutrinoless Double Beta Decay: A Primer
-- [2107.13354](../papers/2107.13354.md) (2021) [1] Impact of the leading-order short-range nuclear matrix element on the neutrinoless double-beta decay of medium-mass and ...
-- [2107.08747](../papers/2107.08747.md) (2021) [1] Two-neutrino double-beta decay matrix elements based on relativistic nuclear energy density functional
-- [2107.09104](../papers/2107.09104.md) (2021) [1] Testing the Inverted Neutrino Mass Ordering with Neutrinoless Double-Beta Decay
-- [2105.05415](../papers/2105.05415.md) (2021) [1] Ab initio calculation of the contact operator contribution in the standard mechanism for neutrinoless double beta decay
-- [2104.06049](../papers/2104.06049.md) (2021) [2] Spin-triplet proton-neutron pair in spin-dipole excitations
-- [2104.02327](../papers/2104.02327.md) (2021) [2] Nuclear matrix elements for Majoron emitting double-$β$ decay

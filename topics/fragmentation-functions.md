@@ -14,8 +14,30 @@ The dominant theoretical framework treats medium modification as induced parton 
 
 Active directions include extending calculations beyond the helicity amplitude approximation, which reduces the effective energy loss by a factor of 5/6. The breakdown of collinear factorization at low transverse momenta due to high parton densities is explored through gluon recombination and the Color Glass Condensate formalism. The TMD Handbook highlights the importance of transverse-momentum-dependent fragmentation functions for understanding hadron structure. Simultaneous description of heavy and light flavor hadron suppression across RHIC and LHC energies remains a key challenge, requiring consistent coupling of jet transport parameters with realistic bulk matter evolution.
 
-**Papers:** 333 (showing first 100 of 333)
+**Papers:** 355 (showing first 100 of 355)
 
+- [2612.07954](../papers/2612.07954.md) (2026) [2] Transverse momentum dependent distributions: phenomenology
+- [2611.41886](../papers/2611.41886.md) (2026) [2] How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?
+- [2611.23577](../papers/2611.23577.md) (2026) [2] Perspective on Proton Transversity Distribution Functions
+- [2611.21601](../papers/2611.21601.md) (2026) [2] Open Heavy Flavor in Nuclear Collisions: From Lattice QCD to Observables
+- [2611.11568](../papers/2611.11568.md) (2026) [2] Spin entanglement in $pp$ and $pA$ collisions: high-energy TMD effects and fragmentation probes
+- [2611.10259](../papers/2611.10259.md) (2026) [2] Evidence for quark+quark pairing in proton formation
+- [2610.39959](../papers/2610.39959.md) (2026) [2] $P$-wave quarkonia in jets at the LHC
+- [2610.38666](../papers/2610.38666.md) (2026) [2] Collinear Factorization and Evolution
+- [2610.25607](../papers/2610.25607.md) (2026) [1] Parton Fragmentation Functions
+- [2610.27396](../papers/2610.27396.md) (2026) [2] The $b\bar{b}c\bar{c}$ Fully Heavy Tetraquark at the LHC and the FCC: Multimodal Fragmentation and Observability
+- [2610.20448](../papers/2610.20448.md) (2026) [1] Evolution of multihadron fragmentation functions with nonperturbative behavior
+- [2609.37370](../papers/2609.37370.md) (2026) [2] CGC Fit to HERA DIS and Forward Hadron Production in p+p Collisions
+- [2609.32800](../papers/2609.32800.md) (2026) [2] Quantum tomography at the Electron-Ion Collider
+- [2609.24783](../papers/2609.24783.md) (2026) [2] Comparative Study of Color Glass Condensate and Collinear Frameworks for Large-Transverse-Momentum Semi-Inclusive Deep I...
+- [2609.17974](../papers/2609.17974.md) (2026) [1] Internal structure of exotic hadron candidate $f_0$(980) by using fragmentation functions
+- [2609.16114](../papers/2609.16114.md) (2026) [2] Generalized Detectors at Colliders
+- [2609.11604](../papers/2609.11604.md) (2026) [2] Collinear fragmentation of pseudoscalar quarkonia from NLO NRQCD
+- [2609.04049](../papers/2609.04049.md) (2026) [1] TQ4Q2.0 Fragmentation Functions for Fully Heavy Tetraquark Production
+- [2607.07664](../papers/2607.07664.md) (2026) [2] Single inclusive hadron and jet production in lepton-hadron scattering
+- [2607.06821](../papers/2607.06821.md) (2026) [2] Collins effect in pion-in-jet production in polarized $pp$ and $ep$ collisions
+- [2607.02438](../papers/2607.02438.md) (2026) [2] Event-axis TMD measurements in $e^+e^-$ and SIDIS
+- [2606.23971](../papers/2606.23971.md) (2026) [2] Mapping jet substructure in heavy-ion collisions with track functions
 - [2605.15280](../papers/2605.15280.md) (2026) [2] Sivers Tomography from Charge and Angle Only
 - [2605.05314](../papers/2605.05314.md) (2026) [1] First next-to-next-to-leading-order extraction of fragmentation functions for Lambda hyperons
 - [2605.01539](../papers/2605.01539.md) (2026) [2] Multimodal Fragmentation of All-Heavy Pentaquarks: Uncertainty-Aware Predictions for Hadron Colliders
@@ -94,25 +116,3 @@ Active directions include extending calculations beyond the helicity amplitude a
 - [2305.11995](../papers/2305.11995.md) (2023) [1] Number density interpretation of dihadron fragmentation functions
 - [2304.13648](../papers/2304.13648.md) (2023) [1] Determination of meson fragmentation functions in the Field-Feynman model
 - [2304.03302](../papers/2304.03302.md) (2023) [2] TMD Handbook
-- [2303.14660](../papers/2303.14660.md) (2023) [2] Heavy-Flavour Jets in High-Energy Nuclear Collisions
-- [2303.12485](../papers/2303.12485.md) (2023) [2] Flavor hierarchy of parton energy loss in quark-gluon plasma from a Bayesian analysis
-- [2303.04314](../papers/2303.04314.md) (2023) [2] Analogies between hadron-in-jet and dihadron fragmentation
-- [2303.04921](../papers/2303.04921.md) (2023) [2] The resolution to the problem of consistent large transverse momentum in TMDs
-- [2212.05944](../papers/2212.05944.md) (2022) [2] Comparing the MARTINI and CUJET models for jet-quenching: Medium modification of jets and jet substructure
-- [2211.08341](../papers/2211.08341.md) (2022) [2] Transverse momentum dependent distribution functions in the threshold limit
-- [2210.10061](../papers/2210.10061.md) (2022) [2] Collinear Parton Dynamics Beyond DGLAP
-- [2210.09311](../papers/2210.09311.md) (2022) [2] Beautiful and Charming Energy Correlators
-- [2209.15336](../papers/2209.15336.md) (2022) [2] Hadron productions and jet substructures associated with $Z^0/γ$ in Pb+Pb collisions at the LHC
-- [2209.14872](../papers/2209.14872.md) (2022) [2] Precision QCD, Hadronic Structure & Forward QCD, Heavy Ions: Report of Energy Frontier Topical Groups 5, 6, 7 submitted ...
-- [2209.05689](../papers/2209.05689.md) (2022) [2] Hadronization effects on transverse momentum dependent jet fragmentation function in small systems
-- [2207.03606](../papers/2207.03606.md) (2022) [2] One-Loop Corrections to Dihadron Production in DIS at Small $x$
-- [2206.07598](../papers/2206.07598.md) (2022) [2] Unpolarized Transverse Momentum Distributions from a global fit of Drell-Yan and Semi-Inclusive Deep-Inelastic Scatterin...
-- [2205.05750](../papers/2205.05750.md) (2022) [2] Combining nonperturbative transverse momentum dependence with TMD evolution
-- [2204.00634](../papers/2204.00634.md) (2022) [2] Searching for QGP droplets with high-$p_T$ hadrons and heavy flavor
-- [2203.10742](../papers/2203.10742.md) (2022) [2] Particle production at large $p_T$ in Xe+Xe collisions with jet quenching using the higher twist approach
-- [2202.03372](../papers/2202.03372.md) (2022) [2] Polarized Antimatter in the Proton from Global QCD Analysis
-- [2202.00338](../papers/2202.00338.md) (2022) [2] Transverse Polarization of Hyperons Produced in Semi-Inclusive Deep Inelastic Scattering
-- [2201.05397](../papers/2201.05397.md) (2022) [2] TMDs for spin-1 hadrons
-- [2201.04875](../papers/2201.04875.md) (2022) [2] Gluon transversity and TMDs for spin-1 hadrons
-- [2201.04582](../papers/2201.04582.md) (2022) [2] Spin Asymmetries in Electron-jet Production at the EIC
-- [2201.02796](../papers/2201.02796.md) (2022) [1] Extracting the jet transport coefficient from hadron suppressions by confronting current NLO parton fragmentation functi...

@@ -12,8 +12,9 @@ The field employs several complementary theoretical and computational approaches
 
 Open questions center on the treatment of nuclear and plasma uncertainties. Recent work highlights the role of nuclear isomers, or "astromers," which can behave as separate species below a thermalization temperature, altering reaction flow. Dynamical screening in plasmas is shown to introduce a thermal width for resonances, potentially having a huge impact on rates like alpha-alpha scattering. Propagating uncertainties from statistical model inputs, such as neutron capture rates on neutron-rich nuclei, remains a key challenge for interpreting r-process nucleosynthesis from events like GW170817.
 
-**Papers:** 63
+**Papers:** 64
 
+- [2609.04480](../papers/2609.04480.md) (2026) [2] Astrophysical $S$-factors in primordial nucleosynthesis
 - [2511.10536](../papers/2511.10536.md) (2025) [1] Non-Resonant Alpha-Induced Neutron-Emission: A Multi- Method Comparison Of Nuclear Reaction Rates
 - [2511.06657](../papers/2511.06657.md) (2025) [2] The Non-thermal Energy Window for Laser-Driven Nuclear Reactions
 - [2511.01859](../papers/2511.01859.md) (2025) [2] Uncertainties in the production of iron-group nuclides in core-collapse supernovae from Monte Carlo variations of reacti...

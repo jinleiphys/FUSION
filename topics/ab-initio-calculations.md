@@ -10,14 +10,35 @@ The main methodological threads include quantum Monte Carlo methods, which are r
 
 Active directions include the quantification of theoretical uncertainties, addressed through emulators like eigenvector continuation for error analysis. The interplay between ab initio calculations and neutron star physics is a vibrant frontier, where QCD input is shown to complement astrophysical observations in constraining the equation of state. Open questions remain about the existence of quark matter in neutron star cores, the role of three-nucleon forces in nuclear binding, and the need for consistent interactions and currents to determine low-energy constants, as seen in the work on three-nucleon low-energy constants from triton beta decay.
 
-**Papers:** 311 (showing first 100 of 311)
+**Papers:** 333 (showing first 100 of 333)
 
+- [2612.03502](../papers/2612.03502.md) (2026) [2] \textit{Ab Initio} Systematics of Nuclear Radiative Corrections to Superallowed Beta Decays: Implications for $V_{ud}$
+- [2611.40516](../papers/2611.40516.md) (2026) [2] Shell Evolution and Cross-Shell Correlations near $^{78}$Ni Revealed by the Spin and Electromagnetic Moments of $^{81}$Z...
+- [2611.36549](../papers/2611.36549.md) (2026) [2] Emergent Wigner SU(4) Symmetry and Electroweak Responses of Light Nuclei
+- [2611.27402](../papers/2611.27402.md) (2026) [2] Quantum computing for gearing down complex many-fermion problems
+- [2611.20742](../papers/2611.20742.md) (2026) [2] Reduced Density Matrices from Renormalization-Group Flows
+- [2611.18830](../papers/2611.18830.md) (2026) [2] Determination of $V_{ud}$ from superallowed $β$ decays using effective field theory
+- [2611.18843](../papers/2611.18843.md) (2026) [1] Ab initio calculations of ${\barδ_\text{NS}}$ and extraction of ${V_{ud}}$ using effective field theory
+- [2610.38424](../papers/2610.38424.md) (2026) [2] Disentangling the neutron skin of $^{48}$Ca from nuclear radius effects through $^{48}$Ca+$^{48}$Ca and $^{48}$Ti+$^{48}...
+- [2610.38828](../papers/2610.38828.md) (2026) [1] Ab Initio Calculations of $^6$He + $p$ Reactions
+- [2610.34423](../papers/2610.34423.md) (2026) [2] Constraining Nuclear Matter from Finite Nuclei: the Ab Initio Perspective
+- [2609.29034](../papers/2609.29034.md) (2026) [2] Constraining Energy Density Functionals via Bayesian Analysis of Nuclear Densities
+- [2609.23754](../papers/2609.23754.md) (2026) [2] Electromagnetic transition strength in $^{53}$Ca: the lifetime of the $5/2^{-}$ state
+- [2608.23700](../papers/2608.23700.md) (2026) [2] Deformed self-consistent Green's function method for atomic nuclei at second and third order in the algebraic diagrammat...
+- [2607.25464](../papers/2607.25464.md) (2026) [2] Ab initio lattice calculation of nuclear magnetic dipole moments with systematic error quantifications
+- [2607.11733](../papers/2607.11733.md) (2026) [1] Ab initio calculations of two-neutrino and neutrinoless double-$\boldsymbolβ$ decay of $^{48}$Ca and related Gamow-Telle...
+- [2607.09369](../papers/2607.09369.md) (2026) [2] Bayesian inference of the dense matter equation of state built upon extended Skyrme interactions: A generalization
+- [2607.08941](../papers/2607.08941.md) (2026) [1] Ab initio calculations of $^{229}$Th band-to-band internal conversion rate in $^{229}$ThO$_2$
+- [2607.05086](../papers/2607.05086.md) (2026) [1] High-precision ab initio calculations of nuclear binding energies: Tin isotopes from dripline to dripline
+- [2606.25019](../papers/2606.25019.md) (2026) [1] Ab initio calculations of parity-violating electron scattering off $^{48}$Ca and $^{208}$Pb
+- [2606.21032](../papers/2606.21032.md) (2026) [2] Ab Initio Nuclear Theory for Heavy Nuclei and Its Application to Dark Matter-Nucleus Scattering
 - [2606.12998](../papers/2606.12998.md) (2026) [2] Efficient emulation of nuclear ground states with neural-network variational Monte Carlo and eigenvector continuation
 - [2606.13073](../papers/2606.13073.md) (2026) [2] The leading nuclear-structure electrostatic correction in arbitrary $β$ decays
 - [2605.13985](../papers/2605.13985.md) (2026) [2] Taming nuclear size and shape effects in superallowed beta-decay
 - [2604.22727](../papers/2604.22727.md) (2026) [2] Ab initio short-range nuclear matrix elements for neutrinoless double-beta decay
 - [2604.20681](../papers/2604.20681.md) (2026) [2] Cutoff-independent predictions from nuclear lattice effective field theory
 - [2604.08253](../papers/2604.08253.md) (2026) [2] High-precision ab initio nuclear theory: Learning to overcome model-space limitations
+- [2603.26905](../papers/2603.26905.md) (2026) [2] Linking Electromagnetic Moments to Nuclear Interactions with a Global Physics-Driven Machine-Learning Emulator
 - [2603.24399](../papers/2603.24399.md) (2026) [2] Qcombo: A Python Package for Automated Commutator Calculations of Quantum Many-Body Operators
 - [2603.22699](../papers/2603.22699.md) (2026) [1] \textit{Ab initio} calculations of first-forbidden $β$ transitions in the reactor antineutrino anomaly
 - [2602.08265](../papers/2602.08265.md) (2026) [2] Stochastic many-body perturbation theory for high-order calculations
@@ -26,21 +47,21 @@ Active directions include the quantification of theoretical uncertainties, addre
 - [2601.20942](../papers/2601.20942.md) (2026) [2] Chiral interactions and superfluidity in the calcium isotopic chain
 - [2601.14604](../papers/2601.14604.md) (2026) [2] \textit{Ab initio} study of spectroscopic factors in $^{48}$K and neighboring $N=28$ isotones
 - [2601.09614](../papers/2601.09614.md) (2026) [2] Ab initio charge form factors and radii of light isoscalar nuclei: Role of the two-body charge density
+- [2601.08199](../papers/2601.08199.md) (2026) [2] Chiral three-nucleon forces for the new local position-space two-nucleon potential in $\textit{ab initio}$ many-body cal...
 - [2601.06541](../papers/2601.06541.md) (2026) [2] Ab initio description of $\bar{p}+\rm{^3H}$ and $\bar{p}+\rm{^3He}$ systems in optical models
 - [2512.21900](../papers/2512.21900.md) (2025) [2] Nucleon momentum distributions of complex nuclei from inclusive electron scattering
+- [2512.20454](../papers/2512.20454.md) (2025) [2] Exploring quark mass dependent three-nucleon forces in medium-mass nuclei
 - [2512.18650](../papers/2512.18650.md) (2025) [1] Neural Network Construction of the Equation of State from Relativistic ab initio Calculations
 - [2512.16773](../papers/2512.16773.md) (2025) [2] Comparing invariant-mass spectroscopy of 8B with ab initio predictions
 - [2512.15097](../papers/2512.15097.md) (2025) [2] Double-magicity of proton drip-line nucleus $^{22}$Si with \textit{ab initio} calculation
 - [2512.15598](../papers/2512.15598.md) (2025) [2] Triplet of kindred prompt-2p emitters in mass-8 proton-rich nuclei
 - [2511.15836](../papers/2511.15836.md) (2025) [1] Ab initio calculations of monopole sum rules: From finite nuclei to infinite nuclear matter
-- [2511.00313](../papers/2511.00313.md) (2025) [2] Challenges for first-principles nuclear structure: $^{11}$Li and $^{29}$F
 - [2509.26148](../papers/2509.26148.md) (2025) [1] Multi-strangeness matter from ab initio calculations
 - [2509.06812](../papers/2509.06812.md) (2025) [1] Ab initio calculations of beta-decay half-lives for $N=50$ neutron-rich nuclei
 - [2508.09252](../papers/2508.09252.md) (2025) [2] $\textit{Ab initio}$ Exact Calculation of Strongly-Correlated Nucleonic Matter
 - [2507.20665](../papers/2507.20665.md) (2025) [1] Impact of ground-state correlations on the multipole response of nuclei: Ab initio calculations of moment operators
 - [2507.13585](../papers/2507.13585.md) (2025) [2] Exploring core excitation in halo nuclei using halo effective field theory: an application to the bound states of $^{11}...
 - [2507.09079](../papers/2507.09079.md) (2025) [2] Bayesian approach for many-body uncertainties in nuclear structure: Many-body perturbation theory for finite nuclei
-- [2507.01493](../papers/2507.01493.md) (2025) [2] Probing the tetrahedral $α$ clusters in relativistic $^{16}$O + $^{16}$O collisions
 - [2507.00587](../papers/2507.00587.md) (2025) [2] Optimized binning for response function reconstruction via Chebyshev expansions
 - [2506.23228](../papers/2506.23228.md) (2025) [2] Direct proton transfer on $^{46}$Ar supports the presence of a charge density bubble linked to a novel nuclear structure...
 - [2506.12874](../papers/2506.12874.md) (2025) [2] Sign-Problem-Free Nuclear Quantum Monte Carlo Simulation
@@ -91,24 +112,3 @@ Active directions include the quantification of theoretical uncertainties, addre
 - [2401.07976](../papers/2401.07976.md) (2024) [2] High-precision mass measurements of neutron deficient silver isotopes probe the robustness of the $N$ = 50 shell closure
 - [2312.13836](../papers/2312.13836.md) (2023) [2] Effect of the equation of state for dilute neutron matter on the composition of the inner crust of neutron stars
 - [2311.01110](../papers/2311.01110.md) (2023) [2] Electromagnetic moments of the antimony isotopes $^{112-133}$Sb
-- [2310.19547](../papers/2310.19547.md) (2023) [1] Expansion of one-, two- and three-body matrix elements on a generic spherical basis for nuclear ab initio calculations
-- [2310.10775](../papers/2310.10775.md) (2023) [2] Electric dipole polarizability of low-lying excited states in atomic nuclei
-- [2309.08810](../papers/2309.08810.md) (2023) [2] Global trends of the electric dipole polarizability from shell-model calculations
-- [2308.16783](../papers/2308.16783.md) (2023) [2] Neutron Star vs Quark Star in the Multimessenger Era
-- [2308.15351](../papers/2308.15351.md) (2023) [2] Bayesian Survey of the Dense Matter Equation of State built upon Skyrme effective interactions
-- [2308.14559](../papers/2308.14559.md) (2023) [2] Renormalization of many-body effective field theory
-- [2307.15156](../papers/2307.15156.md) (2023) [1] Ab initio calculations of neutrinoless $ββ$ decay refine neutrino mass limits
-- [2307.06416](../papers/2307.06416.md) (2023) [2] What is ab initio?
-- [2306.12597](../papers/2306.12597.md) (2023) [2] Nuclear structure and elastic scattering observables obtained consistently with different NN interactions
-- [2305.16058](../papers/2305.16058.md) (2023) [2] Equation of state of nuclear matter and neutron stars: Quark mean-field model versus relativistic mean-field model
-- [2304.13333](../papers/2304.13333.md) (2023) [2] Neutron-proton effective mass splitting in neutron-rich matter
-- [2304.03800](../papers/2304.03800.md) (2023) [2] Towards $\it{ab}$-$\it{initio}$ nuclear theory calculations of $δ_\mathrm{C}$
-- [2303.11022](../papers/2303.11022.md) (2023) [1] Investigation of isospin-symmetry-breaking in mirror energy difference and nuclear mass with ab initio calculations
-- [2302.07962](../papers/2302.07962.md) (2023) [2] \texttt{NuHamil}: A numerical code to generate nuclear two- and three-body matrix elements from chiral effective field t...
-- [2211.16262](../papers/2211.16262.md) (2022) [1] Normal ordering of three-nucleon interactions for ab initio calculations of heavy nuclei
-- [2211.07986](../papers/2211.07986.md) (2022) [2] Perturbed nuclear matter studied within Density Functional Theory with a finite number of particles
-- [2211.00395](../papers/2211.00395.md) (2022) [2] Efficient few-body calculations in finite volume
-- [2210.17488](../papers/2210.17488.md) (2022) [2] Wavefunction matching for solving quantum many-body problems
-- [2210.08438](../papers/2210.08438.md) (2022) [2] ARIEL experiments and theory
-- [2210.04632](../papers/2210.04632.md) (2022) [2] Uncertainty quantification in electromagnetic observables of nuclei
-- [2209.13170](../papers/2209.13170.md) (2022) [2] Local position-space two-nucleon potentials from leading to fourth order of chiral effective field theory

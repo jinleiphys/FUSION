@@ -12,8 +12,48 @@ The main approaches to constraining the symmetry energy combine terrestrial expe
 
 Open questions and active directions include the precise determination of the symmetry energy at both sub- and supranuclear densities, as the density ladder from terrestrial experiments to astronomical observations is refined. The recent PREX-II and 48Ca results show some tension with other constraints, motivating further work. Additionally, the behavior of hot, dense matter with light clusters, as studied in "Composition and thermodynamics of nuclear matter with light clusters", and the role of thermal properties in supernovae and neutron star mergers remain less well constrained, representing a frontier for future research.
 
-**Papers:** 1367 (showing first 100 of 1367)
+**Papers:** 1408 (showing first 100 of 1408)
 
+- [2611.35154](../papers/2611.35154.md) (2026) [2] Delayed collapse of massive proto-neutron stars to a black hole as a signature of non-nucleonic degrees of freedom
+- [2611.31819](../papers/2611.31819.md) (2026) [2] Elastic polar oscillations and nuclear parameters
+- [2611.25666](../papers/2611.25666.md) (2026) [1] Impact of Effective Nucleon Mass and Symmetry Energy on Nuclear Pasta Phases and the Unified Equation of State of Neutro...
+- [2611.25913](../papers/2611.25913.md) (2026) [1] Nucleon Short-Range Correlations and Supersoft Nuclear Symmetry Energy: Compatibility with Massive Neutron Stars and GW1...
+- [2611.23355](../papers/2611.23355.md) (2026) [1] Isospin effects and symmetry energy in nuclear reactions
+- [2611.16622](../papers/2611.16622.md) (2026) [2] Revisiting the Isospin Quartic Term of the Nucleonic Matter Equation of State in the Walecka Model
+- [2611.05153](../papers/2611.05153.md) (2026) [2] Information content of the Gamow Teller Resonance: Bayesian inference with self-consistent Skyrme models
+- [2611.01722](../papers/2611.01722.md) (2026) [1] Higher-Order Symmetry Energy Effects on the Properties of Neutron Stars
+- [2611.01726](../papers/2611.01726.md) (2026) [1] Symmetry energy effect on hot nuclear matter and proto-neutron stars
+- [2611.00143](../papers/2611.00143.md) (2026) [2] Global and crustal properties of neutron stars
+- [2610.37360](../papers/2610.37360.md) (2026) [2] Impact of Neutrino Trapping on the Equation of State and Structure of Hybrid Stars with 2SC Quark Matter
+- [2610.37394](../papers/2610.37394.md) (2026) [2] Probing the inner disk edge of rotating neutron stars with dipole excitations in finite nuclei
+- [2610.36299](../papers/2610.36299.md) (2026) [2] Covariant density functional from relativistic Brueckner theory with Chebyshev-expanded couplings
+- [2610.34423](../papers/2610.34423.md) (2026) [2] Constraining Nuclear Matter from Finite Nuclei: the Ab Initio Perspective
+- [2610.33879](../papers/2610.33879.md) (2026) [2] Finite-temperature ab-initio-Informed Nuclear Equation-of-State Tables (FINEST): Nuclear matter uncertainties in core-co...
+- [2610.29243](../papers/2610.29243.md) (2026) [2] Hybrid Stars with a Crossover Equation of State
+- [2610.23211](../papers/2610.23211.md) (2026) [2] Isovector Monopole Resonance
+- [2610.11630](../papers/2610.11630.md) (2026) [2] Physics-informed interpretable forms for dipole resonances and quantities relevant for astrophysics
+- [2610.10007](../papers/2610.10007.md) (2026) [1] Composition $g$-modes and $f$-modes of neutron stars with gravitationally coupled dark matter: degeneracy with the symme...
+- [2610.07849](../papers/2610.07849.md) (2026) [2] Influence of nuclear matter properties on heavy-ion sub-barrier fusion reactions
+- [2610.06934](../papers/2610.06934.md) (2026) [2] Radii and Scaling Relations of Dark-Matter-Admixed Neutron Stars
+- [2609.36733](../papers/2609.36733.md) (2026) [2] Short-range correlated pairs from nucleon density profiles as a new probe of the nuclear equation of state
+- [2609.30710](../papers/2609.30710.md) (2026) [2] A new type of skin thickness in high-spin isomers to constrain equation of state of spin-polarized nuclear matter
+- [2609.29830](../papers/2609.29830.md) (2026) [1] Sensitivity of quasifission dynamics to the nuclear symmetry energy in $^{48}$Ca+$^{249}$Cf
+- [2609.24940](../papers/2609.24940.md) (2026) [2] Ruling out nucleonic direct Urca cooling in low-mass neutron stars using nuclear data
+- [2609.25175](../papers/2609.25175.md) (2026) [2] Quarkyonic matter suppresses neutron-star $g$ modes and reverses their mass trend
+- [2609.19578](../papers/2609.19578.md) (2026) [2] Interpretable hybrid nuclear mass prediction based on term-by-term model discrepancies
+- [2609.15856](../papers/2609.15856.md) (2026) [2] Neutron Skin Effects on Particle Emission in Heavy-Ion Collisions: A Topic Review with Astrophysical and Nuclear Structu...
+- [2609.08628](../papers/2609.08628.md) (2026) [1] The Interplay of Symmetry Energy Uncertainties, Nonlinear $σ-δ$ Coupling, and Dark Matter in Neutron Star Macroscopic Pr...
+- [2609.06374](../papers/2609.06374.md) (2026) [2] Detectability of bulk viscosity effects on post-merger gravitational wave signals from binary neutron star mergers
+- [2609.03545](../papers/2609.03545.md) (2026) [2] Influence of configuration-interaction on isospin impurities and isospin symmetry breaking corrections to superallowed $...
+- [2608.13902](../papers/2608.13902.md) (2026) [1] Role of the $δ$ Meson in Softening the Symmetry Energy within the DDRHF Model
+- [2608.12632](../papers/2608.12632.md) (2026) [2] How Neutron Star Radii Encode the Dense-Matter Equation of State and Hadron-Quark Transition
+- [2608.09678](../papers/2608.09678.md) (2026) [2] A Gaussian Process framework for constraining the nuclear equation of state from microscopic calculations with correlate...
+- [2608.02463](../papers/2608.02463.md) (2026) [2] The $g$-mode frequencies in cold neutron stars and nuclear saturation parameters
+- [2607.24660](../papers/2607.24660.md) (2026) [2] Light clusters in warm magnetized stellar matter: equation of state and thermodynamic response
+- [2607.18621](../papers/2607.18621.md) (2026) [2] Charge-symmetry-breaking effects on displacement energies and charge radius differences in mirror nuclei
+- [2607.06736](../papers/2607.06736.md) (2026) [2] The Generalization Gap in Machine Learning EoS Inference from Core-Collapse Supernova Gravitational Waves
+- [2606.31162](../papers/2606.31162.md) (2026) [1] Symmetry energy of baryon- and neutron-rich nuclear matter
+- [2606.29588](../papers/2606.29588.md) (2026) [2] Nuclear equation-of-state at high density and multi-messenger astronomy: contribution of heavy-ion collisions
 - [2606.17169](../papers/2606.17169.md) (2026) [2] Heaven and Earth: Connecting Jefferson Lab to the Cosmos
 - [2606.13415](../papers/2606.13415.md) (2026) [2] Transport simulations with a constrained momentum-dependent Chiral Mean Field EoS at different iso-spin fractions
 - [2606.10090](../papers/2606.10090.md) (2026) [2] Thermodynamic versus Dynamical Description of the Neutron-Star Crust-Core Instability: Implications for Crustal Observab...
@@ -35,17 +75,17 @@ Open questions and active directions include the precise determination of the sy
 - [2603.06128](../papers/2603.06128.md) (2026) [2] Inverse-mapped density-dependent relativistic mean-field inference of the neutron-star equation of state with multi-mess...
 - [2603.03849](../papers/2603.03849.md) (2026) [2] Nuclear matter properties and neutron star structures from an extended linear sigma model
 - [2603.03044](../papers/2603.03044.md) (2026) [2] Effects of isovector spin-orbit interaction on the charge-weak form factor difference in $^{48}$Ca, $^{208}$Pb, $^{90}$Z...
+- [2603.01933](../papers/2603.01933.md) (2026) [2] Hadronic description of nuclear matter and neutron star properties
 - [2603.00865](../papers/2603.00865.md) (2026) [2] Angular momentum conservation and pion production in intermediate-energy heavy-ion collisions
 - [2602.22722](../papers/2602.22722.md) (2026) [2] CREX and PREX-II reconciled within energy-density functional theory
 - [2602.19039](../papers/2602.19039.md) (2026) [1] Constraining the nuclear symmetry energy from electric dipole polarizability and neutron skin in $^{208}\mathrm{Pb}$ wit...
 - [2602.19125](../papers/2602.19125.md) (2026) [2] Nuclear Pasta and Crustal Quasi-Periodic Oscillations in Neutron Star
-- [2602.18683](../papers/2602.18683.md) (2026) [2] Nucleon Size Independence of Hadronic Nucleus-Nucleus Cross Sections
 - [2602.14353](../papers/2602.14353.md) (2026) [2] Estimation of neutron star mass and radius of FRB 20240114A by identification of crustal oscillations
 - [2602.14359](../papers/2602.14359.md) (2026) [1] Effects of the symmetry energy slope on magnetized neutron stars
 - [2602.06696](../papers/2602.06696.md) (2026) [2] Bayesian Constraints on the Neutron Star Equation of State with a Smooth Hadron-Quark Crossover
 - [2602.04794](../papers/2602.04794.md) (2026) [1] A Hierarchical Bayesian Analysis of Neutron-Skin Thicknesses and Implications for the Symmetry-Energy Slope
 - [2602.03323](../papers/2602.03323.md) (2026) [2] Neutron skin thickness and its volume and surface contributions
-- [2601.18752](../papers/2601.18752.md) (2026) [1] Role of the symmetry energy on hybrid stars
+- [2601.18752](../papers/2601.18752.md) (2026) [2] Role of the symmetry energy on hybrid stars
 - [2601.16894](../papers/2601.16894.md) (2026) [2] Universal relation between dipole polarizability of finite nuclei and neutron-star compactness
 - [2601.07722](../papers/2601.07722.md) (2026) [2] Multi-Physics Bayesian Analysis of Neutron Star Crust Using Relativistic Mean-Field Model
 - [2601.07727](../papers/2601.07727.md) (2026) [2] Learning the relations between neutron star and nuclear matter properties with symbolic regression
@@ -74,43 +114,3 @@ Open questions and active directions include the precise determination of the sy
 - [2508.17432](../papers/2508.17432.md) (2025) [2] Probing in-medium effect via giant dipole resonance in the extended quantum molecular dynamics model
 - [2508.16120](../papers/2508.16120.md) (2025) [1] Role of symmetry energy at subnuclear densities in protoneutron star crusts
 - [2508.12960](../papers/2508.12960.md) (2025) [2] Radial oscillations of neutron stars within density-dependent relativistic-mean field model
-- [2508.11875](../papers/2508.11875.md) (2025) [2] Limitations in constraining neutron star radii and nuclear properties from inspiral gravitational wave detections
-- [2507.23684](../papers/2507.23684.md) (2025) [1] Simulating Binary Neutron Star Mergers with Finite-temperature Equations of State: The influences of the slope of the sy...
-- [2508.00102](../papers/2508.00102.md) (2025) [2] Exploring Shell Evolution and N = 40 Magicity in Light-Mass Nuclei with Relativistc Mean Field Approach
-- [2507.18384](../papers/2507.18384.md) (2025) [1] Neutron Star Core-Crust Transition and Crustal Moment of Inertia: Systematic Implications of Higher-Order Symmetry Energ...
-- [2507.13597](../papers/2507.13597.md) (2025) [2] Equation of state of spin-polarized nuclear matter in the relativistic Hartree-Fock method
-- [2507.10025](../papers/2507.10025.md) (2025) [1] Phase transition and nuclear symmetry energy from neutron star observations: Constraints in light of PSR J0614--3329
-- [2507.10049](../papers/2507.10049.md) (2025) [2] Composition of scalar mesons and their effects on nuclear matter properties in an extended linear sigma model
-- [2507.02448](../papers/2507.02448.md) (2025) [2] Extended momentum-dependent interaction for transport models and neutron stars
-- [2507.01093](../papers/2507.01093.md) (2025) [1] Effect of symmetry energy on properties of rapidly rotating neutron stars and universal relations
-- [2506.17571](../papers/2506.17571.md) (2025) [2] Exploring the neutron-star matter properties via the deformed nuclear reactions
-- [2506.15984](../papers/2506.15984.md) (2025) [2] Direct Inference of Nuclear Equation-of-State Parameters from Gravitational-Wave Observations
-- [2506.15738](../papers/2506.15738.md) (2025) [2] Simulation studies of the isovector reorientation effect of deuteron scattering on heavy target
-- [2506.08778](../papers/2506.08778.md) (2025) [1] Symmetry energy and neutron matter equation of state at $ρ_0/3$ from the electric dipole polarizability in $^{48}$Ca, $^...
-- [2506.00550](../papers/2506.00550.md) (2025) [2] Learning about neutron star composition from the slope of the mass-radius diagram
-- [2505.19229](../papers/2505.19229.md) (2025) [1] Electric dipole polarizability constraints on neutron skin and symmetry energy
-- [2505.18309](../papers/2505.18309.md) (2025) [2] Filling fractions for the formation of nuclear pasta in neutron stars: semiclassical vs liquid-drop predictions
-- [2505.12133](../papers/2505.12133.md) (2025) [1] Symmetry energy expansion and the peak value of the bulk viscosity
-- [2505.10247](../papers/2505.10247.md) (2025) [1] Correlations of $Q_β$-values with symmetry energy and effective mass studied within Skyrme energy--density functionals
-- [2505.03437](../papers/2505.03437.md) (2025) [2] Thermal properties of zero sound in asymmetric nuclear matter
-- [2505.02341](../papers/2505.02341.md) (2025) [2] Probing the neutron-skin thickness via the double-charge exchange reactions in pion-nucleus collisions
-- [2505.00539](../papers/2505.00539.md) (2025) [2] Unified QMF equation of state for neutron star matter: Static and dynamic properties
-- [2505.00911](../papers/2505.00911.md) (2025) [2] Bayesian inferences on covariant density functionals from multimessenger astrophysical data: The impacts of likelihood f...
-- [2504.18764](../papers/2504.18764.md) (2025) [1] Symmetry Energy Expansion with Strange Dense Matter
-- [2504.18259](../papers/2504.18259.md) (2025) [2] Equation of state and Fermi liquid properties of dense matter based on chiral effective field theory interactions
-- [2504.18701](../papers/2504.18701.md) (2025) [2] Asymmetric warm nuclear matter described by Gogny and Skyrme-version models
-- [2504.14533](../papers/2504.14533.md) (2025) [2] An effective finite-range Gogny-type interaction for the quantum molecular dynamics like model
-- [2504.07805](../papers/2504.07805.md) (2025) [1] Symmetry energy dependence of the bulk viscosity of nuclear matter
-- [2504.02945](../papers/2504.02945.md) (2025) [2] Is the central compact object in HESS J1731-347 a hybrid star with a quark core? An analysis with the constant speed of ...
-- [2504.01758](../papers/2504.01758.md) (2025) [2] Isospin asymmetry and neutron stars in V-QCD
-- [2503.17143](../papers/2503.17143.md) (2025) [2] Dipole Polarizability of Finite Nuclei as a Probe of Neutron Stars
-- [2503.09965](../papers/2503.09965.md) (2025) [1] Effects of symmetry energy on the properties of hadron-quark mixed phase in hybrid stars
-- [2503.07051](../papers/2503.07051.md) (2025) [2] Quartet correlations near the surface of $ N = Z $ nuclei
-- [2503.07405](../papers/2503.07405.md) (2025) [2] Role of the isovector spin-orbit potential in mitigating the CREX-PREX dilemma
-- [2503.01326](../papers/2503.01326.md) (2025) [2] Estimating nuclear equation of state parameters away from saturation density
-- [2502.19762](../papers/2502.19762.md) (2025) [1] Sensitivity of neutron drip lines and neutron star properties to the symmetry energy
-- [2502.05820](../papers/2502.05820.md) (2025) [2] Robust linear correlations related to neutron skin thickness
-- [2502.04264](../papers/2502.04264.md) (2025) [2] Fundamental Oscillation Modes in Neutron Stars with Hyperons and Delta Baryons
-- [2501.07188](../papers/2501.07188.md) (2025) [2] Effects of inner crusts on $g$-mode oscillations in neutron stars
-- [2412.19023](../papers/2412.19023.md) (2024) [2] Nuclear matter properties from chiral-scale effective theory including a dilatonic scalar meson
-- [2412.18569](../papers/2412.18569.md) (2024) [2] Non-radial oscillations of hadronic neutron stars, quark stars, and hybrid stars : Calculation of $f$, $p$, and $g$ mode...

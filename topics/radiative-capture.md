@@ -12,8 +12,14 @@ The main theoretical approaches include effective field theory (EFT) and ab init
 
 Active directions include the unification of ab initio structure and reaction methods, as seen in "Unified ab initio approaches to nuclear structure and reactions," which aims to describe bound and continuum states from QCD-derived Hamiltonians. The paper "Marrying ab initio calculations and Halo-EFT: the case of 7Li + n -> 8Li + gamma" exemplifies a hybrid approach, using variational Monte Carlo for asymptotic normalization coefficients to constrain EFT couplings. Open questions involve the precise role of three-body currents and core excitation, as explored in "Electromagnetic structure of A=2 and 3 nuclei and the nuclear current operator," and the universal features of electromagnetic strength in halo nuclei, as discussed in "Electromagnetic strength of neutron and proton single-particle halo nuclei," which highlights sensitivity to final-state interactions.
 
-**Papers:** 206 (showing first 100 of 206)
+**Papers:** 212 (showing first 100 of 212)
 
+- [2611.41236](../papers/2611.41236.md) (2026) [1] New Insights into Indirect Studies of the $α(d,γ){}^{6}\mathrm{Li}$ Radiative Capture
+- [2610.31514](../papers/2610.31514.md) (2026) [2] Can Coulomb breakup of $N=Z$ clustered nuclei constrain capture cross sections? Analyzing the $α(d,γ){}^{6}\mathrm{Li}$ ...
+- [2610.11630](../papers/2610.11630.md) (2026) [2] Physics-informed interpretable forms for dipole resonances and quantities relevant for astrophysics
+- [2609.25219](../papers/2609.25219.md) (2026) [2] A Unitary Fixed Point Away from Threshold: Momentum-Surface EFT for Strong Mixing
+- [2608.25252](../papers/2608.25252.md) (2026) [2] Joint cluster-EFT analysis of $^{16}$N $β$-delayed $α$ spectra and $α$-$^{12}$C scattering
+- [2607.05514](../papers/2607.05514.md) (2026) [2] Deuterium-Proton Fusion in an Effective Field Theory Constructed from On-Shell Amplitudes
 - [2602.12423](../papers/2602.12423.md) (2026) [2] Low-energy $^{3}$He($α,γ$)$^{7}$Be reaction within the Skyrme potential framework
 - [2601.22234](../papers/2601.22234.md) (2026) [2] Low-energy 17O(n,g)18O reaction within the microscopic potential model and its role for the weak r-process
 - [2601.16551](../papers/2601.16551.md) (2026) [2] Analysis of $M1$ capture in the $α(d,γ)^6$Li reaction
@@ -108,9 +114,3 @@ Active directions include the unification of ab initio structure and reaction me
 - [1411.4829](../papers/1411.4829.md) (2014) [2] The chiral long-range two-pion exchange electromagnetic currents in radiative nucleon-deuteron capture
 - [1409.1655](../papers/1409.1655.md) (2014) [2] Photoelectric disintegration of 16O
 - [1407.6522](../papers/1407.6522.md) (2014) [2] Astrophysical reaction rate for $^9$Be formation within a three-body approach
-- [1406.6530](../papers/1406.6530.md) (2014) [2] New insight into $nd\rightarrow$ $^3Hγ$ process at thermal energy with pionless effective field theory
-- [1404.7848](../papers/1404.7848.md) (2014) [2] Probing nuclear rates with Planck and BICEP2
-- [1311.6822](../papers/1311.6822.md) (2013) [2] Marrying {\it ab initio} calculations and Halo-EFT: the case of ${}^7{\rm Li} + n \rightarrow {}^8{\rm Li} + γ$
-- [1311.6407](../papers/1311.6407.md) (2013) [2] Gadolinium in water Cherenkov detectors improves detection of supernova $ν_e$
-- [1310.7099](../papers/1310.7099.md) (2013) [2] NACRE II: an update of the NACRE compilation of charged-particle-induced thermonuclear reaction rates for nuclei with ma...
-- [1309.7539](../papers/1309.7539.md) (2013) [2] The Astrophysical S-factor of the 12C(α,γ)16O Reaction at Solar Energies

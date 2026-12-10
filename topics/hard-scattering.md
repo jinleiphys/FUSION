@@ -12,8 +12,16 @@ The main approaches include the BDMPS-Z formalism for medium-induced gluon radia
 
 Active directions include the role of thermalization in hard scattering, as explored in "Thermal Radiation and Entanglement in Proton-Proton Collisions at the LHC", which finds an effective temperature extending to Higgs production. The interplay of initial hard scattering and regeneration in the quark-gluon plasma is studied for charmonium and bottomonia production in "Charmonium Production in Heavy-Ion Collisions from SPS to LHC" and "Bottomonia Suppression in Heavy-Ion Collisions". New observables such as the azimuthal dependence of energy correlators, introduced in "Probing Transverse Momentum Dependent Structures with Azimuthal Dependence of Energy Correlators", offer novel probes of transverse momentum dependent parton distributions.
 
-**Papers:** 119 (showing first 100 of 119)
+**Papers:** 127 (showing first 100 of 127)
 
+- [2611.37868](../papers/2611.37868.md) (2026) [2] Bayesian reconstruction of pixelated generalized parton distributions
+- [2611.36569](../papers/2611.36569.md) (2026) [2] A Breath of Fresh Air for Molière: Elastic Scatterings in OO Collisions
+- [2611.11422](../papers/2611.11422.md) (2026) [2] How to isolate charm production mechanisms using charm-anticharm rapidity and azimuthal angle differences
+- [2611.03757](../papers/2611.03757.md) (2026) [2] Thermofractal Dynamics in the Multisource Thermal Model: A Unified Approach to Multiparticle Production
+- [2609.19620](../papers/2609.19620.md) (2026) [2] Higher twists in QCD
+- [2609.04306](../papers/2609.04306.md) (2026) [2] Hadronization effects and electroweak contributions in DIS one-jettiness
+- [2608.15898](../papers/2608.15898.md) (2026) [2] Universality and Kinematic Dependence of Hadronization Effects in DIS Global Event Shapes
+- [2607.27572](../papers/2607.27572.md) (2026) [2] Photon-calibrated event-activity bias and subcollision geometry in d+Au collisions at $\sqrt{s_{NN}}$ = 200 GeV with PYT...
 - [2604.20780](../papers/2604.20780.md) (2026) [2] Probing QCD instantons using jet correlation observables in proton-proton collisions at the LHC
 - [2604.13157](../papers/2604.13157.md) (2026) [2] Proton Structure from Neural Simulation-Based Inference at the LHC
 - [2604.11616](../papers/2604.11616.md) (2026) [2] Quantum simulating multi-particle processes in high energy nuclear physics: dijet production and color (de)coherence
@@ -106,11 +114,3 @@ Active directions include the role of thermalization in hard scattering, as expl
 - [1103.6197](../papers/1103.6197.md) (2011) [2] Charmonium production in heavy-ion collisions from SPS to LHC
 - [1011.1812](../papers/1011.1812.md) (2010) [2] Generalized parton distributions and the parton structure of light nuclei
 - [1007.0758](../papers/1007.0758.md) (2010) [2] Systematic Improvement of Parton Showers with Effective Theory
-- [0912.1377](../papers/0912.1377.md) (2009) [2] Scaling Behavior of the Azimuthal and Centrality Dependencies of Jet Production in Heavy-ion Collisions
-- [0909.0098](../papers/0909.0098.md) (2009) [2] Probing non-perturbative QCD through hadronic matrix elements extracted from exclusive hard processes
-- [0901.3058](../papers/0901.3058.md) (2009) [2] Conventional nuclear effects on generalized parton distributions of trinucleons
-- [0812.4590](../papers/0812.4590.md) (2008) [2] Hard Break-Up of Two-Nucleons from the 3He Nucleus
-- [0801.2183](../papers/0801.2183.md) (2008) [2] Azimuthal Anisotropy: Ridges, Recombination and Breaking of Quark Number Scaling
-- [0711.2475](../papers/0711.2475.md) (2007) [2] Photon bremsstrahlung and diffusive broadening of a hard jet
-- [0709.1684](../papers/0709.1684.md) (2007) [2] Thermal Charm Production in Quark-Gluon Plasma at LHC
-- [0708.1508](../papers/0708.1508.md) (2007) [1] Elliptic Flow arising from Ridges due to Semi-hard Scattering

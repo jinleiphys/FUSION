@@ -4,3 +4,5 @@ relations-run-*.log
 citations-inspire.tsv
 inspire-recid-map.tsv
 backfill-run.log
+incr-digest-*.log
+relations-incr-*.log

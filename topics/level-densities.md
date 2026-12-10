@@ -14,8 +14,15 @@ The main theoretical approaches are microscopic and phenomenological. The Shell 
 
 Active directions include extending SMMC to higher temperatures by incorporating continuum states, as explored by Nakada and Alhassid. The fine structure of the isovector giant dipole resonance in 208Pb, measured by Reinhard et al., is being analyzed with wavelet methods to extract characteristic scales and relate them to NLDs. Furthermore, the impact of temperature-dependent fission barriers on thermal fission rates is being studied with finite-temperature Skyrme-Hartree-Fock+BCS, while correlated prompt fission data from codes like FREYA and CGMF place stringent constraints on NLD models.
 
-**Papers:** 150 (showing first 100 of 150)
+**Papers:** 160 (showing first 100 of 160)
 
+- [2611.34413](../papers/2611.34413.md) (2026) [2] Large-scale fission properties with BSkG3 I : fission paths and spontaneous fission half-lives
+- [2611.34752](../papers/2611.34752.md) (2026) [2] Microscopic Approach to Neutron Elastic and Inelastic Cross Sections
+- [2611.13953](../papers/2611.13953.md) (2026) [2] Formation of superheavy elements 119 and 120 in the $^{50}$Ti+$^{249}$Bk and $^{50}$Ti+$^{249}$Cf reactions: dinuclear s...
+- [2611.10452](../papers/2611.10452.md) (2026) [2] Role of the scission-line structure in the formation of the fragment-mass distribution in $^{180}$Hg fission
+- [2608.16830](../papers/2608.16830.md) (2026) [1] Implementation of the Moments Method in TALYS: Sensitivity of $^{56,57}$Fe$(n,γ)$ observables to shell model nuclear lev...
+- [2607.09208](../papers/2607.09208.md) (2026) [2] The impact of nuclear uncertainties on the p-process nucleosynthesis in Supernovae
+- [2606.29210](../papers/2606.29210.md) (2026) [2] Embedded Random Matrix Ensembles to Statistical Shell Model: Operation of $q$-normal forms
 - [2606.04606](../papers/2606.04606.md) (2026) [2] Physics of many-body resonances with complex scaling and applications to light unstable nuclei
 - [2605.30828](../papers/2605.30828.md) (2026) [2] Dynamical selection of fragment shell effects in spontaneous fission of $^{240}$Pu, $^{232}$Th, and $^{264}$Fm
 - [2605.04862](../papers/2605.04862.md) (2026) [1] Nuclear level densities in the relativistic Hartree-Bogoliubov plus combinatorial framework
@@ -109,10 +116,3 @@ Active directions include extending SMMC to higher temperatures by incorporating
 - [1312.6787](../papers/1312.6787.md) (2013) [2] Collectivity in Heavy Nuclei in the Shell Model Monte Carlo Approach
 - [1307.0400](../papers/1307.0400.md) (2013) [1] Nuclear Level Densities at High Excitation Energies and for Large Particle Numbers
 - [1306.6241](../papers/1306.6241.md) (2013) [2] Nuclear Level Density within Extended Superfluid Model with Collective State Enhancement
-- [1305.5605](../papers/1305.5605.md) (2013) [1] Level Densities of Heavy Nuclei by the Shell Model Monte Carlo Method
-- [1305.0250](../papers/1305.0250.md) (2013) [1] Level densities of nickel isotopes: microscopic theory versus experiment
-- [1304.7258](../papers/1304.7258.md) (2013) [1] Direct microscopic calculations of nuclear level densities in the shell model Monte Carlo approach
-- [1302.3775](../papers/1302.3775.md) (2013) [2] Rotational constants of multi-phonon bands in an effective theory for deformed nuclei
-- [1301.1461](../papers/1301.1461.md) (2013) [2] Evolution of Surface Deformations of Weakly-Bound Nuclei in the Continuum
-- [1212.0628](../papers/1212.0628.md) (2012) [2] Databases and tools for nuclear astrophysics applications BRUSsels Nuclear LIBrary (BRUSLIB), Nuclear Astrophysics Compi...
-- [1210.3643](../papers/1210.3643.md) (2012) [2] Signatures of phase transitions in nuclei at finite excitation energies

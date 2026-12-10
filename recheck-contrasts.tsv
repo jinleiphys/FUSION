@@ -18268,3 +18268,426 @@ nucl-th/9505002	nucl-th/9405018	contrasts	low	recheck response unparseable, orig
 2602.19515	2201.09512	contrasts	low	recheck response unparseable, original label kept
 2308.16266	2206.10021	contrasts	low	recheck response unparseable, original label kept
 nucl-th/9304022	nucl-th/9211013	contrasts	low	recheck response unparseable, original label kept
+2606.31749	hep-ph/0001230	contrasts	low	recheck response unparseable, original label kept
+2607.00629	2507.00143	compares	medium	Notes a difference in decomposition scheme, not an assertion that the cited paper's claims are wrong
+2607.00629	1205.5739	compares	medium	Notes a difference in decomposition scheme, not an assertion that the cited paper's claims are wrong
+1603.07032	nucl-th/9607012	contrasts	low	recheck response unparseable, original label kept
+1601.02474	nucl-th/0007019	contrasts	high	Citing paper asserts fast chemical equilibration via Hagedorn states, explicitly in contrast to standard hadronic transport approaches of the target paper
+2205.08051	2005.10239	contrasts	low	recheck response unparseable, original label kept
+2606.31697	1406.4586	compares	high	The contrast is between imaginary and real magnetic field behavior, not a dispute with the cited papers' claims
+2606.31697	1411.7675	compares	high	The contrast is between imaginary and real magnetic field behavior, not a dispute with the cited papers' claims
+2606.26326	2502.10267	contrasts	low	recheck response unparseable, original label kept
+1308.2575	1007.1542	contrasts	low	recheck response unparseable, original label kept
+2606.28282	2406.11610	compares	high	Citing paper notes prior lattice EOS used Taylor expansions and could not incorporate a critical point, a methodological limitation rather than a dispute with the cited papers' own claims
+2606.28282	1902.06723	compares	high	Citing paper notes prior lattice EOS used Taylor expansions and could not incorporate a critical point, a methodological limitation rather than a dispute with the cited papers' own claims
+2607.01599	1410.2582	background	low	Context mentions TARGET only as an approach not addressing scattering implications, no dispute with its claims
+2404.09116	2207.07575	contrasts	high	Citing paper notes the same experimental data can be explained without multineutron resonances, in tension with the resonance interpretation supported by the cited observation
+2606.25199	2603.26881	compares	high	Contrasts the cited method's requirements with the present method's tradeoffs, a neutral methodological comparison rather than a dispute of the cited paper's claims.
+1301.0786	nucl-th/0008037	uses	high	Citing paper adopts the dilepton calculation method from the target and only notes a different resonance width model, not a dispute with its claims
+2606.31327	1901.06701	background	low	Citation supports the general causality problem statement, not a dispute with this paper's own claims
+2606.31327	1902.01699	contrasts	high	Citing paper asserts the cited single-component approach has a fundamental flaw and cannot reach equilibrium
+2606.31327	2005.11632	background	low	Citation supports the general causality problem statement, not a dispute with this paper's own claims
+2606.28111	1605.04090	contrasts	high	Citing paper calls a behavior unphysical and says it contrasts with results from the cited approach, asserting tension with the cited paper's findings.
+2606.28111	2502.10229	contrasts	high	Same sentence frames the cited paper's results as contrasting with the unphysical behavior, indicating a real dispute with the cited findings.
+2606.31386	2606.14017	compares	medium	Citing paper describes target's nonrelativistic constituent quark framework as a different approach, not a dispute with its claims
+2606.31386	1505.05307	contrasts	high	Citing paper states quark model results are rather different from its own, indicating quantitative tension with target's conclusions
+2606.31386	2603.01061	contrasts	high	Citing paper states quark model results are rather different from its own, indicating quantitative tension with target's conclusions
+2606.30834	nucl-th/0611083	compares	high	Notes that curvature in the target calculation comes from a1 meson, a different mechanism, not a dispute
+2606.30834	hep-ph/0608195	compares	high	Contrasts treatment of mass insertions without Dyson resummation versus the target's approach, a methodological difference not a dispute
+2606.31437	1603.00638	contrasts	low	recheck response unparseable, original label kept
+2207.07575	nucl-th/0302048	uses	medium	Citing paper cites target as support for the claim that the discrepancy stems from unsound extrapolation, not as a dispute with target
+2207.07575	1612.01502	uses	medium	Target cited as support for the extrapolation-procedure explanation, not disputed
+2207.07575	1607.05631	contrasts	high	Citing paper says its findings are in sharp contrast with target's paradoxical results excluding any 4n bound state
+2005.10239	1703.08757	compares	medium	Notes prior hydrostatic formulation differs in coupling method, not a dispute of its claims
+2005.10239	1902.01699	compares	medium	Contrasts methodological basis with phenomenological collision terms, not asserting cited results are wrong
+2005.10239	1804.05210	compares	medium	Contrasts methodological basis with phenomenological collision terms, not asserting cited results are wrong
+2606.12253	1806.05567	contrasts	low	recheck response unparseable, original label kept
+2510.11731	2207.07575	contrasts	high	Citing paper says a theoretical calculation can also explain the 4n signal, doubting its existence, which disputes the cited paper's claimed observation
+2606.22558	1901.01319	contrasts	high	Citing paper explicitly says its large eccentricities contradict the cited paper's finding that the cubic term is less important in O+O
+2606.24764	1507.05867	compares	high	Contrasts molecular vs compact diquark pictures as different frameworks, not a dispute with the cited paper's claims
+2606.19040	nucl-th/0307039	contrasts	high	Citing paper says a different conclusion was reached, with f1(1285) rather than f1(1420) dynamically generated, disputing the cited paper's assignment
+2606.19040	2407.17969	compares	medium	Contrasts the convergence behavior in a different case, noting no nearby pole and rapid convergence, not disputing the cited paper's claims
+2606.19040	1404.6847	contrasts	high	Citing paper says a different conclusion was reached, with f1(1285) rather than f1(1420) dynamically generated, disputing the cited paper's assignment
+2606.28928	1510.07520	uses	high	Target cited as evidence of observed unity RpPb that contradicts hydro models, not a dispute with target itself
+2606.28928	2002.04028	uses	high	Target cited as evidence of observed unity RpPb that contradicts hydro models, not a dispute with target itself
+2606.28928	1808.10014	uses	high	Target cited as evidence of observed unity RpPb that contradicts hydro models, not a dispute with target itself
+2606.21722	hep-ph/0302165	compares	high	The citing paper notes a methodological difference in screening approach versus AMY, not a dispute with AMY's claims or results.
+2607.01783	2107.00163	contrasts	high	Citing paper states SAM-2.0 fails to reproduce binomial cumulants except for Poisson case, a limitation SAM-3.0 resolves
+2607.01783	2106.13775	contrasts	high	Citing paper states SAM-2.0 fails to reproduce binomial cumulants except for Poisson case, a limitation SAM-3.0 resolves
+0808.0330	astro-ph/9603044	contrasts	low	recheck response unparseable, original label kept
+2607.09447	1203.6280	compares	medium	Notes target treated Ni-56 as spherical while citing paper emphasizes shape coexistence, but frames target as achieving good agreement, not as wrong
+2607.05514	nucl-th/0606021	contrasts	low	recheck response unparseable, original label kept
+2607.05086	2001.05924	contrasts	low	recheck response unparseable, original label kept
+2607.12661	2303.07086	uses	high	Citing paper cites target as an example of prior PN-quadrupole strain estimates, not as a disputed claim.
+2607.03123	0711.0950	compares	high	The citing paper contrasts its own scenario with the conventional event-averaged approach, citing the target as an example of that conventional method rather than disputing the target's claims.
+2607.07658	2212.13782	contrasts	low	recheck response unparseable, original label kept
+2607.18511	2503.24268	compares	medium	Notes absence of convoluted trajectories unlike TDSLDA treatment, a difference in method/regime not a dispute of the cited paper's claims
+2607.12053	2505.00873	contrasts	low	recheck response unparseable, original label kept
+2607.07928	1811.03842	background	low	Context is a single thin sentence about Gal questioning an assignment, no clear dispute with the cited paper's own claims
+2606.24777	nucl-th/9902062	contrasts	high	Citing paper says its mass ordering finding contrasts with earlier expectations that hyperons freeze out earlier and are less thermalized, which is the cited paper's claim
+2606.24777	nucl-th/9901046	contrasts	high	Citing paper says its mass ordering finding contrasts with earlier expectations that hyperons freeze out earlier and are less thermalized, which is the cited paper's claim
+2606.24777	nucl-th/0001033	contrasts	high	Citing paper says its mass ordering finding contrasts with earlier expectations that hyperons freeze out earlier and are less thermalized, which is the cited paper's claim
+2606.22232	2005.00111	contrasts	medium	Citing paper says prior studies including target showed deviations from experiment, implying target's results are corrected or improved upon
+2606.22232	nucl-th/0304018	compares	high	In contrast to prior studies using target potential, this work uses EGM formulation, a difference in method not a dispute
+2606.22232	2501.09231	contrasts	medium	Citing paper says prior studies including target exhibited deviations from experimental values, implying target's results are corrected or improved upon
+2607.14464	2311.08180	compares	medium	Citing paper presents its parameter-free baseline as complementary to the empirical boundary-parameter modeling of the target, not as a refutation of it.
+2607.06044	nucl-th/0508020	contrasts	low	recheck response unparseable, original label kept
+2607.21730	2003.08044	compares	high	In contrast marks a different interaction choice, not a dispute with the cited paper's claims
+2607.21730	2210.00157	background	low	No citation context available to establish any dispute
+2607.15392	2311.02562	contrasts	low	recheck response unparseable, original label kept
+2606.17231	2211.12043	background	low	Citation is a list of self-bound star references with no dispute asserted against this paper
+2606.17231	2401.12519	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2306.08234	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2108.13972	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2305.13323	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2203.04798	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2309.14114	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2507.01371	compares	medium	Citing paper says its study differs from its own previous self-bound scenario work, a methodological difference not a dispute with this paper
+2606.17231	2411.09013	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	1908.10355	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2006.09604	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2605.19657	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2411.14938	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2511.16874	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2009.07182	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2606.17231	2009.00942	background	low	Cited only as an example of self-bound compact star composition, no dispute
+2607.20693	2305.08401	contrasts	low	recheck response unparseable, original label kept
+2607.08412	2109.05374	compares	high	The contrast is a methodological difference in prior choice for g_rho, not a dispute of the cited paper's claims.
+2607.26143	1809.02525	contrasts	high	Citing paper asserts earlier MC recasts of the linearized Boltzmann equation, including this work, had shortcomings that preclude detailed balance and equilibration.
+2607.26143	0909.2037	contrasts	high	Citing paper asserts earlier MC recasts of the linearized Boltzmann equation, including this work, had shortcomings that preclude detailed balance and equilibration.
+2607.19220	2410.22758	contrasts	high	Citing paper explicitly states its hyperon appearance is pushed to lower densities, in contrast to the target which pushes critical density higher
+2607.25744	1411.2308	compares	high	Different scheme for defining Z is a methodological difference, not a dispute about the cited paper's claims
+2607.25744	1103.1087	compares	high	Explicitly states the framework differs by including factor Z, a methodological difference not a dispute
+2607.25744	2411.12285	compares	high	Contrasting definitions of Z across schemes is a neutral methodological comparison, not a correction of the cited paper
+2607.21321	2010.15130	compares	high	At variance with refers to using ideal versus viscous hydrodynamics, a methodological difference not a dispute with the cited paper's claims
+2607.21321	2406.15208	compares	high	In contrast describes a difference in pT dependence between the new observable and spectra, not a dispute with the cited paper's conclusions
+2607.05333	1603.02698	contrasts	low	recheck response unparseable, original label kept
+2607.19773	2203.05528	compares	high	Contrasts PMM method with eigenvector continuation's explicit subspace construction, a methodological difference not a dispute
+2607.19773	1711.07090	compares	high	Contrasts PMM method with intrusive reduced-basis emulators' explicit subspaces, a methodological difference not a dispute
+2607.15050	2112.12395	contrasts	high	Citing paper states its correlators have opposite sign compared to TARGET, a direct quantitative disagreement
+2607.15050	2105.07939	compares	high	Factor of 2 difference from cited paper is a neutral numerical comparison, not a dispute
+2607.15050	1908.08603	contrasts	high	Citing paper explicitly contradicts TARGET review's conclusions by finding good agreement with MiniBooNE data
+2607.27603	1209.2001	compares	high	Notes earlier CGC calculations predicted a different trend, a neutral comparison of predictions rather than asserting the cited paper is wrong
+2607.17006	1204.0399	compares	medium	Conversely introduces an alternative density interpretation, not an assertion that the cited paper is wrong
+2607.11321	2601.01338	compares	high	The citing paper contrasts the quark delocalization model's featureless CFs with molecular-model predictions, a difference between third-party approaches rather than a dispute with the target's own claims.
+2607.18535	2010.10774	uses	medium	Citing paper cites target as a post-prediction that cannot explain the data trend, not a dispute with target's own claims
+2607.18535	2503.16108	contrasts	high	Citing paper states the CGC calculation overpredicts data by a factor of 3, contradicting target's result
+2607.04191	hep-ph/0511094	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.04191	nucl-th/0511071	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.04191	nucl-th/0304013	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.04191	1710.09425	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.04191	nucl-th/9808030	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.04191	1708.08152	compares	high	Citing paper notes its approach differs from conventional statistical thermal analysis, a methodological difference not a dispute with the cited claims
+2607.16683	2203.14974	compares	high	Citing paper notes its deformation differs from generic EOS reconstructions that use pressure, sound-speed, or spectral parameters, a methodological difference not a dispute
+2607.16683	2106.05313	compares	high	Citing paper notes its deformation differs from generic EOS reconstructions that use pressure, sound-speed, or spectral parameters, a methodological difference not a dispute
+2607.13268	2603.06128	compares	high	Difference in parameterization approach, not a dispute with the cited paper's claims
+2607.13268	2404.07936	uses	high	Cited as prior work in reduced nucleonic sector, no dispute asserted
+2607.13268	2007.08493	uses	high	Cited as example of adding non-chiral terms, no dispute asserted
+2607.13268	2002.08951	compares	high	Difference in how correlated directions are treated, not a dispute
+2607.13268	2603.26205	compares	high	Difference in parameterization explicitness, not a dispute
+2607.13268	2301.08169	compares	high	Difference in parameterization approach, not a dispute
+2607.13268	2402.15548	compares	high	Difference in parameterization approach, not a dispute
+2608.06731	1806.05669	contrasts	high	Citing paper asserts existing T-matrix approaches including target wrongly used CM-frame amplitude, which it corrects with laboratory-frame results
+2607.29634	1208.1553	compares	medium	Citing paper notes other works evaluate amplitude at different kinematics, a methodological difference not a dispute with the cited paper's claims
+2607.29634	2512.22763	contrasts	medium	Citing paper states its result differs from past treatments that insert projectors, implying tension with the cited approach
+2607.29634	nucl-th/9710038	contrasts	medium	Citing paper states its result differs from past treatments that insert projectors, implying tension with the cited approach
+2608.05752	1909.04639	contrasts	low	recheck response unparseable, original label kept
+2608.10496	2404.09780	uses	medium	Target cited as evidence that standard AMPT cross section gives unphysical energy density in small systems, supporting the choice of smaller cross sections
+2608.01272	2403.00451	contrasts	low	recheck response unparseable, original label kept
+2608.10943	2510.08362	uses	high	Target cited as evidence that ab initio calculations fail to reproduce the large 52Ca radius, supporting the citing paper's point rather than disputing the target's own claims.
+2608.12120	2002.07244	contrasts	low	recheck response unparseable, original label kept
+2608.04105	hep-ph/9611375	contrasts	low	recheck response unparseable, original label kept
+2608.01237	1706.07300	contrasts	low	recheck response unparseable, original label kept
+2608.06754	2607.06191	contrasts	low	recheck response unparseable, original label kept
+2608.04997	2406.00981	contrasts	low	recheck response unparseable, original label kept
+2608.04563	2506.00237	contrasts	low	recheck response unparseable, original label kept
+2608.13393	2311.07450	contrasts	high	Citing paper asserts its soft-to-hard momentum broadening opposes the hard-to-soft energy flow of the cited perturbative bottom-up thermalization picture
+2608.15544	1704.06719	compares	high	Citing paper notes earlier DOM fit with thicker skin gave more high-momentum protons, a difference in results rather than a dispute with the cited paper's claims
+2608.07311	2504.12230	contrasts	high	Citing paper says its mode-removal behavior differs qualitatively from the cited paper's nucleonic-matter results, asserting a conceptual tension with that paper's findings.
+2608.01002	1806.10591	contrasts	high	Citing paper says physical interpretation of separated traces in TARGET remains unclear, disputing TARGET's interpretation
+2608.01002	2006.11171	contrasts	high	Citing paper explicitly disputes TARGET's interpretation that trace anomaly appears only in spatial EMT components
+2608.01002	1811.07879	contrasts	high	Citing paper says physical interpretation of separated traces in TARGET remains unclear, disputing TARGET's interpretation
+2608.01002	2004.03704	contrasts	high	Citing paper explicitly disputes TARGET's interpretation that trace anomaly appears only in spatial EMT components
+2608.18038	2603.19085	contrasts	high	Citing paper criticizes NJL-type models for ad hoc bag pressures, citing target as an example of this caveat
+2608.11144	1801.00134	background	low	Context describes the model study as offering qualitative insight and being model dependent, which is a limitation noted by the citing paper but not an assertion that the cited paper's own claims are wrong or in tension.
+2608.05330	nucl-th/9709063	contrasts	high	Citing paper states its O(^2) terms do not agree with those in the target paper, a direct quantitative disagreement.
+2608.09678	0807.4477	contrasts	high	Citing paper reports its correlation deviates from the anti-correlation reported in the cited phenomenological studies, a quantitative tension with the cited paper's result.
+2608.21344	2302.11511	background	low	Context only notes prior melting temperature assumption, no dispute asserted
+2608.21344	1008.5328	background	low	Context only notes prior melting temperature assumption, no dispute asserted
+2608.17161	2108.05329	contrasts	low	recheck response unparseable, original label kept
+2608.01190	2506.05849	contrasts	low	recheck response unparseable, original label kept
+2608.18589	2112.06975	compares	high	The citing paper notes a difference in kinematic setup and number of Fourier transforms, not a dispute with the cited paper's claims.
+2608.18589	1203.6139	compares	high	The citing paper notes a difference in kinematic setup and number of Fourier transforms, not a dispute with the cited paper's claims.
+2608.02280	1709.05991	compares	high	Citing paper distinguishes its IMC-induced back-bending from the zero-field back-bending in the cited model, a difference not a dispute
+2608.02280	nucl-th/0403039	compares	high	Citing paper distinguishes its IMC-induced back-bending from the zero-field back-bending in the cited model, a difference not a dispute
+2608.20196	2510.01066	contrasts	high	Citing paper traces reported problems to negative diffusion, a model feature, contradicting the cited paper's attribution to numerical artifacts.
+2608.16102	2104.07622	contrasts	low	recheck response unparseable, original label kept
+2608.14793	1906.11843	compares	medium	Citing paper notes grooming complicates perturbative and non-perturbative treatment, citing target as example, then says energy correlators avoid these difficulties, a difference in method not a dispute of target's claims.
+2608.21258	2101.10227	compares	high	Citing paper contrasts its algorithm with the local-multiplet approach as a different method, not asserting the cited paper's claims are wrong
+2608.21258	2002.11146	compares	high	Citing paper notes a different decomposition strategy for the hopping term, a methodological difference rather than a dispute of the cited paper's conclusions
+2608.20989	2507.10372	contrasts	low	recheck response unparseable, original label kept
+2608.24573	2507.19289	uses	high	Citing paper cites target as motivating interpretation of baryon-like phi flow, not disputing it
+2608.19708	1209.3019	compares	high	The citing paper distinguishes its unweighted net charge from the momentum-weighted jet charge of the target, a difference in observable rather than a dispute of the target's claims.
+2608.19601	2507.09692	contrasts	low	recheck response unparseable, original label kept
+2608.22747	2101.10029	uses	high	Citing paper cites Yamada and Morimatsu as motivation for data-driven methods, not as a claim being disputed
+2608.25983	2509.19430	contrasts	medium	Citing paper asserts existing calculations neglect power corrections, a limitation of the cited approach
+2608.25983	2101.01742	contrasts	medium	Citing paper asserts existing calculations neglect power corrections, a limitation of the cited approach
+2608.21600	2406.18673	uses	high	Citing paper cites TARGET as support for a smaller anisotropy coefficient, not as a disputed claim.
+2608.21600	2407.09754	uses	high	Citing paper cites TARGET as support for a smaller anisotropy coefficient, not as a disputed claim.
+2608.23699	1510.07877	contrasts	low	recheck response unparseable, original label kept
+2608.12098	2602.13044	background	low	Context only notes prior work focused on synchrotron radiation requiring strong magnetic field, no dispute with target's claims asserted
+2608.12098	2502.18354	compares	medium	Citing paper notes target concluded instability is slow and phenomenologically irrelevant, then proposes superradiance-driven instability, a difference in emphasis not an explicit refutation
+2608.25984	1106.6047	compares	high	The context describes a conceptual difference in formalism, not a dispute with the cited paper's claims or conclusions.
+2608.27023	2010.13655	contrasts	high	Citing paper asserts chiral perturbation theory cannot reproduce the near-vertical pion onset curve, a limitation of the cited paper's approach
+2608.27023	1811.12503	compares	high	Neutral comparison of momentum-space construction versus holographic-domain construction, not a dispute
+2609.05614	2312.12527	contrasts	low	recheck response unparseable, original label kept
+2609.03903	2401.11694	contrasts	low	recheck response unparseable, original label kept
+2608.21996	1707.05600	uses	high	Citing paper cites lattice QCD as a third party whose results its own NJL findings are inconsistent with, not a dispute with the cited paper's own claims.
+2608.21996	1505.05307	compares	high	Citing paper notes its previous treatment was an inconsistent small-field approximation and now uses a corrected form, a methodological refinement rather than a dispute with the cited paper's conclusions.
+2608.23700	2102.10120	compares	high	Citing paper lists novel capabilities relative to other expansion methods, a neutral comparison not a dispute
+2608.23700	2111.01461	compares	high	Citing paper lists novel capabilities relative to other expansion methods, a neutral comparison not a dispute
+2608.23700	2201.07298	compares	high	Citing paper lists novel capabilities relative to other expansion methods, a neutral comparison not a dispute
+2608.23700	2111.00797	compares	high	Citing paper lists novel capabilities relative to other expansion methods, a neutral comparison not a dispute
+2608.23700	2007.06684	compares	high	Citing paper lists novel capabilities relative to other expansion methods, a neutral comparison not a dispute
+2608.28106	1303.5650	compares	high	The contrast is a difference in behavior, not a dispute with the cited paper's claims
+2608.28106	1311.3005	compares	high	The contrast is a difference in behavior, not a dispute with the cited paper's claims
+2609.05609	2507.02725	contrasts	low	recheck response unparseable, original label kept
+2609.03499	2001.11351	contrasts	medium	Citing paper criticizes prior approach of manually inserting the 4Li signal as model dependent, implicitly correcting it with its own method
+2609.03499	1909.03157	contrasts	medium	Citing paper criticizes prior approach of manually inserting the 4Li signal as model dependent, implicitly correcting it with its own method
+2609.09530	2204.14039	contrasts	high	Citing paper explicitly says the target claimed the opposite about where pQCD input matters
+2609.09114	0906.4423	background	low	Context reports a third-party noted tension with TARGET, not the citing paper's own dispute
+2609.09114	1908.09957	compares	medium	TARGET is cited as a counterexample to a general claim, a neutral qualification rather than a dispute with TARGET's own results
+2608.30936	2502.17859	background	low	Context is a generic remark about other works not being directly comparable, with no specific dispute with the cited paper's claims
+2609.02356	2204.01528	uses	high	Cited as evidence that Z boson final states lack colored hard particles and fragmentation smearing
+2609.02356	2411.12675	uses	high	Cited as evidence that Z boson final states lack colored hard particles and fragmentation smearing
+2608.22596	2310.18864	compares	medium	The citing paper notes that more recent Wilson Line correlator constraints yield less potential screening than its own extracted potential, a difference in results rather than an assertion that the cited paper's claims are wrong.
+2609.03964	2208.04295	compares	high	Citing paper calls its ultimate twins the inverse of the cited doppelganger EOS, a neutral comparison of configurations, not a dispute of the cited claims
+2609.03964	2404.12875	contrasts	high	Citing paper reports opposite compactness behavior to the cited fermionic DM result and explicitly identifies a discrepancy with it
+2609.07847	0804.3858	compares	high	Citing paper notes its correlation mechanism differs from earlier works, a neutral distinction not a claim those works are wrong
+2609.07847	1509.03499	compares	high	Citing paper notes its correlation mechanism differs from earlier works, a neutral distinction not a claim those works are wrong
+2609.07847	1611.00329	compares	high	Citing paper notes its correlation mechanism differs from earlier works, a neutral distinction not a claim those works are wrong
+2609.07847	1201.2658	compares	high	Citing paper notes its correlation mechanism differs from earlier works, a neutral distinction not a claim those works are wrong
+2609.07847	1805.09342	compares	high	Citing paper notes its correlation mechanism differs from earlier works, a neutral distinction not a claim those works are wrong
+2609.14000	nucl-th/0511071	compares	high	The citing paper distinguishes its mapping from the statistical hadronization model, a methodological difference rather than a dispute with the cited claims.
+2609.14000	nucl-th/9903063	compares	high	The citing paper distinguishes its mapping from the statistical hadronization model, a methodological difference rather than a dispute with the cited claims.
+2608.28189	0812.1186	contrasts	high	Citing paper says equilibrium fits of this type are poor quality, disputing the cited approach's adequacy
+2608.28189	1512.08025	contrasts	medium	Citing paper criticizes assuming gamma_q=1 as the assumption it explicitly tests and disfavors
+2608.28189	1811.10645	contrasts	medium	Citing paper criticizes assuming gamma_q=1 as the assumption it explicitly tests and disfavors
+2608.28189	1710.09425	contrasts	high	Citing paper says equilibrium fits attributing the horn to freeze-out temperature and baryon chemical potential are poor quality
+2608.28299	2402.12823	compares	high	Citing paper lists TARGET as prior work on hadronic rescattering effects and then states how its own work differs, a neutral comparison rather than a claim that TARGET is wrong
+2609.07453	2510.13989	compares	high	The context distinguishes the thesis method from the target's snapshot-based emulator as a methodological difference, not a claim that the target's results are wrong.
+2609.01022	1203.0119	uses	high	Citing paper cites target as predicting strong entrainment, then notes newer work finds larger superfluid fraction; target is used as the benchmark being revised, not directly disputed
+2609.01022	2208.11494	uses	high	Target cited for its assumed rho_s value as a benchmark, no assertion that target's own claims are wrong
+2609.01022	2503.21635	uses	high	Target cited as further challenging strong entrainment, supporting the citing paper's picture rather than being disputed
+2609.01022	1707.07854	contrasts	medium	Citing paper asserts normal-state band theory overestimates entrainment and reservoir is larger than target's original estimates, a quantitative tension with target's results
+2609.15513	2307.05755	contrasts	high	Citing paper explicitly notes lQCD results increase transition temperature, in tension with model predictions of suppression.
+2608.31044	nucl-th/0204001	compares	high	Notes a methodological difference in whether correlation currents are included, not a dispute of the cited paper's claims
+2608.31044	2203.09996	contrasts	high	Asserts opposite sign of interference contributions compared to the cited paper's reported results
+2608.31044	nucl-th/9904011	contrasts	high	Claims its prescription is significantly more stable than the static approach used in the cited paper
+2609.20799	2401.11694	contrasts	low	recheck response unparseable, original label kept
+2609.15154	1506.06747	contrasts	low	recheck response unparseable, original label kept
+2609.16585	nucl-th/9701027	compares	high	Describes a methodological difference in how the same Fock modes are used, not a dispute with the cited paper's claims
+2609.16585	nucl-th/9604027	compares	high	Contrasts the present approach with the cited expansion method without asserting the cited results are wrong
+2609.25175	2303.07086	contrasts	high	Citing paper asserts the mixed-phase prescription of the cited paper is not the correct limit
+2609.25175	2101.06349	contrasts	high	Citing paper asserts the mixed-phase prescription of the cited paper is not the correct limit
+2609.08628	hep-ph/0506314	contrasts	high	Citing paper reports its own trend and notes Zhu et al. obtained an opposite trend, a real tension with the cited work's conclusion.
+2609.11526	2201.08864	uses	high	Citing paper cites target as an example of initial-state models showing momentum correlations cannot span large rapidity, used as supporting evidence not disputed
+2609.21134	2502.02667	uses	medium	Citing paper builds on the cited photon production work to present related photon rates and transport coefficients, no dispute asserted
+2609.21134	2509.10743	uses	medium	Citing paper extends the cited Glauber quark/gluon energy loss work to new transport coefficients, no dispute asserted
+2609.19161	2504.08631	background	low	Context mentions mismatch beyond validity range of calibrated pairing but does not clearly assert the cited paper's own claims are wrong
+2609.01163	2606.08830	uses	high	Cites nuclear PDF and shadowing models as alternative approaches that can also describe data, not as a claim being disputed
+2609.01163	2604.24629	uses	medium	Cites target as support for leaving out real-part and skewness corrections due to their dubious nature, not a dispute with target's own claims
+2609.16126	2306.06218	uses	high	Citing paper cites target as evidence that other analyses find no preference for a phase transition, supporting its open-question framing rather than disputing target's claims.
+2609.16126	2112.08157	uses	high	Same context, target cited as evidence for no preference for a phase transition, not disputed.
+2609.16126	1902.10735	uses	high	Target is cited as support for the limitation of the classical ideal gas temperature diagnostic, not disputed.
+2609.12096	nucl-th/0508009	contrasts	high	Citing paper states the damping-only formula from the target fails to replicate the observed trend, disputing its adequacy.
+2609.36358	2107.03488	contrasts	high	Citing paper asserts VMD assumption fails all theoretical tests, directly disputing the cited paper's VMD claims
+2609.39985	2012.01864	contrasts	low	recheck response unparseable, original label kept
+2610.00776	1810.05343	contrasts	high	Citing paper argues the cited experiment's inference of neutron-excess effect is confounded, contradicting its interpretation
+2609.22405	1805.05877	contrasts	high	Citing paper explicitly criticizes the target's nuclear physics construction of GPDs as breaking Lorentz invariance, asserting its own approach is theoretically sound
+2609.24762	2603.23596	compares	medium	Notes hybrid model does well but assumes RpO=1, a difference in assumptions not a claim that its results are wrong
+2609.24762	2408.14426	compares	medium	Describes prior energy gain works as lacking radial flow or coalescence, a difference in mechanism not a refutation
+2609.24762	2602.16450	compares	medium	Describes prior energy gain works as lacking radial flow or coalescence, a difference in mechanism not a refutation
+2609.24762	2305.13182	compares	medium	Describes prior energy gain works as lacking radial flow or coalescence, a difference in mechanism not a refutation
+2609.28825	2411.02486	contrasts	high	Citing paper says its method is a significant improvement over previous methods including TARGET, which incur exponentially scaling classical overhead
+2609.28825	2308.04481	contrasts	high	Citing paper reports TARGET's gradient-based operator selection converges worse than its alternative
+2609.28825	2401.08044	contrasts	high	Citing paper says its method is a significant improvement over previous methods including TARGET, which incur exponentially scaling classical overhead
+2609.28825	2405.06620	contrasts	high	Citing paper says its method is a significant improvement over previous methods including TARGET, which incur exponentially scaling classical overhead
+2610.02646	1001.0459	contrasts	high	Citing paper sets its virtual-state interpretation against Garrido et al.'s genuine three-body resonance claim, a conceptual tension over the nature of the 1/2+ state
+2610.01977	2609.32986	background	low	Context notes effects absent in the target study but does not assert the target's claims or results are wrong
+2609.30112	2604.00196	contrasts	high	Citing paper's higher proton fraction and dUrca onset conflicts with target's lower Yp and disfavored dUrca onset
+2609.30112	2609.24940	contrasts	high	Citing paper's higher proton fraction and dUrca onset conflicts with target's lower Yp and disfavored dUrca onset
+2609.24977	nucl-ex/0701025	contrasts	high	Citing paper says quantum effects reduce fluctuations relative to the classical independent-nucleon sampling of the Glauber model, correcting its overestimate
+2609.24977	2010.15134	uses	medium	Target cited as an example of standard global theory-to-data comparisons that cannot access the precise extracted information, not a dispute with its claims
+2609.24977	1808.02106	uses	medium	Target cited as an example of standard global theory-to-data comparisons that cannot access the precise extracted information, not a dispute with its claims
+2609.35468	1908.09552	compares	high	Contrast notes a difference in degeneracy temperature between the model and LQCD, not a dispute with the cited paper's claims
+2609.35468	1904.10296	compares	high	Contrast describes a different eB dependence of M(B) versus the cited LNJL model, a neutral comparison not a dispute
+2609.34858	2307.05755	contrasts	high	Citing paper says lQCD results show a contrary trend to the expected cooling, directly disputing the cited paper's finding.
+2610.09862	1204.0740	compares	high	The citing paper notes a convention difference in longitudinal polarization phase, not a dispute with the cited paper's claims or results.
+2610.12935	2601.14572	compares	high	The contrast is between microscopic and macroscopic methods, not a dispute of the cited paper's claims
+2610.20806	2607.24616	contrasts	high	Citing paper states its tau_3 and tau_4 behavior differs markedly from the HRG baseline of the target paper
+2610.01797	2608.26468	contrasts	high	Citing paper asserts the cited paper's Einstein relation is imposed as extra input rather than derived, a conceptual correction of its approach
+2610.14386	1809.05660	contrasts	high	Citing paper rejects the cited interpretation of zero-crossing as interaction change, attributing it instead to evolving particle content
+2610.14386	1807.01630	contrasts	high	Citing paper rejects the cited interpretation of zero-crossing as interaction change, attributing it instead to evolving particle content
+2610.20448	2305.11995	contrasts	high	Citing paper says its evolution implies a mismatch with earlier treatments including TARGET's Eq. (S38)
+2610.00472	1712.07961	contrasts	high	Citing paper says the small first-order region is much smaller than expected from effective models, implying tension with the cited effective-model expectations.
+2610.00472	2410.08185	contrasts	high	Citing paper says the small first-order region is much smaller than expected from effective models, implying tension with the cited effective-model expectations.
+2609.23292	1606.06218	uses	high	Citing paper notes other implementations neglect meson-baryon and baryon-antibaryon repulsion, citing target as an example, not disputing its claims
+2609.23292	1609.03975	uses	high	Same context, target cited as an example of an implementation with neglected repulsion sectors, not a dispute
+2609.23292	1703.00306	uses	high	Target cited as an example of a simple EV prescription not intended for precision observables, used as background support
+2610.08520	2308.08749	compares	high	The context contrasts two different methods for removing forbidden states, not a dispute with the cited paper's claims.
+2610.13046	nucl-th/0502056	contrasts	high	Citing paper criticizes AMPT's elastic-only partonic evolution and simple coalescence, implying its prior calculations are inadequate
+2610.13046	nucl-th/0411110	contrasts	high	Citing paper criticizes AMPT's elastic-only partonic evolution and simple coalescence, implying its prior calculations are inadequate
+2609.29886	1309.6963	uses	high	Cites CGC analytic expectation as a benchmark the posteriors fail to meet, not a dispute with the cited paper's own claims
+2609.29886	1301.0728	contrasts	high	Asserts color-fluctuation models require significant fitting and apply only at large x, outside the relevant regime
+2609.29886	hep-ph/0307037	uses	high	Cites CGC analytic expectation as a benchmark the posteriors fail to meet, not a dispute with the cited paper's own claims
+2610.17622	2301.10721	contrasts	low	recheck response unparseable, original label kept
+2609.35164	nucl-th/9907017	compares	high	Parton cascade models are described as a different method with indirect transport coefficients, not as wrong or corrected
+2609.35164	0806.1695	uses	high	Hybrid models are cited as an existing approach whose global switching hypersurface ShARK avoids, not disputed
+2609.35164	hep-ph/0406278	compares	high	Parton cascade models are described as a different method with indirect transport coefficients, not as wrong or corrected
+2609.35164	nucl-th/9709009	compares	high	Parton cascade models are described as a different method with indirect transport coefficients, not as wrong or corrected
+2610.07241	2309.08540	compares	high	The citing paper distinguishes its equilibrium mixed-phase construction from sharp-interface hybrid stars, citing the target as an example of the latter, not disputing its claims.
+2609.37727	1612.00452	contrasts	high	Citing paper says Geib and Merle adopted a common momentum approximation and that this is consequential, implying their treatment is inadequate
+2609.37727	1609.09088	contrasts	high	Citing paper says Geib and Merle adopted a common momentum approximation and that this is consequential, implying their treatment is inadequate
+2610.32947	1606.06335	compares	high	The citing paper notes a methodological difference in Hamiltonians and states a term-by-term comparison is not possible, which is a neutral comparison rather than a dispute with the cited paper's claims.
+2610.32715	2010.10774	compares	high	The citing paper notes FECs are collinear-factorized unlike the TMD Collins effect, a methodological difference rather than a dispute with the cited paper's claims.
+2609.36649	hep-ph/0101136	contrasts	low	recheck response unparseable, original label kept
+2610.03507	2602.17420	compares	medium	The citing paper notes a definitional difference in how the gap is associated with the anomalous self-energy, not a dispute with the cited paper's claims.
+2610.34276	2008.05806	contrasts	high	Citing paper reports its data-driven results differ from the cited paper's value and introduce tension with its Reggeon dominance hypothesis.
+2610.31611	2107.10248	contrasts	low	recheck response unparseable, original label kept
+2610.02313	2508.11743	contrasts	low	recheck response unparseable, original label kept
+2610.33255	2410.21260	contrasts	high	Citing paper states the elastic dijet SSA from [TARGET] is not a viable OAM observable, disputing its proposal
+2610.33255	2403.06959	contrasts	high	Citing paper states the elastic dijet SSA from [TARGET] is not a viable OAM observable, disputing its proposal
+2611.00194	2608.15347	contrasts	low	recheck response unparseable, original label kept
+2610.25936	2505.15375	uses	high	Citing paper cites the target as prior evidence that shape changes between mirror partners are unlikely, not as a claim being disputed
+2610.27546	2503.07841	contrasts	low	recheck response unparseable, original label kept
+2610.34061	2507.04939	contrasts	low	recheck response unparseable, original label kept
+2610.29154	nucl-th/0110014	contrasts	low	recheck response unparseable, original label kept
+2610.36416	1903.01653	contrasts	low	recheck response unparseable, original label kept
+2611.03086	2103.04896	contrasts	high	Citing paper asserts it finds new transport coefficients in contrast to previous studies including the target
+2611.02507	2506.12673	background	low	Context only notes the citing work omits alpha-cluster correlations, not a dispute with the cited papers' claims
+2611.02507	2504.04688	background	low	Context only notes the citing work omits alpha-cluster correlations, not a dispute with the cited papers' claims
+2610.24091	1908.06935	contrasts	low	recheck response unparseable, original label kept
+2610.26621	1505.02677	compares	high	Citing paper says its intrinsic-frame method compares initial and final state more detailedly than previous studies, a methodological difference not a dispute
+2610.26621	1212.1008	compares	high	Same context: intrinsic-frame approach offers more detailed comparison than previous studies, not an assertion that their claims are wrong
+2610.26621	1301.2826	compares	high	Fixed impact parameter simulations are done at variance with usual centrality-class simulations, a methodological choice not a dispute with the cited conclusions
+2610.37088	2005.12883	compares	high	Citing paper notes Skyrme FAM QRPA is not immediately applicable to neutron-deficient nuclei, a scope limitation rather than a dispute of its claims
+2610.37088	2005.10216	compares	high	Gogny-force alternatives are described as offering a comparable microscopic base, with only a gap in systematic coverage noted, not a dispute of their conclusions
+2610.40220	2505.11313	contrasts	low	recheck response unparseable, original label kept
+2610.40877	1512.02641	compares	high	The contrast is between holography and kinetic theory's non-hydrodynamic spectra, with the cited paper used as evidence for kinetic theory's imaginary-axis singularities, not disputed.
+2611.07869	2305.09431	contrasts	low	recheck response unparseable, original label kept
+2610.39135	2406.13818	uses	high	Cites the paper as a valuable reference for lepton-number-conserving conversion, noting its one-current responses do not apply here, which is a scope difference not a dispute with its claims
+2610.39135	2409.10581	uses	high	Cites the paper as a valuable reference for lepton-number-conserving conversion, noting its one-current responses do not apply here, which is a scope difference not a dispute with its claims
+2611.05153	2503.07405	contrasts	low	recheck response unparseable, original label kept
+2611.07518	2608.18589	compares	high	Notes a difference in implementation regime, not a dispute with the cited paper's claims
+2611.07518	2609.03434	compares	high	Notes a difference in implementation regime, not a dispute with the cited paper's claims
+2611.06707	2608.17372	contrasts	high	Citing paper explicitly says its approach keeps relative-momentum coherence in contrast to the r-expansion used in TARGET, framing TARGET's method as inadequate
+2611.06707	2009.10559	contrasts	high	Citing paper states that as opposed to TARGET it will not perform r expansion for scattering states, disputing TARGET's method
+2610.40173	2604.18259	contrasts	high	Citing paper disputes MAMI's assignment of the pion peak to 3H, arguing it originates from 7He instead
+2611.08043	hep-ph/0010207	contrasts	medium	Citing paper argues a continuously decreasing omega mass as required by VM would increase repulsive force, implying tension with VM's density scaling
+2611.08579	1608.07339	contrasts	high	Citing paper asserts prior studies neglected radiative corrections, correcting their quantitative interpretation of the peak
+2611.08579	1604.04250	contrasts	high	Citing paper asserts prior studies neglected radiative corrections, correcting their quantitative interpretation of the peak
+2610.41066	2305.07188	contrasts	low	recheck response unparseable, original label kept
+2611.07817	0812.0587	compares	high	The citing paper notes a methodological difference in the WD treatment versus GiBUU, not a claim that GiBUU's results are wrong
+2611.07817	1602.00696	compares	high	Same context: a difference in approach is described, not a dispute with the cited paper's conclusions
+2611.11422	1506.03981	contrasts	low	recheck response unparseable, original label kept
+2611.01671	1012.6026	compares	high	Different model and phase, not a dispute with the cited paper's claims
+2611.01671	1610.05886	compares	high	Notes prior finite quark mass study while restricting to massless quarks, a regime difference not a dispute
+2611.01671	1602.03952	compares	high	Notes prior finite quark mass study while restricting to massless quarks, a regime difference not a dispute
+2611.11779	nucl-th/9212001	contrasts	high	Citing paper says Dmitriev and Suzuki's large g' choice fails to predict the observed enhancement, disputing their result
+2610.38132	2605.26088	contrasts	low	recheck response unparseable, original label kept
+2611.09297	2405.14965	background	low	Context only notes prior attempts found some TMD properties absent in ChPT, no explicit dispute with the cited paper's claims
+2611.09297	2412.07717	background	low	Same thin context, no assertion that the cited paper's own results are wrong or in tension
+2611.11472	2011.01915	contrasts	high	Citing paper argues against the cited paper's justification for excluding the local vector-exchange term, asserting no scale hierarchy supports that neglect.
+2611.11472	2004.05658	contrasts	high	Citing paper disputes the cited paper's saturation treatment by showing the excluded local term belongs to the same short-distance region.
+2611.08163	2204.05568	background	low	Context only notes that the defined order parameter is not the quantity extracted from pionic atoms, a definitional clarification rather than a dispute with the cited claims
+2611.08163	nucl-ex/0211023	background	low	Same definitional clarification distinguishing the model order parameter from the pionic-atom extraction, with no assertion that the cited results are wrong
+2611.13954	2203.02758	background	low	Context is thin and the citation appears to note an open question about thermalization rather than asserting the cited paper's claims are wrong
+2611.13405	2106.11369	contrasts	low	recheck response unparseable, original label kept
+2611.19460	1901.01319	background	low	Context is truncated and only notes a restriction to small epsilon_2 without asserting the target's claims are wrong
+2611.13953	2504.19650	contrasts	high	Citing paper asserts its survival probability behavior differs from and is slower than the explicit thermal damping approach of the target, a quantitative tension in results
+2611.17717	2512.05019	background	low	Context notes prior studies lacked a CEP equation of state but does not assert their claims are wrong
+2611.17717	2512.02560	background	low	Context notes prior studies lacked a CEP equation of state but does not assert their claims are wrong
+2611.05491	2204.03381	compares	high	The citing paper distinguishes its own scope from the broader review, a difference in emphasis rather than a dispute with the target's claims.
+2611.18552	2307.02522	contrasts	low	recheck response unparseable, original label kept
+2611.16508	nucl-th/9908043	contrasts	high	Citing paper asserts the cited SU(3) analysis is restricted to two-body final states and cannot be applied to the Omega-Omega system, a limitation of the cited paper's own approach.
+2611.21807	2407.17300	contrasts	low	recheck response unparseable, original label kept
+2611.23146	2103.06817	uses	high	Target is cited as an alternative kinematical explanation, not disputed by the citing paper
+2611.08482	2412.19416	contrasts	high	Citing paper argues the dissipative part these papers neglect is not negligible and cancels hypersurface dependence, correcting their treatment
+2611.08482	2412.19400	contrasts	high	Citing paper argues the dissipative part these papers neglect is not negligible and cancels hypersurface dependence, correcting their treatment
+2611.08482	2407.12130	contrasts	high	Citing paper argues the dissipative part these papers neglect is not negligible and cancels hypersurface dependence, correcting their treatment
+2611.32712	2010.04614	compares	high	The phrase unlike in [TARGET] marks a difference in setup, not a dispute with the cited paper's claims
+2611.32712	2209.05267	compares	high	The phrase unlike in [TARGET] marks a difference in setup, not a dispute with the cited paper's claims
+2611.13234	2610.13633	contrasts	high	Citing paper says its clustering model departs from the monotonic A dependence assumed in the cited global nPDF analyses
+2611.13234	1009.5666	contrasts	high	Citing paper argues SRC and mean-field pictures disagree on cause and proposes clustering as the better explanation, disputing the cited SRC interpretation
+2611.38454	2405.02847	compares	high	Cold-atom imaging is cited as a different regime, not a dispute with its claims
+2611.38454	2308.09699	compares	high	Cited as an example of direct v2 imaging in cold atoms, a methodological difference
+2611.38454	2611.05028	compares	high	Used to illustrate cold-atom capability, not to contradict its results
+2611.32516	2503.20765	contrasts	low	recheck response unparseable, original label kept
+2611.26404	1406.5984	background	low	Context describes prior limitation of approaches to odd nuclei, not a dispute with the cited papers' claims
+2611.26404	1809.04287	background	low	Context describes prior limitation of approaches to odd nuclei, not a dispute with the cited papers' claims
+2611.37902	2603.09912	contrasts	low	recheck response unparseable, original label kept
+2611.19789	1903.07706	compares	high	The citing paper notes its on-shell treatment differs from JETSCAPE's explicit high-virtuality evolution, a methodological difference rather than a dispute of JETSCAPE's claims.
+2611.09246	2409.09022	contrasts	medium	Citing paper suggests widespread use of the relaxation-time approximation as representative may have obscured the range of quasihydrodynamic phenomena, implying a limitation of the cited approach
+2611.09246	2403.17769	contrasts	medium	Citing paper suggests widespread use of the relaxation-time approximation as representative may have obscured the range of quasihydrodynamic phenomena, implying a limitation of the cited approach
+2611.09246	2506.15531	contrasts	medium	Citing paper suggests widespread use of the relaxation-time approximation as representative may have obscured the range of quasihydrodynamic phenomena, implying a limitation of the cited approach
+2612.06247	1306.6939	compares	high	The citing paper distinguishes its flavor-singlet sigma term from the light-quark sigma term studied in the target, a difference in quantity rather than a dispute
+2612.02880	2404.04412	uses	high	Citing paper uses the cited results as insufficiently precise input, not as a claim being disputed
+2612.02671	2310.10787	contrasts	high	Citing paper asserts target's posterior favors increasing shear with chemical potential, opposite to its own results
+2611.34355	0805.1268	contrasts	high	Citing paper says theoretical efforts questioned the reported two-proton decay, and its own measurements rule it out, disputing the cited paper's explanation
+astro-ph/9811193	astro-ph/9712304	background	low	No citation context extracted from the citing paper's tex, so no dispute with the target can be established
+2611.41320	2608.17737	contrasts	high	Citing paper asserts the cutoff stability found for neutral chi_cJ does not extend to charged baryons, a tension with the cited paper's conclusion.
+2611.40963	1612.09218	uses	high	Citing paper notes prior calculations used energy-independent couplings, a methodological difference not a dispute with the cited claims
+2611.40963	2610.00484	uses	high	Citing paper notes prior calculations used energy-independent couplings, a methodological difference not a dispute with the cited claims
+2611.40963	1208.6474	uses	high	Citing paper notes prior calculations used energy-independent couplings, a methodological difference not a dispute with the cited claims
+2611.40963	2005.11321	uses	high	Citing paper notes prior calculations used energy-independent couplings, a methodological difference not a dispute with the cited claims
+2612.07631	1509.06738	compares	high	Contrast is between SPH and grid-based Eulerian methods, not a dispute with the cited paper's claims
+2612.07631	1609.03042	compares	high	Contrast is between SPH and grid-based Eulerian methods, not a dispute with the cited paper's claims
+2612.07488	2611.09788	contrasts	low	recheck response unparseable, original label kept
+2612.03932	1802.05168	compares	high	Different sign convention for B field is a neutral convention difference, not a dispute about claims
+2612.03932	2301.00722	compares	high	Contrast notes different chiral order of the potential, a methodological difference rather than a dispute
+2612.07118	hep-ph/0104282	contrasts	low	recheck response unparseable, original label kept
+2611.17139	nucl-th/0307072	compares	high	Citing paper describes its own simultaneous treatment of N and Roper dynamics versus prior separate treatment, a methodological difference not a dispute of the cited results
+2611.17139	nucl-th/0608051	uses	high	Cited EBAC/ANL-Osaka work is listed as an approach that includes rho dynamics, used as background for the novelty claim
+2611.17139	1610.01422	uses	high	Cited lattice QCD paper provides the finite-volume spectrum that the citing paper aims to eventually address, not disputed
+2611.17139	0909.1356	uses	high	EBAC approach is cited as containing certain channels, used to set up the citing paper's novel three-body channel
+2611.17139	nucl-th/9911080	uses	high	JBW work is cited as including rho dynamics, used as prior approach in setting up the novelty claim
+2612.00729	2010.10774	contrasts	low	recheck response unparseable, original label kept
+2612.04528	2308.03356	contrasts	high	Citing paper argues the relativistic treatment does not resolve the UV sensitivity issue, disputing the cited papers' claim that g_NN is unnecessary at LO.
+2612.04528	2505.24121	contrasts	high	Citing paper argues the relativistic treatment does not resolve the UV sensitivity issue, disputing the cited papers' claim that g_NN is unnecessary at LO.
+2612.04241	hep-th/0003082	contrasts	high	Citing paper asserts ExEP is violated in pQCD, directly contradicting the cited paper's claim that EP holds separately for quarks and gluons
+2611.17801	1503.03313	compares	high	Citing paper describes its own parton-shower radiation scheme as different from the LBT model's higher-twist gluon-emission spectrum, a methodological difference not a dispute
+2611.17801	1302.5874	compares	high	Same context contrasts radiation implementation methods with LBT, not a claim that LBT results are wrong
+2611.17801	1703.00822	compares	high	LBT cited only as the model using a separate higher-twist emission spectrum, a neutral methodological comparison
+2611.17801	1605.06447	compares	high	Methodological difference in how medium-induced radiation is generated, no assertion of error in LBT
+2611.17801	1006.2893	compares	high	LBT referenced as an alternative modeling approach for radiation, not disputed on its conclusions
+2611.40677	2304.06161	contrasts	high	Citing paper states its IREE gluon anomalous dimensions disagree with the revised helicity evolution from four loops on, a real tension with the cited paper's results.
+2611.40677	2204.11898	contrasts	high	Citing paper asserts disagreement from four loops on between its IREE and the revised helicity evolution of this cited paper.
+2612.00467	1401.8259	uses	medium	Cited as part of the discrepancy between HAL QCD and FV QC methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1705.09239	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1707.08800	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1810.03416	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	hep-lat/0703009	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1812.08539	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1508.00886	contrasts	high	Citing paper asserts this paper's results are likely plagued by uncontrolled systematic uncertainties from off-diagonal correlators
+2612.00467	1805.02365	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1607.06371	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+2612.00467	1703.07210	uses	medium	Cited as part of the discrepancy between methods, resolved by hermitian correlators, not a dispute with this paper's own claims
+nucl-th/9703041	nucl-th/9703006	contrasts	high	Citing paper disputes Ahmad et al. claim of no sharp peaks by showing positive evidence for a peak near 790 keV
+nucl-th/0610058	nucl-th/9709019	compares	high	The contrast is with previous symmetric nuclear matter calculations, a difference in regime, not a dispute with the cited paper's claims
+astro-ph/9610250	nucl-th/9608045	background	low	Context only describes Cumming and Haxton's proposed 3He flow without asserting their claims are wrong or in tension
+nucl-th/9802039	nucl-th/9610041	contrasts	low	recheck response unparseable, original label kept
+nucl-th/0207033	nucl-th/9411014	contrasts	high	Citing paper notes Mull and Holinde give a different value for the f0/a0 coupling ratio, a quantitative tension with its own mixing analysis.
+nucl-th/0701095	nucl-th/0307049	background	low	Context notes prior authors imposed axial and reflection symmetries but does not assert their claims are wrong or in tension
+nucl-th/0001011	nucl-th/9801043	uses	high	Target cited as a standard relativistic potential parameterization whose conventional transport model fails to explain FOPI flow, not a dispute with target's own claims
+nucl-th/0312087	nucl-th/9710044	contrasts	low	recheck response unparseable, original label kept
+nucl-th/0402009	nucl-th/9710044	contrasts	low	recheck response unparseable, original label kept
+nucl-th/9611042	nucl-th/9606028	uses	medium	Citing paper cites target as substantiating that dilepton spectral shape is incompatible with free meson form factors, supporting its own dropping mass scenario
+nucl-th/9903009	nucl-th/9712069	compares	high	Citing paper notes UrQMD with dropping masses and broadening could not describe DLS data, a neutral comparison of model performance, not a dispute with the cited paper's own claims.
+nucl-th/0008037	nucl-th/9712069	compares	high	Citing paper notes UrQMD with dropping masses and broadening could not describe new DLS data, a neutral comparison of model performance not a dispute with its own claims
+hep-ph/0510372	nucl-th/9807026	compares	medium	The citing paper notes that implementing the infrared enhancement as in the cited model is not mandatory, a methodological difference rather than a claim that the cited results are wrong.
+hep-ph/0510372	nucl-th/0007054	compares	medium	The citing paper notes that implementing the infrared enhancement as in the cited model is not mandatory, a methodological difference rather than a claim that the cited results are wrong.
+hep-ph/0510372	nucl-th/9812063	compares	medium	The citing paper notes that implementing the infrared enhancement as in the cited model is not mandatory, a methodological difference rather than a claim that the cited results are wrong.
+hep-ph/0510372	nucl-th/0005064	compares	medium	The citing paper notes that implementing the infrared enhancement as in the cited model is not mandatory, a methodological difference rather than a claim that the cited results are wrong.
+hep-ph/0510372	nucl-th/0412058	compares	medium	The citing paper notes that implementing the infrared enhancement as in the cited model is not mandatory, a methodological difference rather than a claim that the cited results are wrong.
+nucl-th/0010071	nucl-th/0008050	contrasts	low	recheck response unparseable, original label kept

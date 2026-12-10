@@ -12,8 +12,11 @@ Theoretical approaches span ab initio methods and phenomenological models. The i
 
 Open questions center on the role of sub-nucleonic degrees of freedom and the quantification of theoretical uncertainties. The meson cloud dressing, explored in studies of baryon decuplet to octet transitions, is shown to be crucial for describing experimental decay widths, yet its precise contribution remains under investigation. The effective field theory for nuclear vibrations, developed with quantified uncertainties from Bayesian statistics, suggests a systematic path forward for describing spectra and transitions in vibrational nuclei. The emergence of rotational bands from ab initio no-core configuration interaction calculations in beryllium isotopes also raises questions about the microscopic origin of collective motion.
 
-**Papers:** 103 (showing first 100 of 103)
+**Papers:** 106 (showing first 100 of 106)
 
+- [2610.42015](../papers/2610.42015.md) (2026) [2] Algebraic models of alpha-cluster nuclei
+- [2610.29799](../papers/2610.29799.md) (2026) [2] B$_{4/2}$ anomaly related to the shape coexistence in $^{94}$Zr
+- [2608.06281](../papers/2608.06281.md) (2026) [2] Benchmarking electromagnetic observables in angular-momentum projected Hartree-Fock
 - [2605.13903](../papers/2605.13903.md) (2026) [2] Radiative decays of the 1$P$, 1$D$, 2$S$, and 2$P$ $Λ_c$ and 1$D$, 2$S$, and 2$P$ $Ξ_c$ charmed baryons
 - [2512.11515](../papers/2512.11515.md) (2025) [2] An anlaysis on $J/ψ\toπ^0γ^*$ within resonance chiral theory
 - [2512.07601](../papers/2512.07601.md) (2025) [2] Generalised Bohr Hamiltonian for Gogny interactions
@@ -111,6 +114,3 @@ Open questions center on the role of sub-nucleonic degrees of freedom and the qu
 - [nucl-th/9307001](../papers/nucl-th_9307001.md) (0000) [2] nucl-th/9307001
 - [nucl-th/9409016](../papers/nucl-th_9409016.md) (0000) [1] nucl-th/9409016
 - [nucl-th/9508006](../papers/nucl-th_9508006.md) (0000) [2] nucl-th/9508006
-- [nucl-th/9606049](../papers/nucl-th_9606049.md) (0000) [2] nucl-th/9606049
-- [nucl-th/9608055](../papers/nucl-th_9608055.md) (0000) [2] nucl-th/9608055
-- [nucl-th/9804071](../papers/nucl-th_9804071.md) (0000) [2] nucl-th/9804071

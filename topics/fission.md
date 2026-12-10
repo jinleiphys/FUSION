@@ -14,8 +14,73 @@ The primary theoretical framework for modern fission studies is nuclear density 
 
 Active directions include the direct imaging of nuclear shapes in high-energy collisions, as proposed by Giacalone et al., which connects ground-state deformations to collective flow observables. Open questions involve the role of superfluidity in fission dynamics and neutron star matter, reviewed by Dean and Hjorth-Jensen, and the connection between nucleon-nucleon short-range correlations and the EMC effect, as analyzed by Hen et al. The slow fission dynamics observed in recent real-time simulations, where collective inertia plays a negligible role, challenges previous theoretical expectations and motivates further study of energy dissipation and fragment formation.
 
-**Papers:** 1446 (showing first 100 of 1446)
+**Papers:** 1520 (showing first 100 of 1520)
 
+- [2612.06686](../papers/2612.06686.md) (2026) [2] A Tour of Nuclear Density Functional Theory: Foundations and Frontiers
+- [2612.07104](../papers/2612.07104.md) (2026) [1] Identical orbital distributions, distinct spin correlations: a test of cold nuclear fission
+- [2612.03348](../papers/2612.03348.md) (2026) [1] Quantum-to-thermal crossover of fission-fragment spin correlations in the cold axial scission model
+- [2612.02698](../papers/2612.02698.md) (2026) [2] Shell Model Methods, Statistical Nuclear Reactions, and Beta-delayed Neutron Emission
+- [2611.41227](../papers/2611.41227.md) (2026) [1] Spin correlations of primary fission fragments: zero-point transverse motion and the angular-momentum reservoir
+- [2611.36702](../papers/2611.36702.md) (2026) [2] Kilonova Signatures of Nuclear Mass Model and Composition Variations
+- [2611.34413](../papers/2611.34413.md) (2026) [1] Large-scale fission properties with BSkG3 I : fission paths and spontaneous fission half-lives
+- [2611.32599](../papers/2611.32599.md) (2026) [1] Total kinetic energy of fission fragments within time-dependent density functional theory: role of particle-number proje...
+- [2611.33379](../papers/2611.33379.md) (2026) [1] Probabilistic Machine Learning for Total Kinetic Energy Distributions in Neutron-Induced Fission
+- [2611.30370](../papers/2611.30370.md) (2026) [2] Non-Equilibrium Steady States in Nucleosynthesis
+- [2611.25899](../papers/2611.25899.md) (2026) [1] Light-particle emission in nucleon-induced fission of $^{235,238}$U at energies from 10 MeV to 1 GeV
+- [2611.13953](../papers/2611.13953.md) (2026) [2] Formation of superheavy elements 119 and 120 in the $^{50}$Ti+$^{249}$Bk and $^{50}$Ti+$^{249}$Cf reactions: dinuclear s...
+- [2611.10452](../papers/2611.10452.md) (2026) [1] Role of the scission-line structure in the formation of the fragment-mass distribution in $^{180}$Hg fission
+- [2611.09099](../papers/2611.09099.md) (2026) [2] Flat "Island of Stability" of Superheavy Nuclei
+- [2610.40907](../papers/2610.40907.md) (2026) [2] The Importance of Curium-250 to the $γ$-Ray Signature of $r$-Process Remnants
+- [2610.38390](../papers/2610.38390.md) (2026) [3] Glauber Description of Reaction Cross Sections with Bogoliubov Many-Body Wave Functions
+- [2610.37088](../papers/2610.37088.md) (2026) [1] Systematic calculations of β-delayed fission probabilities using a microscopic framework
+- [2610.35424](../papers/2610.35424.md) (2026) [1] Nuclear fission: from fundamentals to frontiers
+- [2610.32047](../papers/2610.32047.md) (2026) [2] A Unified Model for Radioactive Signatures and Source Identifiability in Neutron Star Mergers
+- [2610.28044](../papers/2610.28044.md) (2026) [1] Thermal Subspace Projection Resolves Particle-Energy Sharing in Entangled Fission
+- [2610.24444](../papers/2610.24444.md) (2026) [2] ECC3: a global model for evaporation residue cross sections in the synthesis of superheavy nuclei
+- [2610.20550](../papers/2610.20550.md) (2026) [3] Prospects for modelling odd and odd-odd nuclei using energy density functionals
+- [2610.18212](../papers/2610.18212.md) (2026) [1] Exact solution of adiabatic time dependent Hartree-Fock-Bogoliubov inertia for fission
+- [2610.11311](../papers/2610.11311.md) (2026) [1] The effect of the coupling between the neutron multiplicity and the fission competition on the evaporation residue cross...
+- [2610.05088](../papers/2610.05088.md) (2026) [1] Sensitivity of fission barrier heights to nuclear matter properties
+- [2610.02761](../papers/2610.02761.md) (2026) [1] Precise description of spontaneous fission half-lives of Rutherfordium isotopes within the relativistic Hartree-Bogoliub...
+- [2610.03018](../papers/2610.03018.md) (2026) [1] Energy-Resolved Spin and Parity Distributions of Fission Fragments
+- [2610.03270](../papers/2610.03270.md) (2026) [1] Total angular momentum distributions of fission fragments at scission in a 2-center basis
+- [2609.38711](../papers/2609.38711.md) (2026) [3] Advancing Nuclear Physics with Machine Learning and Artificial Intelligence
+- [2609.35105](../papers/2609.35105.md) (2026) [1] Modelling fission with microscopic input: excitation-energy-dependent fission paths for neutron-induced reactions
+- [2609.29969](../papers/2609.29969.md) (2026) [3] Rapid Uncertainty Quantification on a Latent Field using Fisher Information
+- [2609.27737](../papers/2609.27737.md) (2026) [2] Shell structure and spontaneous decay of superheavy $Z=124$ isotopes with the deformed relativistic Hartree-Bogoliubov t...
+- [2609.28259](../papers/2609.28259.md) (2026) [1] Fission Evaluation Tools and Analytics (FETA)
+- [2609.25621](../papers/2609.25621.md) (2026) [2] The Quest for Superheavy Nuclei: A Theoretical Perspective
+- [2609.25888](../papers/2609.25888.md) (2026) [2] Machine-learning modeling of nuclear collective observables and low-lying spectra
+- [2609.12739](../papers/2609.12739.md) (2026) [2] Microscopic description of spin distributions in multinucleon tranfer reactions
+- [2609.11100](../papers/2609.11100.md) (2026) [1] Fission Modes and Fragment Shell Structures in $^{258}$Md$^*$ from Six-Dimensional Langevin Calculations
+- [2609.11103](../papers/2609.11103.md) (2026) [1] Classification of fission modes in $^{236}$U using a six-dimensional Langevin approach
+- [2609.11425](../papers/2609.11425.md) (2026) [2] Gogny interaction from beginnings to current challenges
+- [2609.11485](../papers/2609.11485.md) (2026) [2] From Superfluid Coherence to High-$K$ Fragment Channels at Nuclear Scission
+- [2609.04742](../papers/2609.04742.md) (2026) [2] FUSION: a skill-based research agent for publicly obtainable nuclear-physics codes
+- [2609.03240](../papers/2609.03240.md) (2026) [1] Quantum Complexity in Nuclear Scattering and Fission Dynamics
+- [2609.01366](../papers/2609.01366.md) (2026) [3] Science of Nuclear Fusion: Insights and Ideas
+- [2609.00303](../papers/2609.00303.md) (2026) [3] A Data-Driven Model for $r$-Process Production Patterns
+- [2608.26207](../papers/2608.26207.md) (2026) [2] Frontier Questions and Emerging Directions in Nuclear Science and Technology
+- [2608.11961](../papers/2608.11961.md) (2026) [2] Calculation of tetraneutron-induced reaction cross sections with optical and Hauser-Feshbach statistical models
+- [2608.12120](../papers/2608.12120.md) (2026) [1] Spatial Entanglement Entropy in Nuclear Fission
+- [2608.12199](../papers/2608.12199.md) (2026) [1] Impact of perturbative tensor interactions on the spontaneous fission half-lives of superheavy nuclei
+- [2608.10904](../papers/2608.10904.md) (2026) [3] Monsters and neutron stars
+- [2608.11347](../papers/2608.11347.md) (2026) [3] Nuclear level density studied in odd-mass nuclei in the framework of the projected shell model
+- [2608.08875](../papers/2608.08875.md) (2026) [1] Large Amplitude Collective Motion and Dissipation in the Ground State and the First Isomeric Wells in the Neutron-Induce...
+- [2608.07121](../papers/2608.07121.md) (2026) [1] Microscopic description of the fission process including intrinsic excitations. Part I: 240Pu adiabatic and asymmetric f...
+- [2608.07131](../papers/2608.07131.md) (2026) [1] Microscopic description of the fission process including intrinsic excitations. Part II: 240Pu excited and asymmetric fi...
+- [2608.07137](../papers/2608.07137.md) (2026) [1] Microscopic description of the fission process including intrinsic excitations. Part III: 240Pu fission dynamics along 1...
+- [2608.05476](../papers/2608.05476.md) (2026) [2] TITAN mass measurements of neutron-rich Cs, Ba and r-process lanthanide abundances
+- [2608.01769](../papers/2608.01769.md) (2026) [3] Quantum Simulation of Nuclear Shell Model Using GCM-Based Methods on NISQ Devices
+- [2608.02220](../papers/2608.02220.md) (2026) [1] An exact time-dependent generator coordinate method with projection for spontaneous fission reactions
+- [2608.00389](../papers/2608.00389.md) (2026) [3] Constraining tensor force terms with the charge radii difference of mirror-pair nuclei
+- [2607.26546](../papers/2607.26546.md) (2026) [3] Intruder-driven mirror energy differences between $^{29}$Cl and $^{29}$Mg studied with antisymmetrized molecular dynamic...
+- [2607.24156](../papers/2607.24156.md) (2026) [1] Microscopic Spin-Parity Distributions of Fission Fragments
+- [2607.18511](../papers/2607.18511.md) (2026) [2] Influence of the Exit Channel in $^{235}$U(n,f) and $^{239}$Pu(n,f) Reactions in Time-Dependent Density Functional Theor...
+- [2607.17238](../papers/2607.17238.md) (2026) [3] Chemonuclear Transmutation and Noble Metal Synthesis
+- [2607.14776](../papers/2607.14776.md) (2026) [3] Responses of multiparticle observables to multidimensional nuclear deformation in relativistic heavy-ion collisions
+- [2607.10433](../papers/2607.10433.md) (2026) [2] Emulating Density Functional Theory Calculations via Empirical Interpolation
+- [2607.04148](../papers/2607.04148.md) (2026) [1] Evaluation of U-235 and U-238 Fission Product Yields Using Bayesian Neural Networks: Comparison of Baseline and Physics-...
 - [2606.15440](../papers/2606.15440.md) (2026) [2] Fast-reactor neutron sources in evaluated nuclear data library validation
 - [2606.12681](../papers/2606.12681.md) (2026) [3] Analytic calculator for determination of $γ$-ray angular distribution coefficients and tensors in aligned and partially-...
 - [2606.09656](../papers/2606.09656.md) (2026) [2] Angular and Kinetic Properties of Scission Neutrons within Time-dependent Density Functional Theory
@@ -46,73 +111,8 @@ Active directions include the direct imaging of nuclear shapes in high-energy co
 - [2604.07982](../papers/2604.07982.md) (2026) [3] Memory effect on the heavy quark dynamics in hot QCD matter
 - [2604.04350](../papers/2604.04350.md) (2026) [1] Generation of fission yield covariance matrices and its application in uncertainty analysis of decay heat
 - [2603.29100](../papers/2603.29100.md) (2026) [1] Multi-task deep neural network for predicting both nuclear fission yields and their experimental errors in peak-shaped d...
+- [2603.22699](../papers/2603.22699.md) (2026) [2] \textit{Ab initio} calculations of first-forbidden $β$ transitions in the reactor antineutrino anomaly
 - [2603.22788](../papers/2603.22788.md) (2026) [2] Production probability of super-heavy nuclei in fusion
 - [2603.16580](../papers/2603.16580.md) (2026) [1] Fission mode identification in the 180Hg region: derivative analysis approach
 - [2603.13164](../papers/2603.13164.md) (2026) [3] Parameter adjustment of nuclear leading-order local pairing energy density functionals
 - [2603.10304](../papers/2603.10304.md) (2026) [3] Effective theory of surface oscillations in self-bound superfluid droplets
-- [2603.09360](../papers/2603.09360.md) (2026) [2] Microscopic Investigation of Fusion and Quasifission Dynamics
-- [2603.04789](../papers/2603.04789.md) (2026) [3] Bayesian Learning of (n,p) Reaction Cross Sections with Quantified Uncertainties
-- [2603.03519](../papers/2603.03519.md) (2026) [1] Microscopic description of cluster radioactivity fission valleys along isotopic and isotonic chains
-- [2603.01794](../papers/2603.01794.md) (2026) [1] Sensitivity of Isotopic Fission Yields in Actinides to the Macroscopic Liquid-Drop Model: LSD vs ISOLDA
-- [2602.23642](../papers/2602.23642.md) (2026) [2] Particle number projected energies at finite temperature
-- [2602.24175](../papers/2602.24175.md) (2026) [2] Theoretical Studies of alpha Clustering in Nuclei and Beyond
-- [2602.21692](../papers/2602.21692.md) (2026) [1] Isotope-Resolved Ba and Xe Yields in Actinide Fission and Correlated Heavy--Light Fragment Systematics
-- [2602.22464](../papers/2602.22464.md) (2026) [3] The 2027-2034 Vision for Nuclear Physics in Canada, with an outlook to 2041
-- [2602.06580](../papers/2602.06580.md) (2026) [3] Quasi-elastic scattering for the nuclear ground state structure: An intriguing case of $^{30}$Si
-- [2602.01808](../papers/2602.01808.md) (2026) [2] Physics Informed Bayesian Machine Learning of Sparse and Imperfect Nuclear Data
-- [2601.21317](../papers/2601.21317.md) (2026) [2] Competing decay modes and stability analysis of superheavy nuclei with Z = 120 using relativistic mean-field approach
-- [2601.20329](../papers/2601.20329.md) (2026) [2] From first to second minimum: Parity-dependent level densities in $^{240,242}$Pu
-- [2601.18488](../papers/2601.18488.md) (2026) [2] Probability distribution of observables from a Bogoliubov vacuum projected onto good particle number: application to sci...
-- [2601.18688](../papers/2601.18688.md) (2026) [2] First observation of multi-phonon $γ$-vibrations in an odd-odd nuclear system
-- [2601.16600](../papers/2601.16600.md) (2026) [2] Nuclear molecule of heavy nuclei
-- [2601.13667](../papers/2601.13667.md) (2026) [3] Pairing correlations, orientations and quantum fluctuations in one- and two-nucleon transfer reactions at sub-barrier en...
-- [2601.09993](../papers/2601.09993.md) (2026) [2] Average pairing correlation properties and effective pairing residual interactions
-- [2601.10052](../papers/2601.10052.md) (2026) [3] Revisiting the nuclear island of negative hexadecapole deformations in A$\approx$180 mass region: focusing on moments of...
-- [2601.05935](../papers/2601.05935.md) (2026) [2] Gravitational Ionization by Schwarzschild Primordial Black Holes
-- [2601.05968](../papers/2601.05968.md) (2026) [2] Skyrme-Hartree-Fock-Bogoliubov mass models on a 3D mesh: V. The N2LO extension of the Skyrme EDF
-- [2601.03804](../papers/2601.03804.md) (2026) [2] Improved microscopic nuclear level densities within the triaxial Hartree-Fock-Bogoliubov plus combinatorial method
-- [2601.01151](../papers/2601.01151.md) (2026) [1] Microscopic Description of Rotational Nuclear Fission Elucidates Fragment Spin Generation and Scission Mechanism
-- [2512.21453](../papers/2512.21453.md) (2025) [1] Spontaneous fission half-lives for heavy and super-heavy nuclei from phenomenological models
-- [2512.21619](../papers/2512.21619.md) (2025) [1] Shell effects in quasifission toward $^{180} \mathrm{Hg}$: insights into fission asymmetric modes
-- [2512.19254](../papers/2512.19254.md) (2025) [1] Probing the delicate balance of the spontaneous fission instability in sub-μs superheavy nucleus 252Rf
-- [2512.12866](../papers/2512.12866.md) (2025) [3] Local Quantum Friction with Pairing: Unitary Dissipation in Large Fermi Systems
-- [2512.11212](../papers/2512.11212.md) (2025) [1] Correlated fission fragment spin dynamics
-- [2512.04739](../papers/2512.04739.md) (2025) [1] Static Fission Properties of Even-Even Actinides within the Warsaw Macroscopic-Microscopic Model Using Fourier-over-Sphe...
-- [2512.03776](../papers/2512.03776.md) (2025) [3] Impact of octupole deformation on the nuclear electromagnetic response
-- [2512.04206](../papers/2512.04206.md) (2025) [3] Nucleon Short-Range Correlations and High-Momentum Dynamics: Implications on the Equation of State of Dense Matter
-- [2512.01808](../papers/2512.01808.md) (2025) [3] Pair Transfer and Reaction Dynamics in $^{40,48}$Ca + $^{96}$Zr Collisions Below the Coulomb Barrier
-- [2512.02207](../papers/2512.02207.md) (2025) [1] Uncertainty Principle and Angular Momentum Generation in Microscopic Fission Models
-- [2511.18896](../papers/2511.18896.md) (2025) [2] Impact of finite-range spin-orbit and tensor terms in Gogny EDF
-- [2511.18337](../papers/2511.18337.md) (2025) [2] Systematic investigation on the superheavy nucleus formation in the reactions of $^{48}$Ca, $^{50}$Ti, $^{51}$V and $^{5...
-- [2511.09359](../papers/2511.09359.md) (2025) [3] Nuclear surface energy solving Hartree-Fock equations with Gogny interactions using Lagrange mesh
-- [2511.02999](../papers/2511.02999.md) (2025) [2] Large-Scale Calculations of $β$-Decay Rates and Implications for $r$-Process Nucleosynthesis
-- [2510.24946](../papers/2510.24946.md) (2025) [1] Updating GEANIE $^{239}$Pu prompt $γ$-ray experimental data using modern Hauser-Feshbach fission fragment decay model
-- [2510.22382](../papers/2510.22382.md) (2025) [2] Investigation of evaluated nuclear data in the prediction of inherent neutron sources
-- [2510.21102](../papers/2510.21102.md) (2025) [3] Paths to Superheavy Nuclei
-- [2510.19291](../papers/2510.19291.md) (2025) [1] Kinetic energy of fission fragments within a dynamical model
-- [2510.20014](../papers/2510.20014.md) (2025) [2] Nuclear Fragmentation at the Future Electron-Ion Collider
-- [2510.18205](../papers/2510.18205.md) (2025) [1] Neutron emission during fission and its impact on fission-fragment mass distribution studied by Langevin model
-- [2510.10896](../papers/2510.10896.md) (2025) [3] Laser-assisted α decay of actinide nuclei in bichromatic fields
-- [2510.10741](../papers/2510.10741.md) (2025) [3] Cluster and Halo Structures of Light Nuclei within the NUCLEI-PACK Framework
-- [2510.08560](../papers/2510.08560.md) (2025) [3] Gamma-Ray Spectra of $R$-Process Nuclei
-- [2510.06701](../papers/2510.06701.md) (2025) [1] Excitation energy of fission fragments within nuclear time-dependent density functional theory
-- [2510.07410](../papers/2510.07410.md) (2025) [3] Superfluidity in Fermi systems within the framework of Density Functional Theory
-- [2510.05953](../papers/2510.05953.md) (2025) [3] Low lying isomers in the region of superheavy nuclei
-- [2509.26571](../papers/2509.26571.md) (2025) [2] Nuclear state and level densities of actinides with the shell-model Monte Carlo
-- [2509.22006](../papers/2509.22006.md) (2025) [1] Isoenergetic description of induced fission pathways within energy-density functional theory
-- [2509.18914](../papers/2509.18914.md) (2025) [2] Stochastic Mean-Field Theory and Applications to Multinucleon Transfer and Kinetic Energy Dissipation Processes in Heavy...
-- [2509.13750](../papers/2509.13750.md) (2025) [3] Global Trends of Nuclear Radii and Binding Energies from the NUCLEI-PACK Framework
-- [2509.00267](../papers/2509.00267.md) (2025) [3] Multi-messengers from the radioactive decay of $r$-process nuclei
-- [2508.19474](../papers/2508.19474.md) (2025) [2] Reducing parametric uncertainties through information geometry methods
-- [2508.16240](../papers/2508.16240.md) (2025) [1] Accurate spontaneous fission half-lives from a microscopic large-scale nuclear structure model
-- [2508.08616](../papers/2508.08616.md) (2025) [1] Impact of shape coexistence on the symmetric to asymmetric fission mode transition in Th isotopes
-- [2508.07266](../papers/2508.07266.md) (2025) [3] Constraints on the Variation of the QCD Interaction Scale $Λ_{\text{QCD}}$
-- [2508.06067](../papers/2508.06067.md) (2025) [2] Examining potential energy surface through Chebyshev shape parametrization
-- [2507.21806](../papers/2507.21806.md) (2025) [2] Shape evolution in neutron-rich odd-even $^{105-109}$Nb isotopes
-- [2507.17955](../papers/2507.17955.md) (2025) [3] Constraints on millicharged particles from nuclear gamma-decays
-- [2507.05208](../papers/2507.05208.md) (2025) [3] Extraction of ground-state nuclear deformations from ultra-relativistic heavy-ion collisions: Nuclear structure physics ...
-- [2507.01451](../papers/2507.01451.md) (2025) [1] Bremsstrahlung emission accompanying ternary fission of \isotope[252]{Cf}
-- [2507.02191](../papers/2507.02191.md) (2025) [1] Muon-induced fission as a probe of the underlying dynamics in nuclear fission
-- [2507.00450](../papers/2507.00450.md) (2025) [1] Shell effects in quasi-fission for calcium induced reactions forming thorium isotopes
-- [2507.00664](../papers/2507.00664.md) (2025) [1] Microscopic pairing in fission dynamics
-- [2507.00758](../papers/2507.00758.md) (2025) [3] Collectivity of rotational motion in $^{220}$Rn and $^{226}$Ra

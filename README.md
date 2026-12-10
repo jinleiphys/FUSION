@@ -1,6 +1,6 @@
 # kb-wiki: what these pages are, and where they come from
 
-This directory holds 61,167 generated pages: 61,059 paper pages, one per paper in
+This directory holds 63,165 generated pages: 63,057 paper pages, one per paper in
 the arXiv nucl-th corpus, and 108 topic pages. Citation and relation layers join
 the pages. FUSION ships the whole directory so literature searches can run
 offline.

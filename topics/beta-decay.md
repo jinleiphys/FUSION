@@ -14,8 +14,30 @@ The main theoretical approaches combine nuclear structure models with effective 
 
 Active directions include determining the short-range operator contribution to neutrinoless double-beta decay, which is missing in current calculations and requires matching to lattice QCD or chiral symmetry relations. The development of exascale computing promises a predictive theory of nuclear structure rooted in QCD with quantifiable uncertainties, directly impacting searches for neutrinoless double-beta decay and dark matter. Future work also focuses on probing novel scalar and tensor interactions from neutron and nuclear decays, and on improving the accuracy of antineutrino spectra from reactors by addressing higher-order corrections like weak magnetism.
 
-**Papers:** 842 (showing first 100 of 842)
+**Papers:** 869 (showing first 100 of 869)
 
+- [2612.07488](../papers/2612.07488.md) (2026) [2] Missing $L_3$-Shell Electron Capture of $^{123}$Te and the Breakdown of Lepton-Nucleus Factorization
+- [2612.04528](../papers/2612.04528.md) (2026) [1] Neutrinoless double beta decay: an Effective Field Theory perspective
+- [2611.34804](../papers/2611.34804.md) (2026) [2] QED corrections to neutron and nuclear $β$-decay at order $α^2$
+- [2611.12801](../papers/2611.12801.md) (2026) [2] Isospin violation and the neutron weak magnetic moment
+- [2610.36218](../papers/2610.36218.md) (2026) [1] Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei
+- [2610.32947](../papers/2610.32947.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at n...
+- [2610.18062](../papers/2610.18062.md) (2026) [1] Covariant approach to allowed beta decay
+- [2609.16543](../papers/2609.16543.md) (2026) [2] The chiral filter
+- [2609.07453](../papers/2609.07453.md) (2026) [2] Reduced Order Modelling for Nuclear Linear Response and the Incompressibility of Pb-208
+- [2609.05640](../papers/2609.05640.md) (2026) [2] Measurement of the $^{99}$Tc $β$ spectrum with Silicon Drift Detectors
+- [2608.22845](../papers/2608.22845.md) (2026) [1] $Δ$ resonance contributions to QED radiative corrections in neutron and inverse beta decay
+- [2608.22369](../papers/2608.22369.md) (2026) [2] Long-range scalar interactions in the effective field theory approach to $0νββ$
+- [2608.16107](../papers/2608.16107.md) (2026) [2] Unfolding the low-energy reactor neutrino flux from CE$ν$NS data with a finite Dirac sum
+- [2607.24684](../papers/2607.24684.md) (2026) [2] Two-neutrino double-weak decays of $^{126}$Xe and $^{134}$Xe from different many-body methods
+- [2607.04148](../papers/2607.04148.md) (2026) [2] Evaluation of U-235 and U-238 Fission Product Yields Using Bayesian Neural Networks: Comparison of Baseline and Physics-...
+- [2606.31107](../papers/2606.31107.md) (2026) [1] Direct Calculation of the Two-Neutrino Double-Beta Decay Rate Including the Full Lepton-Energy Dependence
+- [2606.28224](../papers/2606.28224.md) (2026) [1] Efficient calculation of two-neutrino double-beta-decay nuclear matrix elements
+- [2606.26926](../papers/2606.26926.md) (2026) [1] Challenging chiral EFT with tritium beta decay
+- [2606.25486](../papers/2606.25486.md) (2026) [1] The renormalization of the shell-model neutrinoless double-beta decay operator starting from effective field theory at l...
+- [2606.26097](../papers/2606.26097.md) (2026) [2] Positron-Emitting and Electron-Capturing Double-Beta Processes in the Standard Model and Beyond
+- [2606.23580](../papers/2606.23580.md) (2026) [2] Quantification of the Flavor Diagonal Hadronic CP Violation
+- [2606.17132](../papers/2606.17132.md) (2026) [2] Are neutrinos Majorana? Fixed-target and high-energy astrophysical searches decide
 - [2606.13073](../papers/2606.13073.md) (2026) [2] The leading nuclear-structure electrostatic correction in arbitrary $β$ decays
 - [2606.09288](../papers/2606.09288.md) (2026) [1] Global Ab initio Neutrino Mass Limits from Neutrinoless Double-Beta Decay
 - [2605.21657](../papers/2605.21657.md) (2026) [1] Uncertainty Quantification of the $^{76}$Ge Neutrinoless Double-Beta Decay Nuclear Matrix Element
@@ -30,6 +52,7 @@ Active directions include determining the short-range operator contribution to n
 - [2603.20344](../papers/2603.20344.md) (2026) [2] Universality of the Majorana Double Charge Exchange
 - [2602.02152](../papers/2602.02152.md) (2026) [1] Systematical decomposition of dimension-11 short-range neutrinoless double beta decay operators
 - [2602.00341](../papers/2602.00341.md) (2026) [1] The Role of Ab Initio Beta-Decay Calculations in Light Nuclei for Probes of Physics Beyond the Standard Model
+- [2601.12438](../papers/2601.12438.md) (2026) [2] Revisiting $^7$Be Weak and Radiative Transition Rates in Big Bang Nucleosynthesis: Implications for the Primordial Lithi...
 - [2601.12452](../papers/2601.12452.md) (2026) [2] Impact of the $^5$Li resonance in $α$-$p$ elastic scattering on precision measurements of neutrino oscillation parameter...
 - [2601.10247](../papers/2601.10247.md) (2026) [2] Updated Results for Kinematic Factors in Double Beta Decays
 - [2512.07956](../papers/2512.07956.md) (2025) [1] Theory of inverse beta decay for reactor antineutrinos
@@ -82,6 +105,7 @@ Active directions include determining the short-range operator contribution to n
 - [2411.05405](../papers/2411.05405.md) (2024) [1] Radiative and exchange corrections for two-neutrino double-beta decay
 - [2411.04895](../papers/2411.04895.md) (2024) [2] Effective field theories for collective excitations of atomic nuclei
 - [2410.20086](../papers/2410.20086.md) (2024) [2] Re analysis of Temperature Dependent Neutron Capture Rates and Stellar \b{eta} decay Rates of 95 98Mo
+- [2410.12180](../papers/2410.12180.md) (2024) [2] Testable leptogenesis and $0νββ$ decay in extended seesaw model
 - [2410.11517](../papers/2410.11517.md) (2024) [2] Constraints on neutrino-Majoron couplings using SN1987A data
 - [2410.01074](../papers/2410.01074.md) (2024) [2] Correcting for neutron width fluctuations in Hauser-Feshbach gamma branching ratios
 - [2409.16487](../papers/2409.16487.md) (2024) [2] Radioactivity of Quark Nuggets
@@ -92,27 +116,3 @@ Active directions include determining the short-range operator contribution to n
 - [2409.03123](../papers/2409.03123.md) (2024) [2] High Energy Physics from Low Energy Physics
 - [2408.02169](../papers/2408.02169.md) (2024) [1] Correlation of neutrinoless double-beta decay nuclear matrix elements with nucleon-nucleon phase shifts
 - [2408.01488](../papers/2408.01488.md) (2024) [1] Restricting Sterile Neutrinos by Neutrinoless Double Beta Decay
-- [2407.19695](../papers/2407.19695.md) (2024) [1] Neutrinoless double-beta decay in a finite volume from relativistic effective field theory
-- [2407.10422](../papers/2407.10422.md) (2024) [1] A Semi-Empirical Formula for Two-Neutrino Double-Beta Decay
-- [2407.10560](../papers/2407.10560.md) (2024) [1] Confronting the low-scale seesaw and leptogenesis with neutrinoless double beta decay
-- [2407.02795](../papers/2407.02795.md) (2024) [1] Nuclear shell model study of neutrinoless double beta decay under Left-Right symmetric model
-- [2405.15011](../papers/2405.15011.md) (2024) [1] Understanding the puzzle of angular momentum conservation in beta decay and related processes
-- [2405.13523](../papers/2405.13523.md) (2024) [2] Induced Isotensor Interactions in Heavy-Ion Double-Charge-Exchange Reactions and the Role of Initial and Final State Int...
-- [2405.13700](../papers/2405.13700.md) (2024) [2] Theory of Majorana-Type Heavy Ion Double Charge Exchange Reactions by Pion--Nucleon Isotensor Interactions
-- [2405.10503](../papers/2405.10503.md) (2024) [1] Renormalizability of the leading order operator for neutrinoless double beta decay with the effects of finite nucleon si...
-- [2405.07797](../papers/2405.07797.md) (2024) [2] Measurement of the $^{14}$C spectrum with Silicon Drift Detectors: towards the study of forbidden $β$ transitions
-- [2405.04978](../papers/2405.04978.md) (2024) [2] Formal Theory of Heavy Ion Double Charge Exchange Reactions
-- [2404.19746](../papers/2404.19746.md) (2024) [2] The Width of an Electron-Capture Neutrino Wave Packet
-- [2404.13266](../papers/2404.13266.md) (2024) [2] The axially-deformed relativistic quasiparticle random phase approximation based on point-coupling interactions
-- [2404.07429](../papers/2404.07429.md) (2024) [2] Neutral-current background induced by atmospheric neutrinos at large liquid-scintillator detectors: III. Comprehensive p...
-- [2403.17722](../papers/2403.17722.md) (2024) [1] Nuclear matrix elements of neutrinoless double-beta decay in covariant density functional theory with different mechanis...
-- [2403.08976](../papers/2403.08976.md) (2024) [2] Hybrid analysis of radiative corrections to neutron decay with current algebra and effective field theory
-- [2403.04687](../papers/2403.04687.md) (2024) [2] Invariant amplitudes, unpolarized cross sections, and polarization asymmetries in (anti)neutrino-nucleon elastic scatter...
-- [2403.02602](../papers/2403.02602.md) (2024) [1] Macroscopic neutrinoless double beta decay: long range quantum coherence
-- [2402.19048](../papers/2402.19048.md) (2024) [2] Nuclear medium meson structures from the Schwinger proper-time Nambu--Jona-Lasinio model
-- [2402.16502](../papers/2402.16502.md) (2024) [2] Shell-model study of $\log ft$ values for $^{139,140,141}$Ba $\rightarrow$ $^{139,140,141}$La transitions
-- [2402.13784](../papers/2402.13784.md) (2024) [2] Theoretical analysis and predictions for the double electron capture of $^{124}$Xe
-- [2402.14115](../papers/2402.14115.md) (2024) [2] Constraints on new physics with (anti)neutrino-nucleon scattering data
-- [2402.13307](../papers/2402.13307.md) (2024) [1] Renormalization of beta decay at three loops and beyond
-- [2402.09362](../papers/2402.09362.md) (2024) [1] Long-Distance Nuclear Matrix Elements for Neutrinoless Double-Beta Decay from Lattice QCD
-- [2402.07993](../papers/2402.07993.md) (2024) [1] Neutrinoless double beta decay rates in the presence of light sterile neutrinos

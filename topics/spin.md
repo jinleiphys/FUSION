@@ -14,105 +14,105 @@ The main approaches include ab-initio methods and relativistic fluid dynamics. Q
 
 Active directions focus on the interplay of vorticity, magnetic fields, and polarization. Recent papers investigate how the intense magnetic field generated in non-central collisions may cause a splitting in polarization between particles and antiparticles, a signature distinct from vorticity-induced polarization. The derivation of a relativistic chiral kinetic equation with a 4-dimensional Berry monopole connects vorticity terms to the axial anomaly. Open questions include constraining the neutron star equation of state through precision measurements of spin rates and maximum mass, and understanding the spin alignment of vector mesons, which depends on different hadronization scenarios and can be tested via angular distributions of decay products.
 
-**Papers:** 5935 (showing first 100 of 5935)
+**Papers:** 6205 (showing first 100 of 6205)
 
-- [2606.18165](../papers/2606.18165.md) (2026) [2] Observation of a dominant $\boldsymbol{0f_{7/2}}$ neutron configuration in the $\boldsymbol{^{32}}$Si $\boldsymbol{J^π=5...
-- [2606.16966](../papers/2606.16966.md) (2026) [1] Spin-Selective Hadron Spectroscopy via Azimuthal Anisotropies from Entanglement-Enabled Spin Interference
-- [2606.17148](../papers/2606.17148.md) (2026) [2] Quantum Resources and Wigner Symmetry in Nucleon-Nucleon Scattering from Effective Field Theory
-- [2606.17240](../papers/2606.17240.md) (2026) [1] Quantum decoherence of hyperon spin correlations in QCD hadronization
-- [2606.15798](../papers/2606.15798.md) (2026) [2] Why fluctuations of conserved charges in the confining regime above $T_{ch}$ behave as if the quarks were free?
-- [2606.14171](../papers/2606.14171.md) (2026) [2] Teleportation in Proton Systems Revisited
-- [2606.13415](../papers/2606.13415.md) (2026) [1] Transport simulations with a constrained momentum-dependent Chiral Mean Field EoS at different iso-spin fractions
-- [2606.13908](../papers/2606.13908.md) (2026) [2] Anomalies, Topology, and Hadron Structure in QCD
-- [2606.11668](../papers/2606.11668.md) (2026) [2] Application of the Skyrme Hartree-Fock-Bogoliubov Theory to WIMP-Nucleus Interactions in 40Ar
-- [2606.10341](../papers/2606.10341.md) (2026) [2] Global polarization of $Λ$, $Ξ^{-}$, and $Ω^{-}$ hyperons in Au+Au collisions at RHIC BES-II energies
-- [2606.11491](../papers/2606.11491.md) (2026) [2] Polarized Nuclear DVCS at the EIC
-- [2606.09202](../papers/2606.09202.md) (2026) [2] Five-flavor $udsc\bar{b}$ molecular pentaquarks from heavy-quark and local hidden gauge symmetries
-- [2606.09760](../papers/2606.09760.md) (2026) [2] Einstein-de Haas effect and induced rotation in an evolving magnetized QCD matter
-- [2606.07465](../papers/2606.07465.md) (2026) [2] Proton and Neutron Elastic Scattering on He Targets from $\textit{Ab Initio}$ SA-NCSM Optical Potentials
-- [2606.05940](../papers/2606.05940.md) (2026) [2] Seed-Robust PINN Determination of $s$-Wave Bound States and Jost-Function-Based vertex constants in $_Λ^{208}$Pb
-- [2606.06263](../papers/2606.06263.md) (2026) [1] Spin-orbit correlation of quarks within quarkonium
-- [2606.06553](../papers/2606.06553.md) (2026) [2] Hyperon-Nucleon Spectrometer
-- [2606.02574](../papers/2606.02574.md) (2026) [2] Quantum Simulation of Nucleon-Antinucleon Interaction in Large-$N$ QCD$_2$ on an IBM Quantum Nighthawk Processor
-- [2606.01054](../papers/2606.01054.md) (2026) [2] Examination of the $α$-cluster breaking in the four $0^+$ bands of $^{12}$C with the variation of multiple bases of the ...
-- [2606.01429](../papers/2606.01429.md) (2026) [2] Pseudo-Gauge Stabilizers and Fibration Structure of the Cooper--Frye Map at Freeze-Out
-- [2605.30944](../papers/2605.30944.md) (2026) [2] Neural-network excited states of $A=4$ nuclei and hypernuclei
-- [2605.29383](../papers/2605.29383.md) (2026) [1] Bayesian constraints on the transport coefficients $η/s$ and $ζ/s$ from spin polarization in relativisitic heavy-ion col...
-- [2605.28718](../papers/2605.28718.md) (2026) [2] Formation of bound composite vortices of a singly-quantized $^1$S$_0$ vortex and half-quantized $^3$P$_2$ vortices in th...
-- [2605.26432](../papers/2605.26432.md) (2026) [2] Muon-Catalyzed Nuclear Fusion: Physical Mechanism, Bottleneck Breakthroughs, and an Engineering Pathway
-- [2605.26561](../papers/2605.26561.md) (2026) [1] Spin-Dependent Nucleon-Nucleus Interactions Constrained by Neutron Observables and Their Impact on Near-Barrier Proton F...
-- [2605.26912](../papers/2605.26912.md) (2026) [2] Nuclear structure within the relativistic mean field approach including chiral symmetry and quark confinement effects
-- [2605.27637](../papers/2605.27637.md) (2026) [1] Projection operator onto spin-S eigenspaces of total and orbital angular momenta
-- [2605.25636](../papers/2605.25636.md) (2026) [1] Odderon Form Factors in Reggeized Spin-2 Pomeron and Spin-3 Odderon Exchange in $pp$ and $p\bar p$ Elastic Scattering
-- [2605.25067](../papers/2605.25067.md) (2026) [1] Thermal Spin Polarization Driven by Nuclear Spin-Orbit Coupling in Neutron Star Pasta
-- [2605.23433](../papers/2605.23433.md) (2026) [2] Quasiradial oscillations of rotating hybrid neutron stars
-- [2605.23615](../papers/2605.23615.md) (2026) [1] Observation of Entanglement Enabled Spin-Interference in the Drell-Söding Process in Au+Au Ultraperipheral Collisions at...
-- [2605.22318](../papers/2605.22318.md) (2026) [2] Shielded inner-shell transitions in atomic samarium for tests of fundamental physics
-- [2605.22805](../papers/2605.22805.md) (2026) [2] Two bodies left behind
-- [2605.20661](../papers/2605.20661.md) (2026) [2] Entangling Power: A Probe of Symmetry and Integrability in Quantum Many-Body Systems
-- [2605.16822](../papers/2605.16822.md) (2026) [2] 2N and 3N Tensor Force in the $N=34$ Shell Evolution: An Ab Initio Perspective
-- [2605.15280](../papers/2605.15280.md) (2026) [2] Sivers Tomography from Charge and Angle Only
-- [2605.15302](../papers/2605.15302.md) (2026) [2] Study of the shape coexistence in the 96Zr, 96Mo, 96Ru isobars
-- [2605.11765](../papers/2605.11765.md) (2026) [2] In-medium Y(1S,2S,3S) suppression in Pb-Pb collisions at sqrt(s_NN)=5.02 TeV
-- [2605.12023](../papers/2605.12023.md) (2026) [2] Mass radius and D-term of atomic nuclei in relativistic mean field theory
-- [2605.11216](../papers/2605.11216.md) (2026) [2] The mean-field theory of superfluid-superconducting vortex states in the outer core of neutron stars
-- [2605.12554](../papers/2605.12554.md) (2026) [1] Spin dynamics and polarization in relativistic systems: recent developments
-- [2605.07258](../papers/2605.07258.md) (2026) [2] $Ξ$-deuteron low-energy $s$-wave phase shifts and momentum correlation functions in Faddeev formulation
-- [2605.06461](../papers/2605.06461.md) (2026) [1] Quantum spin dynamics of heavy quarks and polarization observables in relativistic heavy-ion collisions
-- [2605.04814](../papers/2605.04814.md) (2026) [2] Charged current neutrino processes in hot nuclear matter with a recent Skyrme parametrization constrained by microscopic...
-- [2605.05150](../papers/2605.05150.md) (2026) [2] The $T_{bc}$ tetraquarks near the $B\bar{D}$ threshold
-- [2605.08219](../papers/2605.08219.md) (2026) [1] Modeling $Λ$ polarization in Au$+$Au collisions at $\sqrt{s_{\rm NN}}=200$ GeV using relativistic spin hydrodynamics
-- [2605.02161](../papers/2605.02161.md) (2026) [1] Relativistic Feshbach-Villars Equation for Two Spin-$0$ Particles
-- [2605.02826](../papers/2605.02826.md) (2026) [2] Structure of the $^8$B and $^8$Li nuclei and the astrophysical $S_{17}(0)$-factor of the $^7$Be($p,γ$)$^8$B direct captu...
-- [2605.01857](../papers/2605.01857.md) (2026) [1] Boost-invariant and cylindrically symmetric perfect spin hydrodynamics
-- [2605.00430](../papers/2605.00430.md) (2026) [1] Twist-2 relations for the twist-3 tensor-polarized distribution function $f_{LT}$ of a spin-1 hadron by the operator-pro...
-- [2605.00549](../papers/2605.00549.md) (2026) [2] Bounds on massive graviton-like particles from searches for axion-like particles coupling to photons
-- [2605.00727](../papers/2605.00727.md) (2026) [2] Hyperon-nucleon interaction through the $K^-d\toπΛN$ reaction
-- [2604.27652](../papers/2604.27652.md) (2026) [2] Examination of the $c\bar{c}+n+^{10}$Be bound-state problem within three cluster models based on QCD charmonium-nucleon ...
-- [2604.28131](../papers/2604.28131.md) (2026) [2] Simplified approach to extracting nucleon transversity in collinear factorization using near-side energy-energy correlat...
-- [2604.28164](../papers/2604.28164.md) (2026) [2] Deeply virtual pion production through two-loop order
-- [2604.27144](../papers/2604.27144.md) (2026) [2] Unmasking Hidden Wigner's Symmetry from First Principles
-- [2604.22719](../papers/2604.22719.md) (2026) [2] Mechanisms of high energy polarized photoproduction of $π^{-}Δ^{++}$
-- [2604.22943](../papers/2604.22943.md) (2026) [2] Amplitude-Based Analysis of QED Radiative Corrections to Electroproduction of $η$-Mesons on Protons
-- [2604.21245](../papers/2604.21245.md) (2026) [2] Octupole correlation effects on two-neutron transfer intensity in rare-earth nuclei
-- [2604.20717](../papers/2604.20717.md) (2026) [1] Rank-2 Electromagnetic Backgrounds and Angular Momentum Barriers in Gravitomagnetic Spin-Quadrupole Searches
-- [2604.17756](../papers/2604.17756.md) (2026) [2] Polarization, Maximal Concurrence, and Pure States in High-Energy Collisions
-- [2604.17392](../papers/2604.17392.md) (2026) [1] Boost-invariant perfect Fermi-Dirac spin hydrodynamics
-- [2604.15817](../papers/2604.15817.md) (2026) [1] Novel microscopic approaches for Spin-Isospin excitations and Beta-decay
-- [2604.15904](../papers/2604.15904.md) (2026) [2] Charge radii of Sn isotopes in the relativistic mean field approximation
-- [2604.15926](../papers/2604.15926.md) (2026) [1] Exact expectation values in a boost-invariant fluid of Dirac fermions with finite spin density
-- [2604.25947](../papers/2604.25947.md) (2026) [2] Resonance Statistics -Informed Fitting Applied to Automated Cross Section Evaluation
-- [2604.13701](../papers/2604.13701.md) (2026) [2] Global polarization of $Λ$ hyperons in hot QCD matter at TeV energies
-- [2604.12603](../papers/2604.12603.md) (2026) [2] Open-flavor threshold effects on quarkonium spectrum in the BOEFT
-- [2604.11180](../papers/2604.11180.md) (2026) [1] Extended Variable Phase Method for Spin-1/2 Correlation Functions
-- [2604.10038](../papers/2604.10038.md) (2026) [2] Understanding the structure of nucleon excitations from their wavefunctions
-- [2604.07657](../papers/2604.07657.md) (2026) [1] Gaussian pseudogauge invariant hydrodynamics with spin
-- [2604.05472](../papers/2604.05472.md) (2026) [1] Multi-Quark Clustering in Neutron-Star Matter from Color-Spin Molecular Dynamics
-- [2604.04433](../papers/2604.04433.md) (2026) [2] Lattice studies of chimera baryons in Sp(4) gauge theory
-- [2604.04533](../papers/2604.04533.md) (2026) [1] Dissipative spin hydrodynamics in Bjorken flow and thermal dilepton production
-- [2604.06248](../papers/2604.06248.md) (2026) [2] Relativistic Barnett effect and Curie law in a rigidly rotating free Fermi gas
-- [2604.04113](../papers/2604.04113.md) (2026) [2] Heavy and heavy-light tensor and axial-tensor mesons in the Covariant Spectator Theory
-- [2604.04222](../papers/2604.04222.md) (2026) [2] Causality, the Kovtun-Son-Starinets bound, and a novel sum rule for spectral densities
-- [2604.02782](../papers/2604.02782.md) (2026) [1] Spin effects in superfluidity, neutron matter and neutron stars
-- [2604.00797](../papers/2604.00797.md) (2026) [2] Emergent Weyl Nodes and Berry Curvature in Bose Polarons via $p$-Wave Feshbach Coupling
-- [2604.00302](../papers/2604.00302.md) (2026) [2] Fluid Acceleration in Heavy-Ion Collisions
-- [2603.28337](../papers/2603.28337.md) (2026) [1] Combined analysis of the data on cross sections and spin density matrix elements for $K^*Σ$ photoproduction reactions
-- [2603.28842](../papers/2603.28842.md) (2026) [2] Dimer Effective Field Theory
-- [2603.28978](../papers/2603.28978.md) (2026) [2] Ab initio optical potentials for magnesium isotopes: from stability to the island of inversion
-- [2603.27657](../papers/2603.27657.md) (2026) [2] Magnetic moments of open bottom--charm molecular pentaquark octets
-- [2603.27182](../papers/2603.27182.md) (2026) [1] Late-time attractors in relativistic spin hydrodynamics in Gubser flow
-- [2603.26905](../papers/2603.26905.md) (2026) [2] Linking Electromagnetic Moments to Nuclear Interactions with a Global Physics-Driven Machine-Learning Emulator
-- [2603.23270](../papers/2603.23270.md) (2026) [2] Shape Polarization and Quasiparticle Alignment in the [523]5/2 and [642]5/2 bands of $^{169}$Hf
-- [2603.23699](../papers/2603.23699.md) (2026) [1] Semi-inclusive deep-inelastic scattering on a polarized spin-1 target. I. Cross section and spin observables
-- [2603.23700](../papers/2603.23700.md) (2026) [1] Semi-inclusive deep-inelastic scattering on a polarized spin-1 target. II. Deuteron and spectator nucleon tagging
-- [2603.21023](../papers/2603.21023.md) (2026) [2] Elastic proton-proton and pion-proton scattering in holographic QCD
-- [2603.20090](../papers/2603.20090.md) (2026) [2] Interrogating the composition and distribution of nuclear magnetization via the hyperfine anomaly: experiment meets nucl...
-- [2603.18951](../papers/2603.18951.md) (2026) [1] Transverse spin effects and light-quark dipole moments at colliders
-- [2603.17794](../papers/2603.17794.md) (2026) [1] Hydrodynamics of dilation and spin currents
-- [2603.16230](../papers/2603.16230.md) (2026) [2] Lattice QCD at finite temperature and density
-- [2603.15135](../papers/2603.15135.md) (2026) [1] A systematic study of global spin polarizations and correlations of hadrons with different spins in relativistic heavy i...
-- [2603.12589](../papers/2603.12589.md) (2026) [2] Quarkonium spectra with magnetically-induced anisotropic confinement
-- [2603.13164](../papers/2603.13164.md) (2026) [2] Parameter adjustment of nuclear leading-order local pairing energy density functionals
-- [2603.11429](../papers/2603.11429.md) (2026) [2] Gamow-Teller strength of $^{12,14,16}$C within deformed quasiparticle random-phase approximation
-- [2603.11704](../papers/2603.11704.md) (2026) [1] Energy-momentum tensor form factors and spin density distribution in the nucleon calculated in a quantized Skyrme model ...
-- [2603.09630](../papers/2603.09630.md) (2026) [1] The eikonal spin-dependent Odderon and gluon Sivers function of a proton, and its small-$x$ evolution
+- [2612.07104](../papers/2612.07104.md) (2026) [1] Identical orbital distributions, distinct spin correlations: a test of cold nuclear fission
+- [2612.07118](../papers/2612.07118.md) (2026) [2] Nucleons in a pion superfluid at finite isospin chemical potential
+- [2612.07954](../papers/2612.07954.md) (2026) [2] Transverse momentum dependent distributions: phenomenology
+- [2612.02917](../papers/2612.02917.md) (2026) [2] Future facilities: the Electron-Ion Collider
+- [2612.03348](../papers/2612.03348.md) (2026) [1] Quantum-to-thermal crossover of fission-fragment spin correlations in the cold axial scission model
+- [2612.04092](../papers/2612.04092.md) (2026) [2] R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron Stars in Full General Relativity
+- [2612.04749](../papers/2612.04749.md) (2026) [2] QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data
+- [2612.00729](../papers/2612.00729.md) (2026) [1] Imaging Confinement, Matter, and Spin: A Review of Applications of Energy Correlators in Nuclear Physics
+- [2612.01260](../papers/2612.01260.md) (2026) [2] Ultracold atoms as analogue quantum simulators of nuclear many-body dynamics
+- [2611.40516](../papers/2611.40516.md) (2026) [1] Shell Evolution and Cross-Shell Correlations near $^{78}$Ni Revealed by the Spin and Electromagnetic Moments of $^{81}$Z...
+- [2611.41227](../papers/2611.41227.md) (2026) [1] Spin correlations of primary fission fragments: zero-point transverse motion and the angular-momentum reservoir
+- [2611.41886](../papers/2611.41886.md) (2026) [2] How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?
+- [2612.00467](../papers/2612.00467.md) (2026) [2] Higher partial waves and the tensor force in two-nucleon scattering at a heavy SU(3) flavor-symmetric point
+- [2611.39481](../papers/2611.39481.md) (2026) [1] Quarkonium spin alignment in sheared quark-gluon plasma
+- [2611.38527](../papers/2611.38527.md) (2026) [2] Feasibility study of extracting orbital angular momentum from elastic dijet and dihadron production at the EIC
+- [2611.37039](../papers/2611.37039.md) (2026) [1] Diquark matter in the color-spin model: color-flavor correspondence and Pauli blocking
+- [2611.35344](../papers/2611.35344.md) (2026) [1] Spin Reactions in Density Matrix Form
+- [2611.36510](../papers/2611.36510.md) (2026) [1] Quadratic response of the Wigner function at local thermodynamic equilibrium: spin polarization and pion spectra
+- [2611.36549](../papers/2611.36549.md) (2026) [2] Emergent Wigner SU(4) Symmetry and Electroweak Responses of Light Nuclei
+- [2611.38077](../papers/2611.38077.md) (2026) [2] Fractal dimensions at the femtometer scale explain the deuteron without tensor force
+- [2611.34355](../papers/2611.34355.md) (2026) [1] Direct mass measurements of the high-spin isomers in self-conjugate $^{94}$Ag
+- [2611.31783](../papers/2611.31783.md) (2026) [2] Lightest $Ω$-baryon systems with strangeness $-3$ and $-6$ within the framework of Faddeev and Faddeev--Yakubovsky equat...
+- [2611.30380](../papers/2611.30380.md) (2026) [1] Neutron-alpha scattering on a quantum processor: Spin-orbit-split resonances and weak nonresonant channels
+- [2611.30958](../papers/2611.30958.md) (2026) [2] Toward the Centennial of Wigner's Supermultiplet Symmetry: an Ab Initio Perspective
+- [2611.31141](../papers/2611.31141.md) (2026) [2] Emulator-enabled calibration and uncertainty quantification of $β$-decay calculations within the energy density function...
+- [2611.27235](../papers/2611.27235.md) (2026) [2] u4lib: An AI-Ready Computational Framework for U(4) Symmetry Algebra, Wigner Coupling, and Racah Recoupling Coefficients
+- [2611.25573](../papers/2611.25573.md) (2026) [2] Structure and Binding of the \(pnΩ^-\) System with the Physical-Point Lattice QCD \(NΩ\) Interaction
+- [2611.26087](../papers/2611.26087.md) (2026) [1] Equilibrium relativistic spin magnetohydrodynamics from chiral kinetic theory
+- [2611.24538](../papers/2611.24538.md) (2026) [2] $Λ$-deuteron scattering below the $Σ$-threshold
+- [2611.23146](../papers/2611.23146.md) (2026) [2] Electromagnetic form factors of the hidden-charm pentaquarks in a coupled-channel unitary approach
+- [2611.20742](../papers/2611.20742.md) (2026) [2] Reduced Density Matrices from Renormalization-Group Flows
+- [2611.21151](../papers/2611.21151.md) (2026) [2] Fast computation of microscopic optical potentials: beyond existing capabilities
+- [2611.21807](../papers/2611.21807.md) (2026) [2] On the Structure of the Nuclear-Clock Isotope $^{229}$Th Beyond Quadratic Order
+- [2611.20085](../papers/2611.20085.md) (2026) [2] The Future Circular Collider as a photon-photon collider
+- [2611.17032](../papers/2611.17032.md) (2026) [1] Proton Spin Fluctuation Decomposition
+- [2611.15628](../papers/2611.15628.md) (2026) [2] A Non-Relativistic Model of Heavy Quarkonium
+- [2611.15805](../papers/2611.15805.md) (2026) [1] Cross-shell excitations and the evolution of high spin states in $^{89}\mathrm{Y}$: A shell-model revisit
+- [2611.13408](../papers/2611.13408.md) (2026) [1] Coherent control of quadrupolar order in solid spin-1 systems:\ majorization bounds, orientation-indexed adiabatic inver...
+- [2611.14351](../papers/2611.14351.md) (2026) [2] Renormalization-group flow of nucleon--$Δ$ contact interactions with an explicit $Δ$: decoupling and the scale dependenc...
+- [2611.11988](../papers/2611.11988.md) (2026) [1] Role of Wigner SU(4) Symmetry in Low-Energy Spin-Isospin Transitions of Three-Valence-Nucleon Systems on LS Closed Cores
+- [2611.12673](../papers/2611.12673.md) (2026) [2] Amplitudes separation and strong-electromagnetic phases determination in the $\boldsymbol{J/ψ}$ decays into baryon-antib...
+- [2611.13234](../papers/2611.13234.md) (2026) [2] The Alpha Clustering Model of the EMC Effect
+- [2611.11568](../papers/2611.11568.md) (2026) [1] Spin entanglement in $pp$ and $pA$ collisions: high-energy TMD effects and fragmentation probes
+- [2611.10829](../papers/2611.10829.md) (2026) [1] Spin Asymmetries for Twisted-Neutron Capture by Polarized $^3$He Nuclei
+- [2611.07518](../papers/2611.07518.md) (2026) [1] Power corrections to heavy-quark spin correlations in small-$x$ deep-inelastic scattering
+- [2611.08122](../papers/2611.08122.md) (2026) [2] Linking chiral nuclear forces to light-ion collisions: a global sensitivity analysis
+- [2611.08213](../papers/2611.08213.md) (2026) [1] Constrained Hamiltonian Formulation of Kinetic Theory for Relativistic Spin-$1/2$ Particles
+- [2611.06707](../papers/2611.06707.md) (2026) [1] Heavy quarkonium spin transport in a hot medium
+- [2611.06867](../papers/2611.06867.md) (2026) [2] Multi-phonon wobbling excitations as a probe for dynamical quasiparticle alignment
+- [2611.05153](../papers/2611.05153.md) (2026) [2] Information content of the Gamow Teller Resonance: Bayesian inference with self-consistent Skyrme models
+- [2611.05466](../papers/2611.05466.md) (2026) [2] Toward a Quantum Information Foundation for Neutron Scattering
+- [2611.06945](../papers/2611.06945.md) (2026) [1] Novel hydrodynamic features in dissipative spin-polarized fluids
+- [2611.03086](../papers/2611.03086.md) (2026) [1] Second-order evolution of spin shear tensor for massive spin-1/2 particles
+- [2611.00613](../papers/2611.00613.md) (2026) [2] Probing nuclear deformation through global $Λ$ polarization in U$+$U collisions at HIAF
+- [2610.41386](../papers/2610.41386.md) (2026) [1] The role of spin polarization in event-by-event fluctuations
+- [2610.41767](../papers/2610.41767.md) (2026) [1] Color transparency effects on the deuteron spin observables in the hard $pd \to ppn$ reaction
+- [2610.39128](../papers/2610.39128.md) (2026) [1] Proton GTMDs and Wigner Distributions in the Chiral Quark Soliton Model: Orbital Angular Momentum and Spin-Orbit Correla...
+- [2610.39135](../papers/2610.39135.md) (2026) [2] Muon-to-positron conversion from light Majorana neutrino exchange: nuclear responses and pion-pole-improved multipoles
+- [2610.39357](../papers/2610.39357.md) (2026) [2] Irreducible representations of $SU(3)$ for nucleons in a oscillator shell $η$ with $η\le 8$: Application to nuclei with ...
+- [2610.38463](../papers/2610.38463.md) (2026) [2] Gauge-parameter cancellation and finite form factors in one-loop quark scattering in the refined Gribov-Zwanziger framew...
+- [2610.36953](../papers/2610.36953.md) (2026) [2] Quasiparticle Modeling of Strange Quark Stars with In-Medium QCD Effects at Finite Temperature and Strong Magnetic Field...
+- [2610.37263](../papers/2610.37263.md) (2026) [1] On-shell reduction of spin-zero Duffin-Kemmer-Petiau covariants and implications for the relativistic impulse approximat...
+- [2610.37382](../papers/2610.37382.md) (2026) [1] Covariant Wigner function and spin polarization of the Rarita-Schwinger field
+- [2610.37394](../papers/2610.37394.md) (2026) [2] Probing the inner disk edge of rotating neutron stars with dipole excitations in finite nuclei
+- [2610.35156](../papers/2610.35156.md) (2026) [2] $Δ(1232)$ isobars and neutrino opacities in hot dense matter
+- [2610.35310](../papers/2610.35310.md) (2026) [2] A Barnett-Like Effect in Relativistic Heavy-Ion Collisions
+- [2610.36316](../papers/2610.36316.md) (2026) [2] Quark Saturation in Magnetized Pure Neutron Matter
+- [2610.36416](../papers/2610.36416.md) (2026) [2] Side jump and anomalous Lorentz transformation of a coherent Dirac wave packet
+- [2610.32715](../papers/2610.32715.md) (2026) [1] A universal probe of QCD spin physics from fragmentation energy correlator
+- [2610.33255](../papers/2610.33255.md) (2026) [2] Probing Orbital Angular Momentum Distributions in Elastic Vector Meson Production in Longitudinally Polarized Electron--...
+- [2610.31122](../papers/2610.31122.md) (2026) [2] Parton distribution functions of the proton in a hot isospin-asymmetric nuclear medium and finite nuclei
+- [2610.31408](../papers/2610.31408.md) (2026) [1] Anisotropic spin hydrodynamics in a magnetized medium: entropy-current formulation and minimal linear modes
+- [2610.31507](../papers/2610.31507.md) (2026) [2] Macroscopic Nuclear Resonance Energy Transfer Mediated by Coherent Magnons
+- [2610.29154](../papers/2610.29154.md) (2026) [2] Spatial asymmetry of neutron pairing:A distance-resolved study of $^{46}\mathrm{Ti}$
+- [2610.29711](../papers/2610.29711.md) (2026) [2] \textit{Ab initio} no-core shell model calculations of the electric dipole polarizabilities and photoabsorption cross se...
+- [2610.27843](../papers/2610.27843.md) (2026) [2] Flavor decomposition of electromagnetic multipole moments in $[q_1q_2][\bar q_3 \bar c]$ tetraquarks: Light-quark analog...
+- [2610.27884](../papers/2610.27884.md) (2026) [2] Peripheral nucleon-nucleon scattering with explicit vector mesons in chiral perturbation theory
+- [2610.28509](../papers/2610.28509.md) (2026) [2] Shell-model description of collective deformation variables $β$ and $γ$ in $^{164-188}$Hf nuclei
+- [2610.25607](../papers/2610.25607.md) (2026) [2] Parton Fragmentation Functions
+- [2610.25647](../papers/2610.25647.md) (2026) [2] Deformability of neutron-deficient Sn nuclei studied with semi-realistic interaction
+- [2610.26004](../papers/2610.26004.md) (2026) [2] Transverse momentum dependent parton distributions at small $x$
+- [2610.27131](../papers/2610.27131.md) (2026) [2] Illuminating Light Dark Matter with Fixed-Target Experiments
+- [2610.27182](../papers/2610.27182.md) (2026) [2] Jets as differential probes of hot QCD matter
+- [2610.25514](../papers/2610.25514.md) (2026) [2] Hyperonic Direct-Urca Neutrino Emission with Lattice-QCD-Informed Form Factors
+- [2610.24785](../papers/2610.24785.md) (2026) [2] Recent Advances in Transverse-Momentum--Dependent Distributions in Lattice QCD
+- [2610.23041](../papers/2610.23041.md) (2026) [2] $NΛ$ interaction from a quark model: $pΛ$ femtoscopy and the hypertriton
+- [2610.22088](../papers/2610.22088.md) (2026) [2] Radiative transitions of hybrid mesons
+- [2610.17624](../papers/2610.17624.md) (2026) [1] Octupole parton structure of spin-3/2 targets
+- [2610.18062](../papers/2610.18062.md) (2026) [2] Covariant approach to allowed beta decay
+- [2610.15928](../papers/2610.15928.md) (2026) [2] The $ΣN$ threshold structure in the $K^-d\toπ^-Λp$ reaction
+- [2610.14358](../papers/2610.14358.md) (2026) [2] Separating entanglement at emission from femtoscopic correlations
+- [2610.11061](../papers/2610.11061.md) (2026) [2] Beam filamentation instability drives deuterium-tritium fusion with polarized neutron emission
+- [2610.12525](../papers/2610.12525.md) (2026) [2] Mass and decay angles in the $Ξ_c$--$Ξ_c'$ mixing tension: Virtual hybrids and a single-direction criterion
+- [2610.09808](../papers/2610.09808.md) (2026) [2] Novel chiral-wobbling excitation mode in atomic nuclei
+- [2610.09862](../papers/2610.09862.md) (2026) [1] Tensor-structure sum rules for spin-1 targets at all $Q^2$
+- [2610.10016](../papers/2610.10016.md) (2026) [2] Two-pion exchange potential in $D^{(*)}D^{(*)}$ system
+- [2610.03018](../papers/2610.03018.md) (2026) [1] Energy-Resolved Spin and Parity Distributions of Fission Fragments
+- [2609.36733](../papers/2609.36733.md) (2026) [2] Short-range correlated pairs from nucleon density profiles as a new probe of the nuclear equation of state
+- [2609.37727](../papers/2609.37727.md) (2026) [2] Muon-to-positron conversion from local dimension-nine operators: pion-pole-improved nuclear multipoles
+- [2609.38301](../papers/2609.38301.md) (2026) [2] Detectors in Nonrelativistic Conformal Field Theories
