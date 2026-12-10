@@ -112,7 +112,7 @@
     },
     {
       "name": "exfor-data",
-      "version": "914a7c145dab",
+      "version": "b3eec1e29ddd",
       "files": [
         "AGENTS.md",
         "SKILL.md",
@@ -149,7 +149,7 @@
     },
     {
       "name": "fusion-setup",
-      "version": "086ba6ab8bf4",
+      "version": "f95f4fc2a70f",
       "files": [
         "AGENTS.md",
         "SKILL.md"
@@ -281,7 +281,7 @@
     },
     {
       "name": "nptool",
-      "version": "c77baa40222f",
+      "version": "b3eec1e29ddd",
       "files": [
         "AGENTS.md",
         "SKILL.md",
@@ -551,7 +551,7 @@
     },
     {
       "name": "yahfc",
-      "version": "c0cb872a2145",
+      "version": "b3eec1e29ddd",
       "files": [
         "AGENTS.md",
         "SKILL.md",
