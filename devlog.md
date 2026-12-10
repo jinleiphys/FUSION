@@ -9,6 +9,24 @@ that, move the oldest entries to `devlog-archive.md` in full, cutting at an
 entry boundary, and consolidate what stays. `scripts/hooks/pre-commit` enforces
 this; install it with `ln -sf ../../scripts/hooks/pre-commit .git/hooks/`.
 
+## 2026-12-09: NPTool skill shipped; a replay goes stale when the code it breaks is fixed
+
+**`skills/nptool/`, tier 2, plugin 0.7.0**, pinned at 867807d with ROOT 6.32.16
+and Geant4 11.2.2 (conda-forge), no source change on macOS/ARM or Linux/x86-64.
+It leads with a working recipe (the model test: npsimulation tasks 1/6, library
+tasks 6/6), then the traps and `npcheck.py`. Anchors: alpha hit fraction vs an
+analytic solid angle (0.018418 vs 0.018390 at 5e6 events, which resolves the
+1 mm SSSD offset), (d,p) acceptance vs a kinematics quadrature plus missing-mass
+closure, energy loss vs the SRIM table, the stacked-block trap with a control.
+Two Codex passes (2+10, 1+9). **The final replay then showed 2 unexpected on
+both platforms, both in the replay itself:** the second-pass fix changed a gate
+line (`hits == 0` to `< 1000`) that the replay disabled by exact text, and
+added a particle-name gate that now fires before the closure gate the replay
+expected. The exact-once edit and the asserted reason are what caught it; a
+replay accepting any failure would have stayed green. **After fixing a gate,
+rerun the replay before reading it as evidence;** an end-to-end case names the
+first gate to fire, and isolation of the later ones belongs to the self-test.
+
 ## 2026-12-09: ROOT skill shipped; two Codex passes on a harness that must prove its guards
 
 **`skills/root/`, tier 2, plugin 0.6.0.** Two traps only (NLL at Minuit's

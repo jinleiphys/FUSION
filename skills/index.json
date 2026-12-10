@@ -149,7 +149,7 @@
     },
     {
       "name": "fusion-setup",
-      "version": "cd63ad87bbc3",
+      "version": "086ba6ab8bf4",
       "files": [
         "AGENTS.md",
         "SKILL.md"
@@ -157,13 +157,15 @@
     },
     {
       "name": "geant4",
-      "version": "50ab6b20deac",
+      "version": "0e2024a3932e",
       "files": [
         "AGENTS.md",
         "SKILL.md",
         "examples/bench/CMakeLists.txt",
         "examples/bench/g4bench.cc",
+        "references/replay.sh",
         "references/verification.md",
+        "scripts/check_g4.py",
         "scripts/g4check.py",
         "scripts/install_geant4.sh",
         "scripts/parse_bench.py",
@@ -275,6 +277,29 @@
         "scripts/install_nlat.sh",
         "scripts/run_nlat.sh",
         "scripts/verify_nlat.sh"
+      ]
+    },
+    {
+      "name": "nptool",
+      "version": "c77baa40222f",
+      "files": [
+        "AGENTS.md",
+        "SKILL.md",
+        "examples/bench/alpha.detector",
+        "examples/bench/alpha.source",
+        "examples/bench/count.C",
+        "examples/bench/dp.detector",
+        "examples/bench/dp.reaction",
+        "examples/bench/eloss.C",
+        "examples/bench/project.config",
+        "examples/bench/sssdarray.detector",
+        "references/replay.sh",
+        "references/verification.md",
+        "scripts/check_np.py",
+        "scripts/install_nptool.sh",
+        "scripts/npcheck.py",
+        "scripts/reference.py",
+        "scripts/verify_nptool.sh"
       ]
     },
     {
