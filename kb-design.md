@@ -1,5 +1,7 @@
 # FUSION knowledge base: 62k arXiv papers as a PhySH-organized wiki
 
+> **Status, 2026-12-09.** This is the July 2026 design, kept as a record. As built: 61,059 paper pages and 108 topic pages (61,167), 809,632 in-corpus citation links (`citations.tsv`, rebuilt against INSPIRE reference lists on 2026-09-24) and 237,009 typed relations (`relations.tsv`). The pages ship on the `kb` branch and are fetched on first use; the query surface is the `kb-search` skill. Current provenance and caveats: the README on that branch.
+
 Design settled 2026-07-09 (user directive: think this through before building; taxonomy = PhySH per user's pointer to physh.org/browse).
 
 ## The one-line design

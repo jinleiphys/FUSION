@@ -1,7 +1,8 @@
 # FUSION
 
 FUSION is loaded, as a plugin or from a clone, and its skills are available to
-you: reaction, structure, fission, astrophysics and heavy-ion codes,
+you: reaction, structure, fission, astrophysics and heavy-ion codes, Bayesian
+uncertainty quantification, the silent traps of Geant4, ROOT and NPTool,
 experimental-data retrieval, and live citation checking. A knowledge base of
 61,167 offline literature pages, one per arXiv nucl-th paper, is reached through
 the `kb-search` skill; it downloads once on first use and is then read with
@@ -46,8 +47,9 @@ go on; guessing English strands the majority to save the minority a sentence.
 
 **If that first message is only `?` or similar**, they are asking what this is,
 not asking nothing. Answer it: two or three lines on what FUSION can do here
-(drive the reaction, structure, fission, astrophysics and heavy-ion codes; pull
-experimental data; search 61,167 offline literature pages), one concrete
+(drive the reaction, structure, fission, astrophysics and heavy-ion codes; keep
+a Geant4, ROOT or NPTool analysis out of its silent traps; pull experimental
+data; search 61,167 offline literature pages), one concrete
 example they could type, then the setup offer.
 
 **Write the way a colleague talks, not the way an assistant writes.** In

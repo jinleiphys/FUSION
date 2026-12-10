@@ -1,5 +1,7 @@
 # FUSION first-run onboarding (user design, 2026-07-09)
 
+> **Status, 2026-12-09.** This is the July 2026 design, kept as a record. What was built differs: FUSION is a plugin for the agent the user already runs, so there is no `fusion init` program and no model or key step. First-run setup is the `fusion-setup` skill (two questions: what you work on, and whether to build a private page from your own papers), offered by the working rules in `AGENTS.md`. The monthly digest loop and group mode below were not built.
+
 The core product insight (user's): the private layer must not start empty. First launch runs a wizard that bootstraps a working environment in about five minutes, reusing artifacts FUSION already ships. Cold start is the number-one adoption killer for wiki-style tools; this converts two years of the maintainer's personal workflow (literature-wiki + research-profile) into every user's day-one default.
 
 ## The wizard (v1 = `fusion init` CLI dialog; v2 = TUI popup via opencode plugin slots)

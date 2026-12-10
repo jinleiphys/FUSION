@@ -48,7 +48,8 @@ languages throughout.
 
 ## Where it is applied
 
-**Terminal (fusion-core, `packages/tui/src/logo.ts`).** The wordmark splits
+**Terminal (fusion-core, `packages/tui/src/logo.ts`; historical, the rebranded opencode build is no longer
+maintained since FUSION became a plugin on 2026-10-23).** The wordmark splits
 FU | SION, rendered in the two accent colours, with `▸◂` straddling the seam:
 the accent triangle is the last cell of the left array, the foreground one the
 first cell of the right. Two differently coloured nuclei meeting exactly where

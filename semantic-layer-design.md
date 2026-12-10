@@ -1,5 +1,7 @@
 # FUSION kb-wiki semantic relation layer (L3-semantic)
 
+> **Status, 2026-12-09.** This is the July 2026 design, kept as a record; the edge counts quoted below are from that date. As built, the layer is `relations.tsv` on the `kb` branch: 237,009 typed relations (uses 191,789, compares 23,183, extends 12,366, contrasts 5,640, applies 4,031) over 809,632 citation links. The independent-judgment tier (S2) was not built.
+
 User directive 2026-07-15: give kb-wiki a typed semantic-relation layer so links carry meaning (A refutes B, A improves B), not just co-occurrence, closing the gap with the hand-curated literature-wiki.
 
 ## The honest ceiling: two tiers of semantic relation

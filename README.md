@@ -38,11 +38,13 @@
 >
 > - **Do not begin with TALYS.** It downloads about 11 GB. Try FRESCO or CCFULL
 >   first; they build in a minute or two.
-> - **Cold-start installs are the least tested part.** All twenty codes have been
->   exercised once on a bare Linux box: thirteen installed and verified cleanly,
->   four stopped with a message naming the missing dependency, and for the last
->   three the harness rather than the skill was the limit. If a code fails to
->   build on your machine, that is the single most useful thing you can report.
+> - **Cold-start installs are the least tested part.** The twenty install
+>   scripts that existed in August 2026 were each run once on a bare Linux box:
+>   eight installed and verified unattended, five failed on portability defects
+>   and passed once those were fixed, four stopped with a message naming the
+>   missing dependency, and for the last three the harness rather than the skill
+>   was the limit. If a code fails to build on your machine, that is the single
+>   most useful thing you can report.
 >
 > **What to report, in order of value**
 >
@@ -270,11 +272,13 @@ certify that your calculation is right.** The physics is still yours.
 A working platform, in daily use by its author, released early to find out what
 other people need from it. Things you may hit:
 
-- **Cold-start installs are under-tested.** Every install path has been run once
-  on a bare Linux box (thirteen clean, four stopping with a named missing
-  dependency, three stopped by the harness rather than by the skill), and once on
-  macOS only where the code was already present. Expect a missing dependency
-  somewhere.
+- **Cold-start installs are under-tested.** The twenty install paths that
+  existed in August 2026 were run once on a bare Linux box (eight passed
+  unattended, five passed after a portability fix, four stopped with a named
+  missing dependency, three were stopped by the harness rather than by the
+  skill). The four codes added since (YAHFC, Geant4, ROOT, NPTool) were each
+  installed and verified on Linux as well as macOS before release, not on that
+  bare box. Expect a missing dependency somewhere.
 - TALYS wants about 11 GB of disk, 8.6 GB of it a structure database.
 - The main README is available in English and Chinese. Skill documentation is
   currently English only.
