@@ -115,7 +115,7 @@ macOS and Linux, 2026-12-09: "replay: 0 unexpected".
 | alpha source emits protons | `[source]`, `[deposit]` 0.2627 MeV per entry |
 | dp detector at 120 deg | `[frac]` 0.012745 vs 0.009390 |
 | dp beam at 1200 MeV (Codex: passed before) | `[beam]` 1198.14 to 1200 MeV |
-| dp residual excited to 0.2 MeV (Codex: passed before) | `[closure]` Ex 199.88 keV |
+| dp residual excited to 0.2 MeV (Codex: passed before) | `[products]` Sn133[200.000] among the generated particles (the name check fires before the closure is computed; the closure gate, which caught this as Ex 199.88 keV before the name check existed, keeps its own self-test case) |
 | count loop reading half the events twice (Codex: passed before) | `[hits]` 3612 by the loop, 3690 by the selection |
 | trap deck repaired, or its detector misspelled (Codex: credited to the trap before) | the deck no longer has the stacked names; with stacked names, `[control]` would tell another cause apart |
 | project.config without EnergyLoss | eloss.C failed |
