@@ -55,6 +55,21 @@ physical masses (`massp=1.008665 masst=89.904698`) gives 1301.64017 mb, the valu
 which is far larger than either code's numerical error and is a real difference in the reduced
 mass, not a defect. Quote which convention was used.
 
+**Convergence of the physical-mass value** (FRESCO 3.4, re-measured 2026-12-10 on the same deck
+with the two masses changed). With `hcm=0.1 jtmax=40 absend=0.001 rmatch=40` the reaction cross
+section is 1301.63782 mb; halving the step, doubling the partial-wave limit and dropping the
+truncation (`hcm=0.05 jtmax=80 absend=-1`) gives 1301.64017 mb, a relative change of 1.8e-6.
+From there it is flat: `rmatch=60` leaves 1301.64017, `hcm=0.025` gives 1301.64015, and
+`hcm=0.0125 jtmax=160` gives 1301.64014, so the last step moves it by 2e-8.
+
+**Comparison with data at the two measured energies** (same potential from `omp.py`, physical
+masses, re-measured 2026-12-10). Against EXFOR 13160.004 (90Zr, 24.0 MeV, 39 points) the mean
+calculated-to-measured ratio is 0.927 and the median 0.885; against EXFOR 22480.005 (natural Zr,
+55 MeV, 25 points) the mean is 0.992 and the median 0.961. These are on a 0.1 degree angular
+grid; reading the calculation off a 1 degree grid with linear interpolation moves the means to
+0.929 and 0.995, so the third digit belongs to the grid and two digits (0.93, 0.99) are what the
+comparison supports.
+
 ## 2. Complex-scaling angle invariance (numerical correctness, convention-free)
 
 The defining validity check for a complex-scaling solver: the physical observable must NOT depend on the rotation angle theta over a stable window. Run `examples/alpha40Ca.in` at two angles:
