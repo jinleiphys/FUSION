@@ -37,8 +37,6 @@ Strategy (user 2026-07-20): community codes first, self-consistent benchmarks (r
 - [ ] Eligible Lei codes when convenient: SLAM.jl, PINN-ECS, inhomoR (COLOSS done)
 - [ ] Each per-code skill meets the quality bar in skills-catalog.md (install from public source, verified deck examples, run/parse, benchmark to N digits with a CLEAN-ROOM build test, failure modes) before it ships. Since 2026-07-20 this also requires a **Codex adversarial pass** and **live citation verification**, and the skill must declare its benchmark tier (see CLAUDE.md Key decisions). Since 2026-07-24 the benchmark should, where possible, be **anchored to a specific PUBLISHED result** (a figure/table/number from the code's paper), not only the code's own test suite, because reproducing the published work is what makes a skill trustworthy to someone who did not build it
 
-- [ ] **pikoe defect found by the cross-build test: `.mod` files poison a recompile.** `install_pikoe.sh` passes `-J "$SRCDIR"`, writing the module files into the source directory. A later rebuild with a different gfortran then dies on "Cannot read module file ... created by a different version of GNU Fortran", which names neither the real cause nor the fix. Clear `$SRCDIR/*.mod` before building, and add the symptom to `references/failure-modes.md`. This is a real user-facing bug (it fires on any compiler upgrade), not a test artifact
-
 ## Phase 3: knowledge base ([kb-design.md](kb-design.md); PhySH taxonomy + pre-generated md wiki + semantic relations)
 
 - [ ] Abstract-only pages for the ~1,655 corpus papers without fulltext (lighter template, separate small batch)
@@ -69,6 +67,8 @@ Strategy (user 2026-07-20): community codes first, self-consistent benchmarks (r
 - The five Wave 1b CPC papers (pikoe CPC 297, 109058; NLAT CPC 207, 499; CNOK CPC 288, 108726; SWANLOP; SIDES CPC 254, 107340), delivered and read 2026-07-21. Ingest paused at the vocabulary-approval step (proposed: methods `dwia`, `johnson-tandy-adwa`, `nonlocal-iteration-scheme`, `nonlocal-matrix-inversion-scheme`, `t-rho-rho-folding`; observables `residue-momentum-distribution`, `triple-differential-cs`; system `16c-12c`; five code entities plus lead-author entities). Two findings to file: SIDES defines itself against NLAT by name ("without resorting to any ad-hoc seed as required in iterative methods", [4] = NLAT), a methodological-debate page; NLAT's "4% accuracy" and "Ed = 10 to 70 MeV" appear only in its abstract, never derived in the body.
 
 ## Completed
+
+- [x] 2026-12-10: pikoe `.mod` files poisoning a recompile: the item was stale. `install_pikoe.sh` has cleared `$SRCDIR/*.mod` before building since c17e7f6856 and `references/failure-modes.md` section 8 carries the symptom; confirmed by a forced rebuild over a corrupt `dims.mod`. Same day: the installer reaps its watchdog, so a successful build no longer ends with a stray "Terminated: 15" line.
 
 - [x] 2026-10-29: Phase 1 (rebrand fork + CI) CLOSED (user): retired by the 2026-10-23 plugin ruling. Its three open items (`fusion upgrade` pulling upstream opencode, desktop/web icons, TUI logo v2) all lived in the unmaintained fusion-core fork
 

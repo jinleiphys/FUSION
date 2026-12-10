@@ -120,6 +120,7 @@ watchdog=$!
 wait "$probe_pid" 2>/dev/null
 probe_rc=$?
 kill "$watchdog" 2>/dev/null
+wait "$watchdog" 2>/dev/null   # reap it here, or bash prints "Terminated" for it later
 set -e
 
 if ! grep -q "Fortran runtime error: End of file" "$probe_err" 2>/dev/null; then
